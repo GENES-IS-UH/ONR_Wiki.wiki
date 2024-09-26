@@ -77,20 +77,25 @@ Now if we go back to [ONR_MAP GitHub](https://github.com/GENES-IS-UH/ONR_MBAP), 
 
 <img width="900" alt="Screenshot 2024-09-26 at 3 59 50 PM" src="https://github.com/user-attachments/assets/e81d11db-acfe-43dc-bc17-f18b4564e6ff">
 
-Additionally the opposite is true. If we go back to the local repository and delete the 'DeleteMe.R' script, the commit the changes in GitHub Desktop and then push it to the GitHub Repository, then that script will no longer be present. 
+Additionally the opposite is true. If we go back to the local repository and delete the 'DeleteMe.R' script, commit the changes in GitHub Desktop, and then push it to the GitHub Repository, then that script will no longer be present in GitHub. 
 
 These examples here show the power of push, which means to upload changes to the GitHub repository so others can access them. 
 
+
 # Getting Started (Pull)
 
-Now the reverse is also true. Colleagues may be working on their own scripts and pushing them into the GitHub repository for you to use. When they do this (which they should), the GitHub repository changes and becomes different from the repository on your local machine. In order to have your repository be up to date again, we need to pull the changes. You will be aware of when changes have been made by others because the GitHub Desktop will show the 'pull origin' button. It will also let you know how many changes were made. Click on the 'pull origin' button frequently to be aware of what others have done (this can prevent members from doing the same task by mistake).
+Now the reverse is also true. Colleagues may be working on their own scripts and pushing them into the GitHub repository for you to use. When they do this (which they should), the GitHub repository changes and becomes different from the repository on your local machine. In order to have your repository be up to date again, we need to pull in these changes. You will be aware of when changes have been made because GitHub Desktop will show the 'pull origin' button. It will also let you know how many changes were made. Click on the 'pull origin' button frequently to be aware of what others have done (this can prevent members from doing the same task by mistake).
 
- 
+
 <img width="650" alt="Screenshot 2024-09-26 at 4 36 06 PM" src="https://github.com/user-attachments/assets/f8626a1a-9726-471a-ac90-1acb17b34aa5">
 
 After this is complete, you will notice your local repository now resembles that of the GitHub repository again. 
 
 
+## Getting Started (Version Control)
+
+I am not sure yet how this works. But if someone was to hypothetically delete everything in their local repository and then push it to GitHub (effectively deleting everything on GitHub for everyone) then a previous version before the blunder can be retrieved!
+
 # Conclusion
 
-With this knowledge, you should be able to download (pull) data
+Git and GitHub are very powerful tools that can allow several people to work on scripts for ONR_MBAP in an efficient way. Having a basic understanding of how this system works is vital to help out with the cause. 
