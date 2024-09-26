@@ -30,13 +30,17 @@ Ex:
 
 Now that the ONR_MAP GitHub repository has been successfully cloned, you will be able to view it in the 'ONR_MBAP' folder (now called a repository) you created in the Documents folder of your local device. Notice how it is identical to the information on the GitHub website.  
 
+---
+*ONR_MBAP GitHub Repository Cloned Locally (Sep 26, 2024)*
 
-ONR_MBAP GitHub Repository Cloned Locally (Sep 26, 2024)
+<img width="465" alt="Screenshot 2024-09-26 at 3 33 40 PM" src="https://github.com/user-attachments/assets/a802217e-3213-4d65-a409-05cf9ae93a93">
 
+---
+*ONR_MBAP GitHub Repository on GitHub (Sep 26,2024)*
 
+<img width="450" alt="Screenshot 2024-09-26 at 3 47 34 PM" src="https://github.com/user-attachments/assets/d757214c-406f-44b1-934a-68a8dc0e6462">
 
-ONR_MBAP GitHub Repository on GitHub (Sep 26,2024)
-
+---
 
 
 # Familiarization With Your Local Repository And GitHub
