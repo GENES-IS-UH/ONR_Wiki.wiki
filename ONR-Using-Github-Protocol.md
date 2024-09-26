@@ -21,7 +21,6 @@ This step is optional because it can also be done through code using the command
 2. Go to the [ONR_MAP GitHub](https://github.com/GENES-IS-UH/ONR_MBAP) and click on the green button '<> code'. Then copy and paste the URL under HTTPS.
 3. Go back to Github Desktop and click on URL tab. Paste in the URL you copied from the directions above and delete the .git. You are likely to experience an error when typing in the URL. To resolve this, click on the 'Choose..' button and click on a couple of random folders then back to 'Documents'. Press 'Select Folder' while inside of 'Documents'. This will create the 'ONR_MBAP' local repository, which will contain all of the scripts from the ONR_MBAP GitHub repository. Finally, click 'clone'.
 
-Ex: 
 
 <img width="400" alt="Screenshot 2024-09-26 at 3 06 40 PM" src="https://github.com/user-attachments/assets/4992129f-d1a7-412e-8361-877b9429c106">
 
