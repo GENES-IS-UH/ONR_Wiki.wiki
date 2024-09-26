@@ -2,9 +2,26 @@
 
 To explain the process of using Git and GitHub to organize the scripts related to cleaning and analyzing ONR data.
 
-## Step 1: Installing Git
+## Jargon to learn
 
-Git is a version control system that keeps track of changes to all text files (these include .CSV and .R files) within a specific folder. This folder, once git is present, is called a ***repository***. The track changes remain in Git, which also allows the coder to go back to an earlier version of their scripts if needed. Additionally, these changes can be shared with others, which opens the door for collaborations. All of this will make more sense in the upcoming sections. 
+1. ***Git***
+2. ***repository***
+3. ***GitHub***
+4. ***cloning***
+5. ***GitHub Desktop***
+6. ***push***
+7. ***pull***
+
+
+## What is Git?
+
+***Git*** is a version control system that keeps track of changes to all text files (these include .CSV and .R files) locally within a specific folder. This folder, once git is present, is then called a ***repository***. The track changes remain in Git, which also allows the coder to go back to an earlier version of their scripts if needed. Additionally, these changes can be shared with others, which opens the door for collaborations. All of this will make more sense in the upcoming sections. 
+
+## What is GitHub?
+
+***GitHub** is a website (the cloud) where repositories can be uploaded to. They have the same functions as a local repository, except they can be shared with others, which makes script managing and modifying a lot easier than sending scripts around through email. 
+
+## Step 1: Installing Git
 
 - [Github's Guide to Installing Git](https://github.com/git-guides/install-git)
 - There are also YouTube videos that can help with this for your respective machine (Windows, Mac, etc.)
@@ -12,22 +29,23 @@ Git is a version control system that keeps track of changes to all text files (t
 
 ## Step 2 (Optional): Installing a Graphical Interface for Git
 
-This step is optional because it can also be done through code using the command line. For those who are not so familiar with that process, we can download a graphical interface which helps us manage our repository. We will be installing [Github Desktop](https://desktop.github.com/download/), but there are interfaces that work just as good. 
+This step is optional because a lot of the next steps can be done through coding in the command line. For those who are not so familiar with that process (including me), we can download a graphical interface which helps us manage our repository. We will be installing [Github Desktop](https://desktop.github.com/download/), but there are other interfaces that work just as good. 
 
 
-## Step 3: Cloning the ONR-MBAP Github Repository
+## Step 3: Cloning the ONR-MBAP GitHub Repository
+
+Cloning means we are downloading the scripts or folders that are within a GitHub Repository to a local computer. In our case, we are interested in downloading the ONR_MBAP GitHub Repository, that contains all of the scripts that have been created to manage the data for the project into our (your) local computer. Notice that this repository **DOES NOT AND SHOULD NOT CONTAIN ANY DATA**. 
 
 1. Open Github Desktop and then click on File > Clone repository...
-2. Go to the [ONR_MAP GitHub](https://github.com/GENES-IS-UH/ONR_MBAP) and click on the green button '<> code'. Then copy and paste the URL under HTTPS.
-3. Go back to Github Desktop and click on URL tab. Paste in the URL you copied from the directions above and delete the .git. You are likely to experience an error when typing in the URL. To resolve this, click on the 'Choose..' button and click on a couple of random folders then back to 'Documents'. Press 'Select Folder' while inside of 'Documents'. This will create the 'ONR_MBAP' local repository, which will contain all of the scripts from the ONR_MBAP GitHub repository. Finally, click 'clone'.
-
+2. Go to the [ONR_MBAP GitHub](https://github.com/GENES-IS-UH/ONR_MBAP) and click on the green button '<> code'. Then copy and paste the URL under HTTPS.
+3. Go back to Github Desktop and click on URL tab. Paste in the URL you copied from the directions above and delete the .git part. You are likely to experience an error when typing in the URL. To resolve this, click on the 'Choose..' button and click on a couple of random folders then back to 'Documents'. Press 'Select Folder' while inside of 'Documents'. This will create the 'ONR_MBAP' local repository, which will contain all of the scripts from the ONR_MBAP GitHub repository. Finally, click 'clone'.
 
 <img width="400" alt="Screenshot 2024-09-26 at 3 06 40 PM" src="https://github.com/user-attachments/assets/4992129f-d1a7-412e-8361-877b9429c106">
 
 
 ## Step 4: View the Cloned Repository
 
-Now that the ONR_MAP GitHub repository has been successfully cloned, you will be able to view it in the 'ONR_MBAP' folder (now called a repository) you created in the Documents folder of your local device. Notice how it is identical to the information on the GitHub website.  
+Now that the ONR_MAP GitHub repository has been successfully cloned, you will be able to view it in the 'ONR_MBAP' folder (now called a repository) that is located within the Documents folder of your local device. Notice how it is identical to the information on the GitHub website.  
 
 ---
 *ONR_MBAP GitHub Repository Cloned Locally (Sep 26, 2024)*
@@ -41,14 +59,13 @@ Now that the ONR_MAP GitHub repository has been successfully cloned, you will be
 
 ---
 
+# Getting Started (Push)
 
-# Getting started
-
-You can now start to make changes to the local repository, which can then be shared with others that have access to it on GitHub. Let's start by creating an R script named 'DeleteMe.R'
+You can now start to make changes to your local repository with the intent of uploading it (pushing it) to GitHub. Let's start by creating an R script named 'DeleteMe.R'
 
 <img width="700" alt="Screenshot 2024-09-26 at 3 52 26 PM" src="https://github.com/user-attachments/assets/5d8d862b-dccf-497a-b332-8f3b6d3b9ba4">
 
-After doing this, Git will be aware of the change to the repository. You can view this change in GitHub Desktop. Noticed that it shows the 'DeleteMe.R' file on the left hand side and whatever code is inside of it in the middle of the interface. We can then click the button 'Commit to Main', which will approve the changes to Git. We can also write a header before we commit to briefly describe what changed in the repository. This can be very helpful in the long-run. 
+After doing this, Git will instantly be aware to the change inside the repository (we created the 'DeleteMe.R' file). You can view this change in GitHub Desktop. Noticed that it shows the 'DeleteMe.R' file on the left hand side and whatever code is inside of it in the middle of the interface. We can then click the button 'Commit to Main', which will approve the changes to Git. We can also write a header before we commit to briefly describe what changed in the repository. This can be very helpful in the long-run. 
 
 <img width="350" alt="Screenshot 2024-09-26 at 3 56 05 PM" src="https://github.com/user-attachments/assets/3a1f7aae-b68e-4d93-8f7c-2b3530003e1e">
 
@@ -61,6 +78,17 @@ Now if we go back to [ONR_MAP GitHub](https://github.com/GENES-IS-UH/ONR_MBAP), 
 <img width="900" alt="Screenshot 2024-09-26 at 3 59 50 PM" src="https://github.com/user-attachments/assets/e81d11db-acfe-43dc-bc17-f18b4564e6ff">
 
 Additionally the opposite is true. If we go back to the local repository and delete the 'DeleteMe.R' script, the commit the changes in GitHub Desktop and then push it to the GitHub Repository, then that script will no longer be present. 
+
+These examples here show the power of push, which means to upload changes to the GitHub repository so others can access them. 
+
+# Getting Started (Pull)
+
+Now the reverse is also true. Colleagues may be working on their own scripts and pushing them into the GitHub repository for you to use. When they do this (which they should), the GitHub repository changes and becomes different from the repository on your local machine. In order to have your repository be up to date again, we need to pull the changes. You will be aware of when changes have been made by others because the GitHub Desktop will show the 'pull origin' button. It will also let you know how many changes were made. Click on the 'pull origin' button frequently to be aware of what others have done (this can prevent members from doing the same task by mistake).
+
+ 
+<img width="650" alt="Screenshot 2024-09-26 at 4 36 06 PM" src="https://github.com/user-attachments/assets/f8626a1a-9726-471a-ac90-1acb17b34aa5">
+
+After this is complete, you will notice your local repository now resembles that of the GitHub repository again. 
 
 
 # Conclusion
