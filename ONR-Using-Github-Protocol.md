@@ -92,7 +92,7 @@ Now the reverse is also true. Colleagues may be working on their own scripts and
 After this is complete, you will notice your local repository now resembles that of the GitHub repository again. 
 
 
-## Getting Started (Version Control)
+# Getting Started (Version Control)
 
 I am not sure yet how this works. But if someone was to hypothetically delete everything in their local repository and then push it to GitHub (effectively deleting everything on GitHub for everyone) then a previous version before the blunder can be retrieved!
 
