@@ -44,18 +44,22 @@ Now that the ONR_MAP GitHub repository has been successfully cloned, you will be
 
 # Getting started
 
-You can now start to make changes to the local repository, which can then be shared with others that have access to it on GitHub. Let's start by creating a simple script using R named 'DeleteMe.R'
+You can now start to make changes to the local repository, which can then be shared with others that have access to it on GitHub. Let's start by creating an R script named 'DeleteMe.R'
 
-<img width="500" alt="Screenshot 2024-09-26 at 3 52 26 PM" src="https://github.com/user-attachments/assets/5d8d862b-dccf-497a-b332-8f3b6d3b9ba4">
+<img width="700" alt="Screenshot 2024-09-26 at 3 52 26 PM" src="https://github.com/user-attachments/assets/5d8d862b-dccf-497a-b332-8f3b6d3b9ba4">
 
-After doing this, Git will be aware of the change to the repository. You can view this change in GitHub Desktop. Noticed that it shows the 'DeleteMe.R' and whatever code is inside of it. We can then click the button 'Commit to Main', which will approve the changes to Git. We can also write a header before we commit to briefly describe what changed in the repository. 
+After doing this, Git will be aware of the change to the repository. You can view this change in GitHub Desktop. Noticed that it shows the 'DeleteMe.R' file on the left hand side and whatever code is inside of it in the middle of the interface. We can then click the button 'Commit to Main', which will approve the changes to Git. We can also write a header before we commit to briefly describe what changed in the repository. This can be very helpful in the long-run. 
 
 <img width="350" alt="Screenshot 2024-09-26 at 3 56 05 PM" src="https://github.com/user-attachments/assets/3a1f7aae-b68e-4d93-8f7c-2b3530003e1e">
 
 The button 'Push origin' should now appear on the interface. When pressed, it will commit these changes to the ONR_MBAP GitHub Repository. 
 
-<img width="407" alt="Screenshot 2024-09-26 at 3 57 36 PM" src="https://github.com/user-attachments/assets/b8e9a812-99d7-416d-9571-4fe8476bd328">
+<img width="650" alt="Screenshot 2024-09-26 at 3 57 36 PM" src="https://github.com/user-attachments/assets/b8e9a812-99d7-416d-9571-4fe8476bd328">
 
 Now if we go back to [ONR_MAP GitHub](https://github.com/GENES-IS-UH/ONR_MBAP), you can see that the 'DeleteMe.R' file is present! Pretty cool!
+
+<img width="900" alt="Screenshot 2024-09-26 at 3 59 50 PM" src="https://github.com/user-attachments/assets/e81d11db-acfe-43dc-bc17-f18b4564e6ff">
+
+Additionally the opposite is true. If we go back to the local repository and delete the 'DeleteMe.R' script, the commit the changes in GitHub Desktop and then push it to the GitHub Repository, then that script will no longer be present. 
 
 
