@@ -19,7 +19,8 @@ Welcome to the ONR wiki!
 # Master Script
 
 ---
-<img width="1200" alt="Screenshot 2024-09-21 at 9 46 52 AM" src="https://github.com/user-attachments/assets/1d0fa0dd-38ef-46f2-bf1c-05c1ab4f0218">
+
+<img width="1200" alt="Screenshot 2024-09-26 at 5 01 26 PM" src="https://github.com/user-attachments/assets/86be63b7-f0cb-457c-b4ba-7f6d53138c28">
 
 ---
 
