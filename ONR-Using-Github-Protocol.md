@@ -63,3 +63,6 @@ Now if we go back to [ONR_MAP GitHub](https://github.com/GENES-IS-UH/ONR_MBAP), 
 Additionally the opposite is true. If we go back to the local repository and delete the 'DeleteMe.R' script, the commit the changes in GitHub Desktop and then push it to the GitHub Repository, then that script will no longer be present. 
 
 
+# Conclusion
+
+With this knowledge, you should be able to download (pull) data
