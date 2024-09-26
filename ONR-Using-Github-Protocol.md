@@ -98,4 +98,4 @@ I am not sure yet how this works. But if someone was to hypothetically delete ev
 
 # Conclusion
 
-Git and GitHub are very powerful tools that can allow several people to work on scripts for ONR_MBAP in an efficient way. Having a basic understanding of how this system works is vital to help out with the cause. 
+Git and GitHub are very powerful tools that can allow several people to work on scripts for ONR_MBAP in an efficient way. Having a basic understanding of how this system works is vital for the management, preprocessing, and analysis of the data. 
