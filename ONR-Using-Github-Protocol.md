@@ -25,6 +25,7 @@ To explain the process of using Git and GitHub to organize the scripts related t
 
 - [Github's Guide to Installing Git](https://github.com/git-guides/install-git)
 - There are also YouTube videos that can help with this for your respective machine (Windows, Mac, etc.)
+- Also, Git will automatically be installed if you install Github Desktop in the next step
 
 
 ## Step 2 (Optional): Installing a Graphical Interface for Git
