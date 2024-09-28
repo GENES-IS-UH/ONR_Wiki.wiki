@@ -7,7 +7,7 @@ Welcome to the ONR wiki!
 
 ## Protocols:
 
-- ONR Dry-EEG recording protocol: [ONR Dry‐EEG Protocol](https://github.com/Private-Projects237/ONR/wiki/ONR-Dry%E2%80%90EEG-Protocol)
+- ONR Dry-EEG recording protocol: [ONR Dry‐EEG Protocol](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Dry%E2%80%90EEG-Protocol)
 - ONR Artinis Bright recording protocol: [ONR Artinis Bright Recording Protocol](https://github.com/Private-Projects237/ONR/wiki/ONR-Artinis-Bright-Recording-Protocol)
 - ONR BrainCap protocol: [ONR BrainCap Recording Protocol](https://github.com/Private-Projects237/ONR/wiki/ONR-BrainCap-Recording-Protocol)
 
