@@ -109,7 +109,8 @@ I am not sure yet how this works. But if someone was to hypothetically delete ev
 
 Let's back track a bit, if you go to [ONR-MBAP](https://github.com/GENES-IS-UH/ONR_MBAP), you will see a button on the right labeled 'Commits' (it is right below the green code button). There you will see all of the pushes that have ever been done, their date, and who was the coder that made them. Here are some examples of pushes. Notice that it also shows the description of the committed changes. Having descriptions in your commits (again this is done on GitHub Desktop), helps you and your colleagues understand what the function of the pushes were. Additionally, we are not using the term *master* to refer to scripts, instead use the word *main*.
 
-<img width="1266" alt="Screenshot 2024-09-28 at 12 39 28 PM" src="https://github.com/user-attachments/assets/103de0ef-5207-48de-99ee-a258e681ca93">
+<img width="1266" alt="Screenshot 2024-09-28 at 12 41 34 PM" src="https://github.com/user-attachments/assets/3604c61c-9ffa-4934-893f-b13806c20f8c">
+
 
 
 # Conclusion
