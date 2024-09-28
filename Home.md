@@ -74,15 +74,15 @@ ID | DOB | Age | Sex | Race | Ethnicity | Completed.Days | Complete | Pilot
 
 ### Master Script (Section 2): Behavioral Scoring
 
-- Scoring the CFIT: [CFIT Scoring](https://github.com/Private-Projects237/ONR/wiki/CFIT-Scoring)
-- Scoring the ASVAB: [ASVAB Scoring](https://github.com/Private-Projects237/ONR/wiki/ASVAB-Scoring)
+- Scoring the CFIT: [CFIT Scoring](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/CFIT-Scoring)
+- Scoring the ASVAB: [ASVAB Scoring](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ASVAB-Scoring)
 
 ### Master Script (Section 3): VR GnG and Nback Scoring
 
 The CSV files containing performance for the GnG and Nback for all subjects for 3 testing days (not including Day 0) are save on the server. However, they are missing a variable which indicates what testing day that recording is for. The first script introduces this variable into each CSV file. The second uses this information to score accuracy and reaction time. 
 
-- Assigning testing visits to VR tasks: [VR GNG and N-back day labeling](https://github.com/Private-Projects237/ONR/wiki/VR-GNG-and-N%E2%80%90back-day-labeling)
-- Scoring performance for the GnG and Nback: [GnG and N-back scoring](https://github.com/Private-Projects237/ONR/wiki/VR-GnG-and-N%E2%80%90back-Scoring)
+- Assigning testing visits to VR tasks: [VR GNG and N-back day labeling](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/VR-GNG-and-N%E2%80%90back-day-labeling)
+- Scoring performance for the GnG and Nback: [GnG and N-back scoring](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/VR-GnG-and-N%E2%80%90back-Scoring)
 
 
 ### Master Script (Section 4): Copies and paste .XDF files in separate directory
