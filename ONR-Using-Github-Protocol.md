@@ -93,7 +93,7 @@ These examples here show the power of push, which means to upload changes to the
 
 ## Getting Started (Pull)
 
-Now the reverse is also true. Colleagues may be working on their own scripts and pushing them into the GitHub repository for you to use. When they do this (which they should), the GitHub repository changes and becomes different from the repository on your local machine. In order to have your repository be up to date again, we need to pull in (copy in) these changes. You will be aware of when changes have been made because GitHub Desktop will show the 'pull origin' button. It will also let you know how many changes were made. Click on the 'pull origin' button frequently to be aware of what others have done (this can prevent members from doing the same task by mistake).
+Now the reverse is also true. Colleagues may be working on their own scripts and pushing them into the GitHub repository for you to use. When they do this (which they should), the GitHub repository changes and becomes different from the repository on your local machine. In order to have your repository be up to date again, we need to pull in (copy in) these changes. You will be aware of when changes have been made because GitHub Desktop will show the 'pull origin' button. Also make sure to click the 'fetch' button on the top! It will also let you know how many changes were made. Click on the 'pull origin' button frequently to be aware of what others have done (this can prevent members from doing the same task by mistake).
 
 
 <img width="650" alt="Screenshot 2024-09-26 at 4 36 06 PM" src="https://github.com/user-attachments/assets/f8626a1a-9726-471a-ac90-1acb17b34aa5">
