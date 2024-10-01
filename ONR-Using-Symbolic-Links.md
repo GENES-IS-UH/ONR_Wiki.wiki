@@ -18,7 +18,7 @@ Before we can discuss ***symbolic links***, we need to understand how pathways w
 Without specifying where the location of a specific file is, your computer will not be able to do anything. There are two types of pathways we need to familiarize ourselves with, one is ***absolute pathways*** and the other is ***relative pathways*** (more on this later). Absolute pathways start from the **root** of the system. An example of this would be `C:\Users\John\Documents\file.txt`, here it starts at the top most directory (folder), then goes to Users, followed by John, and ending in Documents. Therefore, absolute paths require the full pathway starting basically at the top most directory (root), the folder that contains them all! 
 
 
-## What is a working directory?
+## What is a working directory? (ONR-MBAP)
 
 A working directory (or the directory you are currently in) is the location that your computer is looking inside of in some software. Let's take R as an example, I will set a working directory using this code below. Notice to set my working directory, I needed to use an **absolute pathway**. This is basically telling R where I am currently located in. I am inside the folder Users, which contains the folder lledesma.Times, which contains the folder Documents, and which that contains ONR_MBAP. I am inside that ONR_MBAP folder!
 
