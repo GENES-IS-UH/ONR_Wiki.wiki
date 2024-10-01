@@ -36,7 +36,7 @@ browseURL(getwd())
 
 <img width="297" alt="Screenshot 2024-10-01 at 2 39 54 PM" src="https://github.com/user-attachments/assets/5cf5a84c-8561-4170-b935-bf650a4b022e">
 
-When it comes to working on scripts for ONR, your **working directory will always be ONR_MBAP**. This is because we will open these scripts that will contain pathways to reach data. We will reach that data, clean it, score it, analyze it (ect.) all from the `ONR_MBAP` directory.
+When it comes to working on scripts for ONR, your **working directory will always be ONR_MBAP**. This is because we will open/modify these scripts within 'ONR_MBAP' that will contain pathways to reach data. The scripts will reach that data, clean it, score it, analyze it (ect.) all from the `ONR_MBAP` directory. It keeps things nice and clean that way. We know where all the scripts are because they are all in the ONR_MBAP folder. We know where all the data is because the pathways inside of the scripts that were coded for tell us. 
 
  
 ## What are pathways? (Relative)
