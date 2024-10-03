@@ -61,7 +61,7 @@ A solution you may be thinking right now is, why not just everyone modify their 
 
 ***Symbolic Links***, however, can be the solution we need! Essentially, symbolic links are shortcuts to where the data is located. For example, in Billy's computer, the SharePointIDs are saved under his documents. What he can do is create a symbolic link (it is literally a file that functions as a shortcut to the location of the other file) that links to the data inside the ONR_MPAB repository. Thus, this allows him to remain in his repository and access code that is essentially outside of it! Now, if everyone were to do this in their computers, then the codes will remain essentially the same, except now the pathways to the data will become standardized to match the name of the symbolic links created.
 
-## Symbolic Links Example
+## Symbolic Link Example
 
 Here is an example of how Symbolic Links will work. The following demonstration will be done on a Macbook since we will need access from TIMES to create these symbolic links. I will be creating one on my Mac since I have admin rights to it. I also don't have a PC computer and I wish I did so this example could 100% transfer over to what we need to do (it's close enough tho). 
 
