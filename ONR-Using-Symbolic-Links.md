@@ -106,7 +106,7 @@ SharePoint1 will point to a directory that contains the SharePointIDs, SharePoin
 Every script created will have to go to at least one of those directories mentioned that contain data. Examples of what your code might look after you get the symbolic links set on your computer. Also, make sure your working directory is set to your 'ONR_MBAP' or this will not work.
 
 
-- Ex1: `read_excel(paste0(TimesScreener,"Data/Raw/Qualtrics/CFIT_Raw.xlsx"))`
-- Ex2: `read.csv(paste0(TimesScreener,"VR_CSVs/UH-ONR2/020/2023_26_01_12_50_35.csv"))` 
-- Ex3: `read_excel(paste0(SharePoint1,"PilotIDs.csv"))` 
-- Ex4: `read_excel(paste0(SharePoint2, "Study Screening.xlsx"),sheet = "Qualified")` 
+- Ex1: `read_excel("TimesServer/Data/Raw/Qualtrics/CFIT_Raw.xlsx")`
+- Ex2: `read.csv("TimesServer/Data/Raw/VR_CSVs/UH-ONR2/020/2023_26_01_12_50_35.csv")` 
+- Ex3: `read_excel("SharePoint1/PilotIDs.csv")` 
+- Ex4: `read_excel("SharePoint2/Study Screening.xlsx"),sheet = "Qualified")` 
