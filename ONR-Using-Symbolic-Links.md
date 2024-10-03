@@ -40,7 +40,7 @@ Relative pathways take the opposite approach of absolute paths by starting where
 
 Relative paths also work going up directories. Let's say there is an important folder named 'Demographics', and this folder is located inside the 'Documents' folder (It is a good thing that 'Demographics' is NOT inside the 'ONR_MAP' repository, because data located within it is not allowed). I could use absolute pathways to reach it `/Users/leandroledesma/Documents/Demographics` or I could use relative paths `../../Demographics` to reach the same location. The `..` means go up a folder from where my working directory is. Since I am currently in 'ONR_MBAP', which is inside of the folder 'Github', which is inside the folder 'Documents', I need to go up by two `..` to be back inside of 'Documents'. Once there, I can go inside the folder 'Demographics' using the `/`. Both of these pathways are doing the same thing.  
 
-When it comes to working on scripts for ONR data, we will use relative paths within Main scripts (R scripts that call on other R scripts). That way, we can run multiple R scripts that are saved in different pathways within 'ONR_MBAP' by using relative pathways instead of absolute pathways. We will see why using absolute paths in our code can learn to problems in the next section.
+When it comes to working on scripts for ONR data, we will use relative paths within Main scripts (R scripts that call on other R scripts). That way, we can run multiple R scripts that are saved in different pathways within 'ONR_MBAP' by using relative pathways instead of absolute pathways. We will see why using absolute paths in our code can lead to problems in the next section.
 
 ## The pathway problem!
 
