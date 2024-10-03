@@ -93,7 +93,19 @@ And now we can see that the folder "Data" is now inside my local repository. How
 
 Now that this works! I can show you how powerful this little change is. I know it was a lot of reading to get to this point- but really all of this reading was just to run that one line of code above in the Terminal and to understand why it is important.
 
-Below is an R script that essentially shows the incorrect and correct way to read in 'SharePointIDS.xlsx' on my local computer. On the top part is how I would be tempted to do it if I did not care about sharing. At the bottom I have the correct way, a code line that utilizes the symbolic link to open the file. This is what we must do and I hope this clearly shows why!
+Below is an R script that essentially shows the incorrect and correct way to read in 'SharePointIDS.xlsx' on my local computer. On the top part is how I would be tempted to do it if I did not care about sharing. At the bottom I have the correct way, a code line that utilizes the symbolic link to open the file. 
 
 <img width="444" alt="Screenshot 2024-10-02 at 8 20 27 PM" src="https://github.com/user-attachments/assets/a643cb9d-29d3-4bce-9239-074e815d3b05">
 
+## I Now Understand Symbolic Links, What's Next?
+
+Every person working on ONR related scripts will need to create three symbolic links and each one will have to be named the same. The symbolic link names are **SharePoint1**, **SharePoint2** and **TimesServer**. Each symbolic link will teleport the user to a different directory that contains all the data needed to run the scripts.
+
+SharePoint1 will point to a directory that contains the SharePointIDs, SharePoint2 will point to a directory that contains the demographic information from screeners, and TimesServer will contain the rest of the data that is automatically saved on the TIMES server (Ex: EEG, Qualtrics, VR, etc.). 
+
+Every script created will have to go to at least one of those directories mentioned that contain data. Examples of what your code might look after you get the symbolic links set on your computer. Also, make sure your working directory is set to your 'ONR_MBAP' or this will not work.
+
+
+- Ex1: `read_excel(paste0(TimesScreener,"Data/Raw/Qualtrics/CFIT_Raw.xlsx"))`
+- Ex2: `read.csv(paste0(TimesScreener,"VR_CSVs/UH-ONR2/020/2023_26_01_12_50_35.csv"))` 
+- Ex3: `read_excel(paste0(SharePoint1, "Study Screening.xlsx"),sheet = "Qualified")` 
