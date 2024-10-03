@@ -17,7 +17,7 @@ Welcome to the ONR wiki!
 - FitBit Protocol: [ONR Fitbit Protocol](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Fitbit-Protocol)
 
 
-# Master Script
+# Main Script
 
 ---
 
@@ -38,14 +38,14 @@ Welcome to the ONR wiki!
     - Qualtrics data can be downloaded directly using an API token
     - VR Behavioral data gets copied over to the sever, which makes it accessible to scripts
     - EEG and other time series data are also copied over to the server, which makes them accessible to scripts. 
-- Main Master Script: [ONR Master Script](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Master-Script)
+- Main Main Script: [ONR Main Script](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Master-Script)
     - Creates the comprehensive descriptives (Section 1)
     - Scores some behavioral data (Section 2)
     - Scores the VR Data (Section 3)
     - Copies and pastes .XDF files to separate directory for preprocessing (Section 4)
 
 
-### Master Script (Section 1): Comprehensive Descriptives
+### Main Script (Section 1): Comprehensive Descriptives
 
 Information from these raw excel files creates the comprehensive descriptives.
 
@@ -55,7 +55,7 @@ Information from these raw excel files creates the comprehensive descriptives.
 4. Visitor Log
 5. Qualtrics Military Experience
 
-The two scripts below take these data to create the comprehensive descriptives. These two R scripts are called in the Main Master Script. 
+The two scripts below take these data to create the comprehensive descriptives. These two R scripts are called in the Main R Script. 
 
 - **Part 1**: [ONR Extracting Demographics and Calculating Completion Status](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Extracting-Demographics-and-Calculating-Completion-Status)
 - **Part 2**: [ONR Identifying ROTC Pilot Sample](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Identifying-ROTC-Pilot-Sample)
@@ -73,12 +73,12 @@ ID | DOB | Age | Sex | Race | Ethnicity | Completed.Days | Complete | Pilot
 7 | 5/3/1992 | 17.8 | Female | White | Not Hispanic or Latino | 4 | Completed | Yes
 
 
-### Master Script (Section 2): Behavioral Scoring
+### Main Script (Section 2): Behavioral Scoring
 
 - Scoring the CFIT: [CFIT Scoring](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/CFIT-Scoring)
 - Scoring the ASVAB: [ASVAB Scoring](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ASVAB-Scoring)
 
-### Master Script (Section 3): VR GnG and Nback Scoring
+### Main Script (Section 3): VR GnG and Nback Scoring
 
 The CSV files containing performance for the GnG and Nback for all subjects for 3 testing days (not including Day 0) are save on the server. However, they are missing a variable which indicates what testing day that recording is for. The first script introduces this variable into each CSV file. The second uses this information to score accuracy and reaction time. 
 
@@ -86,7 +86,7 @@ The CSV files containing performance for the GnG and Nback for all subjects for 
 - Scoring performance for the GnG and Nback: [GnG and N-back scoring](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/VR-GnG-and-N%E2%80%90back-Scoring)
 
 
-### Master Script (Section 4): Copies and paste .XDF files in separate directory
+### Main Script (Section 4): Copies and paste .XDF files in separate directory
 
 - Copying the .XDF files over for Mobi lab usage: [ONR Copying GnG and Nback.XDF files over](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Copying-GnG-and-Nback-.XDF-files-over)
 
@@ -95,22 +95,25 @@ The CSV files containing performance for the GnG and Nback for all subjects for 
 The following section highlights the EEG cleaning and data processing pipeline. The analyses will be saved separately. 
 
 ## Part 1: Adding Markers to EEG data
-<img width="983" alt="Screen Shot 2024-06-23 at 12 08 31 PM" src="https://github.com/Private-Projects237/ONR/assets/81386436/1013da18-ec5d-4f07-98a4-82166e7b6527">
+
+
+<img width="847" alt="Screenshot 2024-10-03 at 1 06 00 PM" src="https://github.com/user-attachments/assets/4b4c44ff-dfa3-4ac8-9f73-edad8121992f">
 
 
 - R Script: Identifying which EEG.xdf files need Mobi lab usages: [ONR Identifying Pilot and General IDs that need Mobi](https://github.com/LeoLedesma237/LeoWebsite/wiki/ONR-Identifying-Pilot-and-General-IDs-that-need-Mobi)
 - MATLAB Script: Extracting the markers from the GnG EEG data: [Outdated; ONR Extracting Markers from .XDF Files Using MoBi (Manually)](https://github.com/LeoLedesma237/LeoWebsite/wiki/Outdated;-ONR-Extracting-Markers-from-.XDF-Files-Using-MoBi-(Manually))
 - MATLAB Script: Introducing Markers into EEG data: [ONR Introducing Markers into EEG data](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Introducing-Markers-into-EEG-data)
+- MATLAB Script: Identifying and merging files that are split into two or more recordings: [ONR Merging Split Files](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Merging-Split-Files)
 - MATLAB Script: Understanding marker and photo sensory activation latency discrepancies and interpolation: [ONR Marker and Photo Sensory Activation Latency Discrepancies and Interpolation](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Marker-and-Photo-Sensory-Activation-Latency-Discrepancies-and-Interpolation)
 - MATLAB Script: Shifting the markers to the initial photo sensor activations: [ONR Shifting Markers to Photo Sensor Activation](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Shifting-Markers-to-Photo-Sensor-Activation)
-- MATLAB Script: Renaming markers and tracking their frequency: [ONR Renaming Markers](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Renaming-Markers)
+- MATLAB Script: Renaming markers and tracking their frequency GnG: [ONR Renaming Markers](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Renaming-Markers)
 
 ## Part 2: Cleaning the EEG data (Pilot Only)
 
 <img width="1164" alt="Screen Shot 2024-06-27 at 10 08 00 AM" src="https://github.com/Private-Projects237/ONR/assets/81386436/d2363d14-7b65-42e4-8bd2-3e55126be1b9">
 
 
-- MATLAB Script: Identifying and merging files that are split into two or more recordings: [ONR Merging Split Files](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Merging-Split-Files)
+
 - R Script: Prioritizing Pilot IDs and handling mergers: [ONR Prioritizing Pilot and Mergers](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Prioritizing-Pilot-and-Mergers)
 - MATLAB Script: Extracting the data within GnG condition boundary: [ONR Extracting GnG Condition Boundaries (Overview)](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Extracting-GnG-Condition-Boundaries-(Overview))
 - MATLAB Script: Cleaning the EEG data for ICA: [ONR Cleaning EEG Pipeline for ICA](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Cleaning-EEG-Pipeline-for-ICA)
@@ -125,7 +128,7 @@ The following section highlights the EEG cleaning and data processing pipeline. 
 - MATLAB Script: An overview of creating ERPs for GnG EEG data using ERPLAB: [ONR Creating GnG ERPs (Overview)](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Creating-GnG-ERPs-(Overview))
 - MATLAB Script: Creating the ERPs for GnG EEG Color and Shape Condition: [ONR Creating ERPs for Color and Shape Condition](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Creating-ERPs-for-Color-and-Shape-Condition)
 
-## Part 4: Master Organization Sheet
+## Part 4: Main Organization Sheet
 
 From above we can see that there are several steps that need to be taken before we get the final output we want, which is the ERP text files. Files can be lost along the way for several reasons, here are some examples.
 
@@ -134,7 +137,7 @@ From above we can see that there are several steps that need to be taken before 
 3) Error with marker renaming code
 4) Did not survive the EEG cleaning process
 
-Thus, we need a system that keeps track of EEG file and identify how far they made it down the preprocessing pipeline. To do this we can use a master script in R that extract the file names from different directories that indicate just this. We will also have to take into account files that were merged since they will become dropped right before EEG cleaning but will be transformed into a new `_MERGED.set` file. 
+Thus, we need a system that keeps track of EEG file and identify how far they made it down the preprocessing pipeline. To do this we can use a main script in R that extract the file names from different directories that indicate just this. We will also have to take into account files that were merged since they will become dropped right before EEG cleaning but will be transformed into a new `_MERGED.set` file. 
 
 - R script: Tracking the progress of files from raw data to files that are ready for EEG cleaning: [ONR Tracking EEG File Progress Part 1](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Tracking-EEG-File-Progress-Part-1)
 - R script: Tracking the progress of files that need to be cleaned all the way to ERPs creation: [ONR Tracking EEG File Progress Part 2](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Tracking-EEG-File-Progress-Part-2)
