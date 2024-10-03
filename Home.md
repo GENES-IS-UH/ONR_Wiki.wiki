@@ -21,7 +21,8 @@ Welcome to the ONR wiki!
 
 ---
 
-<img width="1200" alt="Screenshot 2024-09-26 at 5 01 26 PM" src="https://github.com/user-attachments/assets/86be63b7-f0cb-457c-b4ba-7f6d53138c28">
+<img width="1200" alt="Screenshot 2024-10-03 at 1 08 37 PM" src="https://github.com/user-attachments/assets/47b6e3b4-5c79-49e8-a026-90160c021495">
+
 
 ---
 
@@ -38,7 +39,7 @@ Welcome to the ONR wiki!
     - Qualtrics data can be downloaded directly using an API token
     - VR Behavioral data gets copied over to the sever, which makes it accessible to scripts
     - EEG and other time series data are also copied over to the server, which makes them accessible to scripts. 
-- Main Main Script: [ONR Main Script](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Master-Script)
+- Main Main Script: [ONR Main Script](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Main-Script)
     - Creates the comprehensive descriptives (Section 1)
     - Scores some behavioral data (Section 2)
     - Scores the VR Data (Section 3)
