@@ -85,7 +85,7 @@ Finally, we can copy and paste the code into the Terminal and run it. Below is a
 <img width="574" alt="Screenshot 2024-10-02 at 8 10 50 PM" src="https://github.com/user-attachments/assets/17c0464a-a341-4029-969b-477dd3293bd5">
 
 ---
-And now we can see that the folder 'Data' is now inside of our local repository. How cool is that! If you click inside of it, you will be able to see what is inside of the 'Data' folder that is saved in a different pathway. Thus when I click it, it instantly transports to where the file 'SharePointIDs.xlsx' is located, which is what I really care about.
+And now we can see that the folder 'Data' is now inside of our local repository. How cool is that! If you click inside of it, it instantly transports to where the file 'SharePointIDs.xlsx' is located, which is what I really care about. Again, it teleports you to where the data is located, it did NOT save data in the local repository. Also notice the icon is a bit different. It looks like a folder, but it has a black arrow in the bottom left corner- this shows that its a symbolic link and not a new folder that was created. 
 
 <img width="650" alt="Screenshot 2024-10-02 at 8 07 03 PM" src="https://github.com/user-attachments/assets/7c3b9856-433e-4638-8b9d-8f0e3c984af0">
 
@@ -93,7 +93,7 @@ Now that this works! I can show you how powerful this little change is. I know i
 
 Below is an R script that essentially shows the incorrect and correct way to read in 'SharePointIDS.xlsx'. On the top part is how you would be tempted to do it if you did not care about sharing. On the bottom is the correct way that utilizes the symbolic link to open the file. This is what we must do and I hope this clearly shows why!
 
-To further explain the code below. The first line is starting at my home directory, then goes inside of 'Documents', and then goes inside of 'Data' to then finds 'SharePointIDs.xlsx'. In the bottom, the code starts directly inside of 'ONR_MBAP', and then goes inside of 'Data' (using a symbolic link- basically transporting there) and then finds 'SharePointIDs.xlsx'.
+In the case that this redundancy of information hasn't clicked yet, the first line is starting at my home directory, then goes inside of 'Documents', and then goes inside of 'Data' to then finds 'SharePointIDs.xlsx'. In the bottom, the code starts directly inside of 'ONR_MBAP', and then goes inside of 'Data' (using a symbolic link- basically transporting there) and then finds 'SharePointIDs.xlsx'.
 
 <img width="444" alt="Screenshot 2024-10-02 at 8 20 27 PM" src="https://github.com/user-attachments/assets/a643cb9d-29d3-4bce-9239-074e815d3b05">
 
