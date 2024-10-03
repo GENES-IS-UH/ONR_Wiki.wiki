@@ -113,3 +113,9 @@ Every script created will have to go to at least one of those directories mentio
 - Ex4: `read_excel("SharePoint2/Study Screening.xlsx",sheet = "Qualified")` 
 
 <img width="847" alt="Screenshot 2024-10-03 at 12 40 16 AM" src="https://github.com/user-attachments/assets/ecdee947-248c-4b08-b843-0b7c241bc71d">
+
+## Recap of Everything Mentioned
+
+The goal for people working on scripts for ONR data is to share their code with each other and not the processed data. I should be able to download someone's code to score some type of data (ex: heart rate data) and it work on my computer after I set my working directory to 'ONR_MBAP'. The biggest obstacle that prevents this is the inclusion of absolute pathways within scripts- these pathways work for one individual but no one else. To get around this, we can all used symbolic links of the same name that point to the location of data within our local computers or the TIMES server. Thus, when trying to read an excel file created by Jeanna, instead of the script containing the code `read_excel("C:/Users/Jeanna/Documents/All_Projects/ONR/PilotIDs.xlsx")` it will contain the name of the symbolic link within the repository that transports the user to the location of the data `read_excel("SharePoint1/PilotIDs.xlsx")`. 
+
+Additionally, since we will be running Main scripts, which are R scripts that ask other R scripts to run (Ex: R script that cleans CFIT, another that cleans ASVAB, one that adds Pilot status to demographics, etc.), we will use relative pathways to find those scripts that are nested in folders within 'ONR_MBAP'.  
