@@ -110,3 +110,5 @@ Every script created will have to go to at least one of those directories mentio
 - Ex2: `read.csv("TimesServer/Data/Raw/VR_CSVs/UH-ONR2/020/2023_26_01_12_50_35.csv")` 
 - Ex3: `read_excel("SharePoint1/PilotIDs.csv")` 
 - Ex4: `read_excel("SharePoint2/Study Screening.xlsx",sheet = "Qualified")` 
+
+<img width="847" alt="Screenshot 2024-10-03 at 12 40 16 AM" src="https://github.com/user-attachments/assets/ecdee947-248c-4b08-b843-0b7c241bc71d">
