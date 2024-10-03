@@ -109,4 +109,4 @@ Every script created will have to go to at least one of those directories mentio
 - Ex1: `read_excel("TimesServer/Data/Raw/Qualtrics/CFIT_Raw.xlsx")`
 - Ex2: `read.csv("TimesServer/Data/Raw/VR_CSVs/UH-ONR2/020/2023_26_01_12_50_35.csv")` 
 - Ex3: `read_excel("SharePoint1/PilotIDs.csv")` 
-- Ex4: `read_excel("SharePoint2/Study Screening.xlsx"),sheet = "Qualified")` 
+- Ex4: `read_excel("SharePoint2/Study Screening.xlsx",sheet = "Qualified")` 
