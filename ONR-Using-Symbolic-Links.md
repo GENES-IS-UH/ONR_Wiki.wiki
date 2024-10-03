@@ -59,5 +59,41 @@ We can think of these as three scripts created by three colleagues. Each script 
 
 A solution you may be thinking right now is, why not just everyone modify their colleagues code when they download it so it works for their pathway? Ex: Billy changes the working directory of Script2 so that it works with his computers folders. Because that is dumb!! Imaging everyone doing that for everyone, that just messes up their code, cause now Jeanna has to go and change her code back if Billy forgets to change it back. What if everyone created 30 scripts, all of which have unique pathways that only work for their computers? Are we really gonna change them all one by one just to change them back? NOO!
 
-***Symbolic Links***, however, can be the solution we need! Essentially, symbolic links are a shortcut to where the data is located. For example, in Billy's computer, the SharePointIDs are saved under his documents. What he can do is create a symbolic link (it is literally a file that functions as a shortcut to the location of the other file) 
+***Symbolic Links***, however, can be the solution we need! Essentially, symbolic links are shortcuts to where the data is located. For example, in Billy's computer, the SharePointIDs are saved under his documents. What he can do is create a symbolic link (it is literally a file that functions as a shortcut to the location of the other file) that links to the data inside the ONR_MPAB repository. Thus, this allows him to remain in his repository and access code that is essentially outside of it! Now, if everyone were to do this in their computers, then the codes will remain essentially the same, except now the pathways to the data will become standardized to match the name of the symbolic links created.
+
+## Symbolic Links Example
+
+Here is an example of how Symbolic Links will work. The following demonstration will be done on a Macbook since we will need access from TIMES to create these symbolic links. I will be creating one on my Mac since I have admin rights to it. I also don't have a PC computer and I wish I did so this example could 100% transfer over to what we need to do (it's close enough tho). 
+
+Let's first look inside this folder that will function as the GitHub clone, aka a local repository. Notice my path location to where the scripts are saved. This pathway is: `/Users/leandroledesma/Documents/Github/ONR_MBAP`.
+
+<img width="650" alt="Screenshot 2024-10-02 at 7 52 35 PM" src="https://github.com/user-attachments/assets/5009c2d7-9104-46a6-ab58-436499240ccd">
+
+Now let's look inside the folder where the data I need to access is located. The pathway for this data is:  `/Users/leandroledesma/Documents/Data`
+
+<img width="650" alt="Screenshot 2024-10-02 at 7 55 14 PM" src="https://github.com/user-attachments/assets/f4d4076f-1cee-4cc3-b8de-754c9cc383a3">
+
+Again, we will **NOT** save any data inside our local repository **AND** we unfortunately cannot change the working directory to `setwd("/Users/leandroledesma/Documents/Data")` inside our scripts or else our colleagues will not be able to run them on their computers. Thus, we create a symbolic link to get around this. Here is an easy way to go about creating one in Terminal on Mac.
+
+First, obtain the pathway to where your local repository is and the pathway to where your data is and save them on a text file. Next, use the following code which will create the symbolic link
+
+<img width="650" alt="Screenshot 2024-10-02 at 8 10 05 PM" src="https://github.com/user-attachments/assets/ba15a04d-246e-4afd-8999-a9bba8e42405">
+
+Finally, we can copy and paste the code into the Terminal and run it. Below is a snippet of what it looks like for my computer. 
+
+---
+<img width="574" alt="Screenshot 2024-10-02 at 8 10 50 PM" src="https://github.com/user-attachments/assets/17c0464a-a341-4029-969b-477dd3293bd5">
+
+---
+And now we can see that the folder 'Data' is now inside of our local repository. How cool is that! If you click inside of it, you will be able to see what is inside of the 'Data' folder that is saved in a different pathway. Thus when I click it, it instantly transports to where the file 'SharePointIDs.xlsx' is located, which is what I really care about.
+
+<img width="650" alt="Screenshot 2024-10-02 at 8 07 03 PM" src="https://github.com/user-attachments/assets/7c3b9856-433e-4638-8b9d-8f0e3c984af0">
+
+Now that this works! I can show you how powerful this little change is. I know it was a lot of reading to get to this point- but really all of this reading was just to run that one line of code above in the Terminal. Except it will actually be ran in the Command Prompt in our TIMES computers 3 times (more on this below)!
+
+Below is an R script that essentially shows the incorrect and correct way to read in 'SharePointIDS.xlsx'. On the top part is how you would be tempted to do it if you did not care about sharing. On the bottom is the correct way that utilizes the symbolic link to open the file. This is what we must do and I hope this clearly shows why!
+
+To further explain the code below. The first line is starting at my home directory, then goes inside of 'Documents', and then goes inside of 'Data' to then finds 'SharePointIDs.xlsx'. In the bottom, the code starts directly inside of 'ONR_MBAP', and then goes inside of 'Data' (using a symbolic link- basically transporting there) and then finds 'SharePointIDs.xlsx'.
+
+<img width="444" alt="Screenshot 2024-10-02 at 8 20 27 PM" src="https://github.com/user-attachments/assets/a643cb9d-29d3-4bce-9239-074e815d3b05">
 
