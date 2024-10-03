@@ -108,4 +108,5 @@ Every script created will have to go to at least one of those directories mentio
 
 - Ex1: `read_excel(paste0(TimesScreener,"Data/Raw/Qualtrics/CFIT_Raw.xlsx"))`
 - Ex2: `read.csv(paste0(TimesScreener,"VR_CSVs/UH-ONR2/020/2023_26_01_12_50_35.csv"))` 
-- Ex3: `read_excel(paste0(SharePoint1, "Study Screening.xlsx"),sheet = "Qualified")` 
+- Ex3: `read_excel(paste0(SharePoint1,"PilotIDs.csv"))` 
+- Ex4: `read_excel(paste0(SharePoint2, "Study Screening.xlsx"),sheet = "Qualified")` 
