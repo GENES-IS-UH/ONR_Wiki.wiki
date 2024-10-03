@@ -13,59 +13,61 @@ To explain the concept of symbolic links and how they are necessary to work on t
 
 ## What are pathways? (Absolute)
 
-Before we can discuss ***symbolic links***, we need to understand how pathways work. Pathways essentially tell your computer where files/folders are located within it. This stuff could be data, like where is this specific data file located, or it could be scripts, or other stuff. 
+Before we can discuss ***symbolic links***, we need to understand how pathways work. Pathways essentially tell your computer where files/folders are located within it. This stuff could be data, like where a specific data file located, or it could be scripts, or other stuff. 
 
-Without specifying where the location of a specific file is, your computer will not be able to do anything. There are two types of pathways we need to familiarize ourselves with, one is ***absolute pathways*** and the other is ***relative pathways*** (more on this later). Absolute pathways start from the **root** of the system. An example of this would be `C:\Users\John\Documents\file.txt`, here it starts at the top most directory (folder), then goes to Users, followed by John, and ending in Documents. Therefore, absolute paths require the full pathway starting basically at the top most directory (root), the folder that contains them all! 
+Without specifying the location of where a specific file is, your computer will not be able to do anything. There are two types of pathways we need to familiarize ourselves with, one is ***absolute pathways*** and the other is ***relative pathways*** (more on this later). Absolute pathways start from the **root** of the system. An example of this would be `C:\Users\John\Documents\file.txt`, here it starts at the top most directory, then goes to 'Users', followed by 'John', and ending in 'Documents'. Therefore, absolute paths require the full pathway- starting basically at the top most directory (root), the folder that contains them all! 
 
 
 ## What is a working directory? (ONR-MBAP)
 
-A working directory (or the directory you are currently in) is the location that your computer is looking inside of in some software. Let's take R as an example, I will set a working directory using this code below. Notice to set my working directory, I needed to use an **absolute pathway**. This is basically telling R where I am currently located in. I am inside the folder Users, which contains the folder lledesma.Times, which contains the folder Documents, and which that contains ONR_MBAP. I am inside that ONR_MBAP folder!
+A working directory (or the directory you are currently in) is the location that your computer is looking inside of in some software. For this demonstration I will be using R. Inside of R there is a blue gear on the right side that can take me to where my working directory currently is (this can be anywhere in my computer).
+
+<img width="430" alt="Screenshot 2024-10-02 at 10 46 16 PM" src="https://github.com/user-attachments/assets/912c710e-09d1-4543-81b3-dfb67969c150">
+
+After clicking it, it took me to the pathway `/Users/leandroledesma/Documents/Statistics and R/ANOVA`. This because the last time I was using R on my local computer, I was writing code to help me understand ANOVAs. Anyway, I don't want to be here, in this folder with simulated data made to practice ANOVAs, when I want to clean or analyze ONR data. Instead I went to tell my computer to look somewhere else, in this case that means setting a new working directory, which will be the 'ONR_MBAP' repository. I can do this using code:
 
 ```
-setwd("C:/Users/lledesma.TIMES/Documents/ONR_MBAP")
+setwd("/Users/leandroledesma/Documents/Github/ONR_MBAP")
 
-```
+``` 
 
-Copying this exact code will not work for you! It only works for me because my computer has these folder names (ex: `lledesma.TIMES`), which only I have access to. I can also confirm that this is my working directory because if I use the code below, it opens up my File Explorer exactly to that location. 
+or I can do it manually by clicking on three dots that are to the right of the blue gear, going to the folder that I want my working directory to be in- again it must be 'ONR_MBAP' and then clicking on the blue gear again to 'Set As Working Directory'. Notice that both approaches involve using an **absolute path**. Sometimes it will use a shortcut by starting at the home directory (this looks like `~`), but it is all essentially the same, these are absolute paths. A working directory must be set with an absolute path, and once set it must not be changed while working on ONR related scripts.
 
-```
-browseURL(getwd())
-```
- 
 
-<img width="297" alt="Screenshot 2024-10-01 at 2 39 54 PM" src="https://github.com/user-attachments/assets/5cf5a84c-8561-4170-b935-bf650a4b022e">
-
-When it comes to working on scripts for ONR, your **working directory will always be ONR_MBAP**. This is because we will open/modify these scripts within 'ONR_MBAP' that will contain pathways to reach data. The scripts will reach that data, clean it, score it, analyze it (ect.) all from the `ONR_MBAP` directory. It keeps things nice and clean that way. We know where all the scripts are because they are all in the ONR_MBAP folder. We know where all the data is because the pathways inside of the scripts that were coded for tell us. 
-
- 
 ## What are pathways? (Relative)
 
-Relative pathways take the opposite approach of absolute paths by starting where your working directory is set. In the example above, my working directory is `C:/Users/lledesma.TIMES/Documents/ONR_MBAP` because I told my computer I wanted to be there. Now let's say in this 'ONR_MBAP' folder, there is another folder called 'Errors', which contains CSV files that give me reports about whether data cleaning was successful or not. To access this folder, I could use absolute paths like we are familiar with `C:/Users/lledesma.TIMES/Documents/ONR_MBAP/Errors` or I can use a relative path! Since the relative path start at my working directory, all I need to do is write `/Errors`, and this gets me to the same location. The same works in the opposite direction. Let's say there is an important folder named Demographics, and this folder is located under the 'Documents' folder. I could again use absolute pathways to reach it `C:/Users/lledesma.TIMES/Documents/Demographics` or I can use relative paths `../Demographics` to reach the same location. The `..` means go up a folder from where my working directory is (which is Documents), and once there go to the specified folder inside of it (Demographics). 
+Relative pathways take the opposite approach of absolute paths by starting where your working directory is set. In the example above, my working directory was set to `/Users/leandroledesma/Documents/Github/ONR_MBAP`. Now let's say in my working directory there is a folder called 'Scoring', which contains the great majority of my R scripts that clean/score ONR data. To access this folder in R, I could use absolute paths like as mentioned above `/Users/leandroledesma/Documents/Github/ONR_MBAP/Scoring/` or I could use a relative path! Since the relative path starts at my working directory, all I need to do is write `Scoring/`, and this will let me access my other R scripts within the 'Scoring' folder. 
+
+Relative paths also work going up directories. Let's say there is an important folder named 'Demographics', and this folder is located inside the 'Documents' folder (It is a good thing that 'Demographics' is NOT inside the 'ONR_MAP' repository, because data located within it is not allowed). I could use absolute pathways to reach it `/Users/leandroledesma/Documents/Documents/Demographics` or I could use relative paths `../../Demographics` to reach the same location. The `..` means go up a folder from where my working directory is. Since I am currently in 'ONR_MBAP', which is inside of the folder 'Github', which is inside the folder 'Documents', I need to go up by two `..` to be back inside of 'Documents'. Once there, I can go inside the folder 'Demographics' using the '/'. Both of these pathways are doing the same thing.  
+
 
 ## The pathway problem!
 
-Now that we understand pathways, we need to go back to what the goal of using GitHub is. We are all creating scripts that are being shared to GitHub so colleagues can download them and use them. However, we can see that this runs into a major problem- everyone has different pathways to run their own scripts!!
+Now that we understand absolute and relative pathways, we need to remind ourselves what the goal of using GitHub is. We are all creating scripts that are being shared to GitHub so colleagues can download them and use them. However, we can see that this runs into a major problem- everyone is writing in different pathways to run their own scripts!!
 
-Examples: Below is one line of code from a complex scripts that cleans a specific type of data. However, the coders need to use different pathways to get to these data. 
+Examples: Let's say we have three colleagues working on ONR scripts named Billy, Jeanna and Leo. Billy is working on a script to clean ASVAB data, Jeanna is finalizing a script to score the CFIT, and poor Leo is trying to figure out how to open `.xdf` files using code. Each of their scripts contains one line of code that tells R where to find the data they are interested in tackling. That one line of code for each respective script can be seen here:
 
-- Script1: `C:/Users/Billy/Documents/SharePointIDs.xlsx/`
-- Script2: `C:/Users/Jeanna/Documents/All_Projects/ONR/TEAMS_Screener.xlsx/`
+- Script1: `C:/Users/Billy/Documents/ASVAB.xlsx/`
+- Script2: `C:/Users/Jeanna/Documents/All_Projects/ONR/CFIT.xlsx/`
 - Script3: `//files.times.uh.edu/labs/Grigorenko_ONR-MPAB/XDF/001_Day1_GnG.xdf`
 
-We can think of these as three scripts created by three colleagues. Each script has their own working directory which indicates where a data is located. That colleague then use the remaining lines of code in their script to clean that data for everyone else to use. The issue (as we can tell by looking at them) is that if colleague Billy downloads Script2 to his computer, it will not work because his computer will look for the folder 'Jeanna', which does not exist! This occurs for all of the colleagues downloading each other scripts. 
+Now just looking at these lines of codes, we can already see where there are going to be problems. First, this is true for me and it is probably true for you too (unless your name is Billy of Jeanna), that if you go to 'Users' on your local computer, that you will not see the folder 'Billy' or 'Jeanna'. Not only that, you will also not see any of the folders that are within 'Billy' or 'Jenna'. That's because these folders only exist inside the computers of the people who created the scripts. This makes sense, they had to tell their computers where to find the data that they were interested in working on. 
+
+We now might be highly tempted to download their scripts and then change them so that they work with the folders that exist in our local computers. However, this is not the correct way to go about it. For starters, if we change the pathway of let's say Script1 from `C:/Users/Billy/Documents/ASVAB.xlsx/` to `C:/Users/Leo/Documents/ASVAB.xlsx/` so then it can work on Leo's computer, well we just broke that script for Bill, who literally created it (not nice!). Leo would either have to remember to change it back once he was done using it or Bill would have to change it back himself, which is tedious. Now imagine if all coders each created 30 scripts, all with different pathways- we can see quickly how unfeasible it is to manually change the pathways of each others scripts to get them to run.   
+
 
 ## The solution (Symbolic Links)
 
-A solution you may be thinking right now is, why not just everyone modify their colleagues code when they download it so it works for their pathway? Ex: Billy changes the working directory of Script2 so that it works with his computers folders. Because that is dumb!! Imaging everyone doing that for everyone, that just messes up their code, cause now Jeanna has to go and change her code back if Billy forgets to change it back. What if everyone created 30 scripts, all of which have unique pathways that only work for their computers? Are we really gonna change them all one by one just to change them back? NOO!
+Symbolic Links are a great solution that get around this pathway problem. Essentially, symbolic links function as "folders" (in quotation marks for a reason) that can be saved within a working directory that allow the user to teleport to a different pathway outside of their working directory. Does that make sense? It is a proxy for an absolute pathway that is designated to be outside of the 'ONR_MBAP' directory that will contain data. 
 
-***Symbolic Links***, however, can be the solution we need! Essentially, symbolic links are shortcuts to where the data is located. For example, in Billy's computer, the SharePointIDs are saved under his documents. What he can do is create a symbolic link (it is literally a file that functions as a shortcut to the location of the other file) that links to the data inside the ONR_MPAB repository. Thus, this allows him to remain in his repository and access code that is essentially outside of it! Now, if everyone were to do this in their computers, then the codes will remain essentially the same, except now the pathways to the data will become standardized to match the name of the symbolic links created.
+Let's look at the example with Script2 created by Jeanna that cleans or scores CFIT data. Jeanna is running the R script from her 'ONR_MBAP' repository, and within that script there is an absolute pathway (`C:/Users/Jeanna/Documents/All_Projects/ONR/CFIT.xlsx/`) that tells her computer where the CFIT data is located. Now this works perfect for Jeanna, but it makes it very difficult for her to share the code with others for the issues mentioned in the previous section. What could be done instead is for Jeanna to create a symbolic link, which will essentially create a "ONR" folder inside of her repository that will teleport her directly to `C:/Users/Jeanna/Documents/All_Projects/ONR/CFIT.xlsx/`
+
 
 ## Symbolic Link Example
 
-Here is an example of how Symbolic Links will work. The following demonstration will be done on a Macbook since we will need access from TIMES to create these symbolic links. I will be creating one on my Mac since I have admin rights to it. I also don't have a PC computer and I wish I did so this example could 100% transfer over to what we need to do (it's close enough tho). 
+Here is an example of how symbolic links work. The following demonstration was done on a Macbook Pro since I do not have the admin rights to create them on a TIMES computer (boo!). Fortunately I do have admin rights on my own personal Macbook, but it would have been nice to show this using Windows since that is what our TIMES computers are using (the concept tho is still the same nonetheless). 
 
-Let's first look inside this folder that will function as the GitHub clone, aka a local repository. Notice my path location to where the scripts are saved. This pathway is: `/Users/leandroledesma/Documents/Github/ONR_MBAP`.
+Let's first take a look inside the 'ONR_MBAP' repository saved on my local computer. Notice the path location to where my scripts are saved. This pathway is: `/Users/leandroledesma/Documents/Github/ONR_MBAP`.
 
 <img width="650" alt="Screenshot 2024-10-02 at 7 52 35 PM" src="https://github.com/user-attachments/assets/5009c2d7-9104-46a6-ab58-436499240ccd">
 
@@ -73,27 +75,25 @@ Now let's look inside the folder where the data I need to access is located. The
 
 <img width="650" alt="Screenshot 2024-10-02 at 7 55 14 PM" src="https://github.com/user-attachments/assets/f4d4076f-1cee-4cc3-b8de-754c9cc383a3">
 
-Again, we will **NOT** save any data inside our local repository **AND** we unfortunately cannot change the working directory to `setwd("/Users/leandroledesma/Documents/Data")` inside our scripts or else our colleagues will not be able to run them on their computers. Thus, we create a symbolic link to get around this. Here is an easy way to go about creating one in Terminal on Mac.
+Again, we will **NOT** save any data inside of our local repository **AND** I unfortunately cannot change the working directory directly to `/Users/leandroledesma/Documents/Data` or else the script will not work for anyone else. Thus, I created a symbolic link to get around this. Here is an easy way to go about creating one using Terminal on Mac (for Windows this will be done using the Command Prompt).
 
-First, obtain the pathway to where your local repository is and the pathway to where your data is and save them on a text file. Next, use the following code which will create the symbolic link
+First, I obtained the absolute pathway to where my local repository is and the absolute pathway to where my data is located. I saved both of these pathways inside of a text file just to help me stay organized. Next, use the following code to create a symbolic link `ln -s /path/to/data/file /path/to/localRepository`. This code is basically saying, I want you to create a shortcut of this folder that contains my data inside the folder that keeps all of my scripts/ 
 
 <img width="650" alt="Screenshot 2024-10-02 at 8 10 05 PM" src="https://github.com/user-attachments/assets/ba15a04d-246e-4afd-8999-a9bba8e42405">
 
-Finally, we can copy and paste the code into the Terminal and run it. Below is a snippet of what it looks like for my computer. 
+Finally, I copied and pasted the code into Terminal and pressed enter. Below is a snippet of what it looked like for my computer. 
 
 ---
 <img width="574" alt="Screenshot 2024-10-02 at 8 10 50 PM" src="https://github.com/user-attachments/assets/17c0464a-a341-4029-969b-477dd3293bd5">
 
 ---
-And now we can see that the folder 'Data' is now inside of our local repository. How cool is that! If you click inside of it, it instantly transports to where the file 'SharePointIDs.xlsx' is located, which is what I really care about. Again, it teleports you to where the data is located, it did NOT save data in the local repository. Also notice the icon is a bit different. It looks like a folder, but it has a black arrow in the bottom left corner- this shows that its a symbolic link and not a new folder that was created. 
+And now we can see that the folder "Data" is now inside my local repository. How cool is that!? If I click inside of it, it instantly transports me to where the file 'SharePointIDs.xlsx' is located, which is what I really care about. Again, it teleports me to where the data is located, it did NOT save data in the local repository. Also notice that the icon for "Data" is a bit different. It looks like a folder icon, but it has a black arrow in the bottom left corner- this shows that it's a symbolic link.
 
 <img width="650" alt="Screenshot 2024-10-02 at 8 07 03 PM" src="https://github.com/user-attachments/assets/7c3b9856-433e-4638-8b9d-8f0e3c984af0">
 
-Now that this works! I can show you how powerful this little change is. I know it was a lot of reading to get to this point- but really all of this reading was just to run that one line of code above in the Terminal. Except it will actually be ran in the Command Prompt in our TIMES computers 3 times (more on this below)!
+Now that this works! I can show you how powerful this little change is. I know it was a lot of reading to get to this point- but really all of this reading was just to run that one line of code above in the Terminal and to understand why it is important.
 
-Below is an R script that essentially shows the incorrect and correct way to read in 'SharePointIDS.xlsx'. On the top part is how you would be tempted to do it if you did not care about sharing. On the bottom is the correct way that utilizes the symbolic link to open the file. This is what we must do and I hope this clearly shows why!
-
-In the case that this redundancy of information hasn't clicked yet, the first line is starting at my home directory, then goes inside of 'Documents', and then goes inside of 'Data' to then finds 'SharePointIDs.xlsx'. In the bottom, the code starts directly inside of 'ONR_MBAP', and then goes inside of 'Data' (using a symbolic link- basically transporting there) and then finds 'SharePointIDs.xlsx'.
+Below is an R script that essentially shows the incorrect and correct way to read in 'SharePointIDS.xlsx' on my local computer. On the top part is how I would be tempted to do it if I did not care about sharing. At the bottom I have the correct way, a code line that utilizes the symbolic link to open the file. This is what we must do and I hope this clearly shows why!
 
 <img width="444" alt="Screenshot 2024-10-02 at 8 20 27 PM" src="https://github.com/user-attachments/assets/a643cb9d-29d3-4bce-9239-074e815d3b05">
 
