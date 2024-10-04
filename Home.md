@@ -98,16 +98,23 @@ The following section highlights the EEG cleaning and data processing pipeline. 
 ## Part 1: Adding Markers to EEG data
 
 
-<img width="847" alt="Screenshot 2024-10-03 at 1 06 00 PM" src="https://github.com/user-attachments/assets/4b4c44ff-dfa3-4ac8-9f73-edad8121992f">
+---
 
 
-- R Script: Identifying which EEG.xdf files need Mobi lab usages: [ONR Identifying Pilot and General IDs that need Mobi](https://github.com/LeoLedesma237/LeoWebsite/wiki/ONR-Identifying-Pilot-and-General-IDs-that-need-Mobi)
+<img width="1000" alt="Screenshot 2024-10-03 at 2 56 17 PM" src="https://github.com/user-attachments/assets/1b7d3da4-bfbf-4c71-8a87-773adb9d5084">
+
+
+
+---
+
+
 - MATLAB Script: Extracting the markers from the GnG EEG data: [Outdated; ONR Extracting Markers from .XDF Files Using MoBi (Manually)](https://github.com/LeoLedesma237/LeoWebsite/wiki/Outdated;-ONR-Extracting-Markers-from-.XDF-Files-Using-MoBi-(Manually))
 - MATLAB Script: Introducing Markers into EEG data: [ONR Introducing Markers into EEG data](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Introducing-Markers-into-EEG-data)
 - MATLAB Script: Identifying and merging files that are split into two or more recordings: [ONR Merging Split Files](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Merging-Split-Files)
 - MATLAB Script: Understanding marker and photo sensory activation latency discrepancies and interpolation: [ONR Marker and Photo Sensory Activation Latency Discrepancies and Interpolation](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Marker-and-Photo-Sensory-Activation-Latency-Discrepancies-and-Interpolation)
 - MATLAB Script: Shifting the markers to the initial photo sensor activations: [ONR Shifting Markers to Photo Sensor Activation](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Shifting-Markers-to-Photo-Sensor-Activation)
-- MATLAB Script: Renaming markers and tracking their frequency GnG: [ONR Renaming Markers](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Renaming-Markers)
+- MATLAB Script: Renaming markers and tracking their frequency GnG: [ONR Renaming GnG Markers](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Renaming-Markers)
+- MATLAB Script: Renaming markers and tracking their frequency Nback: [ONR Renaming Nback Markers]()
 
 ## Part 2: Cleaning the EEG data (Pilot Only)
 
