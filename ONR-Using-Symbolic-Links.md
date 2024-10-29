@@ -73,7 +73,7 @@ For the ONR project, two symbolic links will be needed. The first will contain t
 
 | Symbolic Links  | Symbolic Links Renamed |
 | ------------- | ------------- |
-| <img width="666" alt="Screenshot 2024-10-28 at 10 36 20 PM" src="https://github.com/user-attachments/assets/05e8f8e0-cae1-4321-9bf9-16432fc881be">  | <img width="666" alt="Screenshot 2024-10-28 at 10 36 55 PM" src="https://github.com/user-attachments/assets/d416e64f-4619-48af-a2a3-a563aad3c2f5"> |
+| <img width="659" alt="Symbolic Links" src="https://github.com/user-attachments/assets/1f4e6110-d43e-4c09-acc7-d5c3296112b7"> |<img width="659" alt="Symbolic Links Renamed" src="https://github.com/user-attachments/assets/b4955c15-fcd5-47da-a6e9-234379a84435"> |
 
 ## Creating the Symbolic Links on Mac (Linux)
 
@@ -94,7 +94,7 @@ ln -s /Users/leandroledesma/Library/CloudStorage/ /Users/leandroledesma/Document
 *TimesServer Ex:*
 
 ```
-ln -s /Volumes/Grigorenko_ONR-MPAB  /Users/leandroledesma/Documents/Github/ONR_MBAP
+ln -s /Volumes/Grigorenko_ONR-MPAB/data  /Users/leandroledesma/Documents/Github/ONR_MBAP
 ```
 
 ## Creating the Symbolic Links on Windows (TIMES)
