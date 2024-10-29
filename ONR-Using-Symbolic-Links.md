@@ -1,6 +1,6 @@
 # Overview
 
-To explain the concept of symbolic links and how they are necessary to work on the ONR-MPAB scripts.
+To explain the concept of symbolic links and how they are necessary to work on the ONR-MPAB scripts. The first half of the document explains some background informations related to pathways and symbolic links and the second half is the instructions for creating them in either Windows or Mac.
 
 ## Jargon to learn
 
@@ -9,7 +9,7 @@ To explain the concept of symbolic links and how they are necessary to work on t
 3. ***relative pathways***
 4. ***symbolic links***
 
-
+# Background Information
 
 ## What are pathways? (Absolute)
 
@@ -64,58 +64,48 @@ Symbolic Links are a great solution that get around this pathway problem. Essent
 Let's look at the example with Script2 created by Jeanna that cleans or scores CFIT data. Jeanna is running the R script from her 'ONR_MBAP' repository, and within that script there is an absolute pathway (`C:/Users/Jeanna/Documents/All_Projects/ONR/CFIT.xlsx/`) that tells her computer where the CFIT data is located. Now this works perfect for Jeanna, but it makes it very difficult for her to share the code with others for the issues mentioned in the previous section. What could be done instead is for Jeanna to create a symbolic link, which will essentially create a "ONR" folder inside of her repository that will teleport her directly to `C:/Users/Jeanna/Documents/All_Projects/ONR/CFIT.xlsx/`
 
 
-## Symbolic Link Example
-
-Here is an example of how symbolic links work. The following demonstration was done on a Macbook Pro since I do not have the admin rights to create them on a TIMES computer (boo!). Fortunately I do have admin rights on my own personal Macbook, but it would have been nice to show this using Windows since that is what our TIMES computers are using (the concept tho is still the same nonetheless). 
-
-Let's first take a look inside the 'ONR_MBAP' repository saved on my local computer. Notice the path location to where my scripts are saved. This pathway is: `/Users/leandroledesma/Documents/Github/ONR_MBAP`.
-
-<img width="650" alt="Screenshot 2024-10-02 at 7 52 35 PM" src="https://github.com/user-attachments/assets/5009c2d7-9104-46a6-ab58-436499240ccd">
-
-Now let's look inside the folder where the data I need to access is located. The pathway for this data is:  `/Users/leandroledesma/Documents/Data`
-
-<img width="650" alt="Screenshot 2024-10-02 at 7 55 14 PM" src="https://github.com/user-attachments/assets/f4d4076f-1cee-4cc3-b8de-754c9cc383a3">
-
-Again, we will **NOT** save any data inside of our local repository **AND** I unfortunately cannot change the working directory directly to `/Users/leandroledesma/Documents/Data` or else the script will not work for anyone else. Thus, I created a symbolic link to get around this. Here is an easy way to go about creating one using Terminal on Mac (for Windows this will be done using the Command Prompt).
-
-First, I obtained the absolute pathway to where my local repository is and the absolute pathway to where my data is located. I saved both of these pathways inside of a text file just to help me stay organized. Next, I used the following code to create a symbolic link `ln -s /path/to/data/file /path/to/localRepository`. This code is basically saying, I want you to create a shortcut of this folder that contains my data inside the folder that keeps all of my scripts.
-
-<img width="650" alt="Screenshot 2024-10-02 at 8 10 05 PM" src="https://github.com/user-attachments/assets/ba15a04d-246e-4afd-8999-a9bba8e42405">
-
-Finally, I copied and pasted the code into Terminal and pressed enter. Below is a snippet of what it looked like for my computer. 
-
----
-<img width="574" alt="Screenshot 2024-10-02 at 8 10 50 PM" src="https://github.com/user-attachments/assets/17c0464a-a341-4029-969b-477dd3293bd5">
-
----
-And now we can see that the folder "Data" is now inside my local repository. How cool is that!? If I click inside of it, it instantly transports me to where the file 'SharePointIDs.xlsx' is located, which is what I really care about. Again, it teleports me to where the data is located, it did NOT save data in the local repository. Also notice that the icon for "Data" is a bit different. It looks like a folder icon, but it has a black arrow in the bottom left corner- this shows that it's a symbolic link.
-
-<img width="650" alt="Screenshot 2024-10-02 at 8 07 03 PM" src="https://github.com/user-attachments/assets/7c3b9856-433e-4638-8b9d-8f0e3c984af0">
-
-Now that this works! I can show you how powerful this little change is. I know it was a lot of reading to get to this point- but really all of this reading was just to run that one line of code above in the Terminal and to understand why it is important.
-
-Below is an R script that essentially shows the incorrect and correct way to read in 'SharePointIDS.xlsx' on my local computer. On the top part is how I would be tempted to do it if I did not care about sharing. At the bottom I have the correct way, a code line that utilizes the symbolic link to open the file. 
-
-<img width="444" alt="Screenshot 2024-10-02 at 8 20 27 PM" src="https://github.com/user-attachments/assets/a643cb9d-29d3-4bce-9239-074e815d3b05">
-
-## I Now Understand Symbolic Links, What's Next?
-
-Every person working on ONR related scripts will need to create three symbolic links and each one will have to be named the same. The symbolic link names are **SharePoint1**, **SharePoint2** and **TimesServer**. Each symbolic link will teleport the user to a different directory that contains all the data needed to run the scripts.
-
-SharePoint1 will point to a directory that contains the SharePointIDs, SharePoint2 will point to a directory that contains the demographic information from screeners, and TimesServer will contain the rest of the data that is automatically saved on the TIMES server (Ex: EEG, Qualtrics, VR, etc.). 
-
-Every script created will have to go to at least one of those directories mentioned that contain data. Examples of what your code might look after you get the symbolic links set on your computer. Also, make sure your working directory is set to your 'ONR_MBAP' or this will not work.
+# Creating Symbolic Links
 
 
-- Ex1: `read_excel("TimesServer/Data/Raw/Qualtrics/CFIT_Raw.xlsx")`
-- Ex2: `read.csv("TimesServer/Data/Raw/VR_CSVs/UH-ONR2/020/2023_26_01_12_50_35.csv")` 
-- Ex3: `read_excel("SharePoint1/PilotIDs.csv")` 
-- Ex4: `read_excel("SharePoint2/Study Screening.xlsx",sheet = "Qualified")` 
+## Two Symbolic Links are Needed
 
-<img width="847" alt="Screenshot 2024-10-03 at 12 40 16 AM" src="https://github.com/user-attachments/assets/ecdee947-248c-4b08-b843-0b7c241bc71d">
+For the ONR project, two symbolic links will be needed. The first will contain the pathway to data from two SharePoints and the second for data that is saved on the server. We will call the first symbolic link **SharePoint**, and a prerequisite to creating the link is to have the [UH-ONR - Documents](https://uofh.sharepoint.com/sites/ONR-IndividualDifferencesinResponsetoStressBehavioralandNeur/Shared%20Documents/Forms/AllItems.aspx?FolderCTID=0x012000E9690651C2A04F448F443190A5A931A6&id=%2Fsites%2FONR%2DIndividualDifferencesinResponsetoStressBehavioralandNeur%2FShared%20Documents%2FGeneral) and the [UH ONR Scheduling - General](https://uofh.sharepoint.com/sites/UHONRScheduling/Shared%20Documents/Forms/AllItems.aspx?FolderCTID=0x012000D05C7B453811BB41BB2C170B61DD071C&id=%2Fsites%2FUHONRScheduling%2FShared%20Documents%2FGeneral) SharePoints added as a shortcut to your local computer using OneDrive. The second symbolic link will be called **TimesServer**. Both symbolic links will be added to your ONR_MBAP repository. They will look like shortcut icons, and you will have to rename them to **SharePoint** and **TimesServer**. 
 
-## Recap of Everything Mentioned
+| Symbolic Links  | Symbolic Links Renamed |
+| ------------- | ------------- |
+| <img width="666" alt="Screenshot 2024-10-28 at 10 36 20 PM" src="https://github.com/user-attachments/assets/05e8f8e0-cae1-4321-9bf9-16432fc881be">  | <img width="666" alt="Screenshot 2024-10-28 at 10 36 55 PM" src="https://github.com/user-attachments/assets/d416e64f-4619-48af-a2a3-a563aad3c2f5"> |
 
-The goal for people working on scripts for ONR data is to share their code with each other and not the processed data. I should be able to download someone's code to score some type of data (ex: heart rate data) and it work on my computer after I set my working directory to 'ONR_MBAP'. The biggest obstacle that prevents this is the inclusion of absolute pathways within scripts- these pathways work for one individual but no one else. To get around this, we can all use symbolic links of the same name that point to the location of data within our local computers or the TIMES server. Thus, when trying to read an excel file created by Jeanna, instead of the script containing the code `read_excel("C:/Users/Jeanna/Documents/All_Projects/ONR/PilotIDs.xlsx")` it will contain the name of the symbolic link within the repository that transports the user to the location of the data `read_excel("SharePoint1/PilotIDs.xlsx")`. 
+## Creating the Symbolic Links on Mac (Linux)
 
-Additionally, since we will be running Main scripts, which are R scripts that ask other R scripts to run (Ex: R script that cleans CFIT, another that cleans ASVAB, one that adds Pilot status to demographics, etc.), we will use relative pathways to find those scripts that are nested in folders within 'ONR_MBAP' and not use absolute pathways to call them. 
+There are three parts to the symbolic link on Mac:
+
+   - Write 'ln -s'
+   - followed by 'Pathway to where the data is saved'
+   - followed by 'Pathway to where your local ONR-MBAP repository is saved'
+
+These parts need to be added into the Terminal window to create the symbolic links which will appear in your ONR-MBAP repository. Then change the names as directed above. You can right click on Finder and copy the absolute pathways to a text file, and then copy them into the Terminal. 
+
+*SharePoint Ex:*
+```
+ln -s /Users/leandroledesma/Library/CloudStorage/ /Users/leandroledesma/Documents/Github/ONR_MBAP
+
+```
+
+*TimesServer Ex:*
+
+```
+ln -s /Volumes/Grigorenko_ONR-MPAB  /Users/leandroledesma/Documents/Github/ONR_MBAP
+```
+
+## Creating the Symbolic Links on Windows (TIMES)
+
+*SharePoint Ex:*
+```
+mklink /D "C:\Users\leandroledesma\Documents\Github\ONR_MBAP" "C:\Users\leandroledesma\Library\CloudStorage"
+```
+
+*TimesServer Ex:*
+```
+mklink /D "C:\Users\leandroledesma\Documents\Github\ONR_MBAP" "C:\Users\leandroledesma\Library\CloudStorage"
+```
+
