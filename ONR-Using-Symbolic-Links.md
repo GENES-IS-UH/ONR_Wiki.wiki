@@ -87,7 +87,7 @@ These parts need to be added into the Terminal window to create the symbolic lin
 
 *SharePoint Ex:*
 ```
-ln -s /Users/leandroledesma/Library/CloudStorage/ /Users/leandroledesma/Documents/Github/ONR_MBAP
+ln -s /Users/leandroledesma/Library/CloudStorage/OneDrive-UniversityOfHouston /Users/leandroledesma/Documents/Github/ONR_MBAP
 
 ```
 
