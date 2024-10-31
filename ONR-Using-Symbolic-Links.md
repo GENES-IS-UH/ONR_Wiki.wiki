@@ -101,11 +101,16 @@ ln -s /Volumes/Grigorenko_ONR-MPAB/data  /Users/leandroledesma/Documents/Github/
 
 *SharePoint Ex:*
 ```
+cd C:\Users\lledesma.TIMES\Documents\GitHub\ONR_MBAP
 
+mklink /D SharePoint "C:\Users\lledesma.TIMES\OneDrive - University Of Houston"
 ```
 
 *TimesServer Ex:*
-```
 
+```
+cd C:\Users\lledesma.TIMES\Documents\GitHub\ONR_MBAP
+
+mklink /D TimesServer "\\files.times.uh.edu\labs\Grigorenko_ONR-MPAB\Data"
 ```
 
