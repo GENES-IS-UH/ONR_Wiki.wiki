@@ -24,4 +24,10 @@ This page is really more for Leo to keep track of information from MobaXterm to 
 
 - We will create a copy an existing script that already does this and modify it to reduce some of its restrictions. 
 
+## Running the code
+- Go to the directory of where your script is saved in first!
 
+```
+matlab -nodisplay -nosplash -r "run('SmallEEG_Investigation_MobaXterm.m'); exit;" | tail -n +11
+
+```
