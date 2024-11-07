@@ -20,4 +20,8 @@ This page is really more for Leo to keep track of information from MobaXterm to 
 
 ## Patient 0
 
-- The first script that will be used to identif
+- The first script that will be used in MobaXterm is a functional script that opens all XDF files in both rooms for both GnG and Nback data and reports some descriptives about the file and then save this information as an excel file to be viewed.
+
+- We will create a copy an existing script that already does this and modify it to reduce some of its restrictions. 
+
+
