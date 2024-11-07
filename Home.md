@@ -5,6 +5,7 @@ Welcome to the ONR wiki!
 
 - ONR Using GitHub protocol: [ONR Using Github Protocol](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Using-Github-Protocol)
 - ONR Using Symbolic Links protocol [ONR Using Symbolic Links](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Using-Symbolic-Links)
+- ONR Using MobaXterm protocol [ONR using MobaXterm protocol](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-using-MobaXterm-protocol)
 
 ## Protocols:
 
