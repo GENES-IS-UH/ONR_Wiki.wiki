@@ -16,3 +16,8 @@ This page is really more for Leo to keep track of information from MobaXterm to 
 
 - I will be running some scripts on MobaXterm by essentially copying other the scripts manually, editing them a little bit, and then copying over those changes manually to the scripts on MATLAB. The idea is that the scripts will be modified to include an argument names 'Moba'. Is this argument is saved to yes then a different section of line code will be used to for the pathways that point to data.
 
+- The code, however, MUST WORK AND BE FULLY FUNCTIONAL ON THE TIMES COMPUTER BEFORE SENDING IT TO MOBAXTERM. We will not do any debugging on the scripts that are copied over, they must be fully functional.
+
+## Patient 0
+
+- The first script that will be used to identif
