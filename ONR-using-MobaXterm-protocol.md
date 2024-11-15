@@ -13,6 +13,26 @@ This page is really more for Leo to keep track of information from MobaXterm to 
 - This symbolic link points me to `C:\Users\lledesma.TIMES\Documents\GitHub\ONR_MBAP`. Notice how the slashes differ whether its on Windows or on MobaXterm, this is because the latter uses linux terminology.
 - You can open Matlab by typing in 'matlab' on the command line
 
-## Testing Parallel Processing on MATLAB
+## Testing Parallel Processing in MATLAB
 
-We will be 
+We will be testing parallel processing in MATLAB. From my understanding, in the long run cleaning EEG files, which can take hours to do one at a time, can be more efficient to clean if the scripts are ran in parallel instead of sequential.
+
+*Sequential Processing*
+
+```
+for
+end
+```
+
+*Parallel Processing*
+
+```
+parfor
+end
+```
+
+|   Script Task    | Files Num  | Sequential (time elapse) | Parallel (time elapse) |
+| ------- | ----- | ----- | ----- |
+|  Cleaning Script with ICA |   3 GnG Color and Shape |    |   |
+
+
