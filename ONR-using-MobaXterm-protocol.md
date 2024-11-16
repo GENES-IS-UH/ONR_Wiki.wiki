@@ -100,7 +100,7 @@ T2b - T1b
 
 |   Files   |  Computer      |  File Type |  EEG Duration |  Sequential |  Parallel   |  Computational Difference | 
 | ------- | ----- | ----- | ----- |---- |---- |---- |
-|  3    |   RA  |  Color and Shape (GnG)  |  ~11 min  | 33 min |  4.17 min  |   33/4.17 =  7.9 times faster  |
+|  3    |   RA  |  Color and Shape (GnG)  |  ~11 min each | 33 min |  4.17 min  |   33/4.17 =  7.9 times faster  |
 
 ## Stress on Resources
 
@@ -111,3 +111,12 @@ T2b - T1b
 | 3  | <img width="731" alt="Screenshot 2024-11-16 at 2 20 52 AM" src="https://github.com/user-attachments/assets/52796c3d-51e8-46f7-b2f9-c69cd354e913"> |<img width="731" alt="Screenshot 2024-11-16 at 2 14 25 AM" src="https://github.com/user-attachments/assets/630954e2-07ab-4545-b12d-ff62d06b3085">|
 
 - Amazingly, running ICA sequentially causes up 50-95 CPU load but running ICA in parallel causes a 5-15 CPU load.
+
+
+## How long does it take to run several files (with ICA)
+
+|   Files   |  Computer      |  File Type |  EEG Duration |  Parallel   |  Resource Demanding | 
+| ------- | ----- | ----- | ----- |---- |---- |
+|  10    |   RA  |  Color and Shape (GnG)  |  ~110 min total |  4.57 min   | CPU Load: 5-15    |
+|  20    |   RA  |  Color and Shape (GnG)  |  ~220 min total |  6.02 min   | CPU load: 12-20    |
+|  30    |   RA  |  Color and Shape (GnG)  |  ~330 min total |  7.25 min    | CPU load:  5-15   |
