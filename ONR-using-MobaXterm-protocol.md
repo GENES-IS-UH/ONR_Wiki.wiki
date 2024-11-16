@@ -15,7 +15,7 @@ This page is really more for Leo to keep track of information from MobaXterm to 
 
 ## Testing Parallel Processing in MATLAB
 
-We will be testing parallel processing in MATLAB. From my understanding, in the long run cleaning EEG files, which can take hours to do one at a time, can be more efficient to clean if the scripts are ran in parallel instead of sequential.
+We will be testing parallel processing in MATLAB with dummy data.
 
 *Sequential Processing*
 
@@ -31,8 +31,83 @@ parfor
 end
 ```
 
-|   Script Task    | Files Num  | Sequential (time elapse) | Parallel (time elapse) |
+*Code Used for Testing*
+
+```
+n = 200;
+A = 500;
+a = zeros(1,n);
+b = zeros(1,n);
+
+T1a = datetime('now');
+for i = 1:n
+    a(i) = max(abs(eig(rand(A))));
+end
+T2a = datetime('now');
+
+T1b = datetime('now');
+parfor i = 1:n
+    b(i) = max(abs(eig(rand(A))));
+end
+T2b = datetime('now');
+
+T2a - T1a
+T2b - T1b
+```
+- Different values of n will be used to investigate computation time 
+
+*Table 1 | Sequential vs Parallel Processing in MATLAB*
+
+|   n   |  Computer | Sequential (sec) | Parallel (sec)   |   Computational Difference |       
+| ------- | ----- | ----- | ----- | ---- |
+|  250  |  MacBook Pro (8 cores)   |  33   |  5  | 33/5 = 6.6 times faster |
+|  500  |  MacBook Pro (8 cores)   |  62   |  11  | 62/11 = 5.6 times faster |
+|  750  |  MacBook Pro (8 cores)   |  93  |  16 |  93/16 = 5.8 times faster |
+|  2000  |  MacBook Pro (8 cores)   |  239  | 45  | 239/45 = 5.5 times faster |
+
+- **Conclusion**: Parallel processing on a MacBook with 8 cores is more than 5 times faster than processing in sequence. 
+
+
+*Code Used for Testing*
+
+```
+n = 250;
+A = 500;
+a = zeros(1,n);
+b = zeros(1,n);
+
+T1b = datetime('now');
+parfor i = 1:n
+    b(i) = max(abs(eig(rand(A))));
+end
+T2b = datetime('now');
+
+T2b - T1b
+```
+
+*Table 2 | Parallel Processing in MATLAB between PCs*
+
+|   n   | MacBook Pro (8 cores) | RA (72 cores) |   Computational Difference | 
 | ------- | ----- | ----- | ----- |
-|  Cleaning Script with ICA |   3 GnG Color and Shape |  33.37 min  |   |
+|  250    |   5s  |  83s  |  RA: 83/5 =  16.6 times slower  |
+|  2500    |   56s  |  5s  |  RA: 56/5 =  11.2 times faster |
+|  5000    |   94s  |  11s  |  RA: 94/11 = 8.5 times faster  |
+
+- Did not increase n anymore than 5,000 because MacBook Pro became hot and made loud fan noises.
 
 
+## Testing EEG Cleaning Parallel Processing in MATLAB
+
+|   Files   |  Computer      |  File Type |  EEG Duration |  Sequential |  Parallel   |  Computational Difference | 
+| ------- | ----- | ----- | ----- |---- |---- |---- |
+|  3    |   RA  |  Color and Shape (GnG)  |  ~11 min  | 33 min |  4.17 min  |   33/4.17 =  7.9 times faster  |
+
+## Stress on Resources
+
+- Continuing from above
+
+|   Files   |  Sequential     |  Parrallel |
+| ------- | ----- | ----- |
+| 3  | <img width="731" alt="Screenshot 2024-11-16 at 2 18 46 AM" src="https://github.com/user-attachments/assets/7416a927-eee7-466a-8eb2-f0bbf1075101"> |<img width="731" alt="Screenshot 2024-11-16 at 2 14 25 AM" src="https://github.com/user-attachments/assets/630954e2-07ab-4545-b12d-ff62d06b3085">|
+
+- Amazingly, running ICA sequentially causes up 50-95 CPU load but running ICA in parallel causes a 5-15 CPU load.
