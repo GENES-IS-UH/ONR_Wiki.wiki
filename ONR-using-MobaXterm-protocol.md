@@ -108,6 +108,6 @@ T2b - T1b
 
 |   Files   |  Sequential     |  Parrallel |
 | ------- | ----- | ----- |
-| 3  | <img width="731" alt="Screenshot 2024-11-16 at 2 18 46 AM" src="https://github.com/user-attachments/assets/7416a927-eee7-466a-8eb2-f0bbf1075101"> |<img width="731" alt="Screenshot 2024-11-16 at 2 14 25 AM" src="https://github.com/user-attachments/assets/630954e2-07ab-4545-b12d-ff62d06b3085">|
+| 3  | <img width="731" alt="Screenshot 2024-11-16 at 2 20 52 AM" src="https://github.com/user-attachments/assets/52796c3d-51e8-46f7-b2f9-c69cd354e913"> |<img width="731" alt="Screenshot 2024-11-16 at 2 14 25 AM" src="https://github.com/user-attachments/assets/630954e2-07ab-4545-b12d-ff62d06b3085">|
 
 - Amazingly, running ICA sequentially causes up 50-95 CPU load but running ICA in parallel causes a 5-15 CPU load.
