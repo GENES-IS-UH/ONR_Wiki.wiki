@@ -33,6 +33,6 @@ end
 
 |   Script Task    | Files Num  | Sequential (time elapse) | Parallel (time elapse) |
 | ------- | ----- | ----- | ----- |
-|  Cleaning Script with ICA |   3 GnG Color and Shape |    |   |
+|  Cleaning Script with ICA |   3 GnG Color and Shape |  33.37 min  |   |
 
 
