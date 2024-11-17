@@ -112,3 +112,13 @@ T2b - T1b
 |  30    |   RA  |  Color and Shape (GnG)  |  ~330 min total |  7.25 min    | CPU load:  5-15   |
 
 - **Conclusion**: RA has the potential to clean several EEG files in an extremely short amount of time and should be used for everything EEG cleaning or processing related. 
+
+## Part 5: Difference in parallel processing duration between copied files and files linked from the server?
+
+|   Files   |  Computer      |  File Type |  EEG Duration |  Computation Approach  |  Copied_XDF |  Server_XDF   | 
+| ------- | ----- | ----- | ----- |---- |---- |--- |
+|  10    |   RA  |  Color and Shape (GnG)  |  ~110 min total |  Parallel   | 4.57 min   |  7.22 min |
+|  20    |   RA  |  Color and Shape (GnG)  |  ~220 min total |  Parallel   |  6.02 min    |  6.45 min |
+|  30    |   RA  |  Color and Shape (GnG)  |  ~330 min total |  Parallel   |  7.25 min   |  8.37 min  |
+
+**Conclusion**: Running parallel processing is faster on copied XDF files than going through the server- however, not by a lot. 
