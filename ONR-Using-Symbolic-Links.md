@@ -114,3 +114,12 @@ cd C:\Users\lledesma.TIMES\Documents\GitHub\ONR_MBAP
 mklink /D TimesServer "\\files.times.uh.edu\labs\Grigorenko_ONR-MPAB\Data"
 ```
 
+## Creating the Symbolic Links on MobaXTerm
+
+- The number after user will be different for everyone. 
+- The simlink will be called 'Data' and it will have to be renamed to 'TimesServer'
+
+```
+ln -s "/var/run/user/956605010/gvfs/smb-share:server=files.times.uh.edu,share=labs/Grigorenko_ONR-MPAB/Data/" "/home/lledesma@times.uh.edu/ONR_MBAP/"
+
+```
