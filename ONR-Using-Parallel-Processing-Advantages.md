@@ -121,4 +121,13 @@ T2b - T1b
 |  20    |   RA  |  Color and Shape (GnG)  |  ~220 min total |  Parallel   |  6.02 min    |  6.45 min |
 |  30    |   RA  |  Color and Shape (GnG)  |  ~330 min total |  Parallel   |  7.25 min   |  8.37 min  |
 
-**Conclusion**: Running parallel processing is faster on copied XDF files than going through the server- however, not by a lot. 
+**Conclusion**: Running parallel processing is faster on copied XDF files than going through the server- however, not by a lot.
+
+
+## Part 6: Parallel Processing Times for Marker Extraction
+
+|   Files   |  Computer      |  File Type |  EEG Duration |  Computation Approach  |  Cores Used   | Resources Demanded |  Duration |
+| ------- | ----- | ----- | ----- |---- |--- |--- | -- |
+|  10    |   RA  |  Full GnG and Nback  |  ~550 min total |  Parallel   |  72   |  2-5%  |  23.31 min  |
+|  20    |   RA  |  Full GnG and Nback   |  ~1,100 min total |  Parallel   |  72   |    |     |
+|  30    |   RA  |  Full GnG and Nback   |  ~1,650 min total |  Parallel   |   72   |    |   |
