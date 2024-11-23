@@ -128,6 +128,8 @@ T2b - T1b
 
 |   Files   |  Computer      |  File Type |  EEG Duration |  Computation Approach  |  Cores Used   | Resources Demanded |  Duration |
 | ------- | ----- | ----- | ----- |---- |--- |--- | -- |
-|  10    |   RA  |  Full GnG and Nback  |  ~550 min total |  Parallel   |  72   |  2-5%  |  23.31 min  |
-|  20    |   RA  |  Full GnG and Nback   |  ~1,100 min total |  Parallel   |  72   |    |     |
-|  30    |   RA  |  Full GnG and Nback   |  ~1,650 min total |  Parallel   |   72   |    |   |
+|  3    |   SAS  |  Full GnG and Nback  |  ~550 min total |  Serial   |  12   |     |    |
+|  3    |   SAS  |  Full GnG and Nback  |  ~550 min total |  Parallel   |  12   |     |    |
+|  10    |   SAS  |  Full GnG and Nback  |  ~550 min total |  Parallel   |  12   |     |    |
+|  20    |   SAS  |  Full GnG and Nback   |  ~1,100 min total |  Parallel   |  12   |     |      |
+|  30    |   SAS  |  Full GnG and Nback   |  ~1,650 min total |  Parallel   |   12   |     |         |
