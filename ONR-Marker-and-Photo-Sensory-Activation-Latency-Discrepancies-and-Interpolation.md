@@ -24,23 +24,34 @@ The **third** part will create an excel sheet that will be used to shift the mar
 
 - The 'number' variable indicates the sequence/order of events in the data.
 - The 'type' variable indicates the stimulus type.
-- The 'latency' variable is the most important (for the purposes of this script) because if gives us information about when in time the stimulus was presented. 
-- In this example, the smallest value in 'latency' is 310 and the largest value is 1,671,023. 
-- When looking at the length of the EEG recording `EEG.xmax` and divide it by 60, we know the recording is 55.7 minutes long. 
-- When we take the max 'latency' value of 1,671,023 and divide it by 500 (sampling rate) * 60, we also get 55.7. Therefore, we can conclude that the 'latency' variable is giving us the seconds in time when the stimulus is being presented times the sampling rate of 500. 
-- For this example we used the data of `001_Day1_GnG.set` from the 'EEG_DATA_WITH_MARKERS_UNSYNCHRONIZED' directory. 
+- The 'latency' variable tells us at what second the marker appeared *times* the sampling rate (500)
+- The 'init_time' variable tells us at what second the marker appeared
+- This information was taken from `001_Day1_GnG.set` from the 'BadMarkerNames_01' directory. 
 
 ## Part 2: The Photo Sensor 
 
 - A Photo Sensor is used for all EEG recordings and its data is saved in 'AUX_3'
 - This information in MATLAB is specifically saved as row 35 of the data Matrix (unless a tester placed it in the wrong Aux location).
-- Visually PhotoSensory activity looks like larger plateau spike that occur periodically in the data (Plots below had breathing and heart data removed, and noisy channels interpolated). 
+- Visually, photoSensory activity looks like larger plateau spike that occur periodically in the data (Plots below had breathing and heart data removed, and noisy channels interpolated). 
 
 | 001_Day1_GnG  | 020_Day2_Nback| 030_Day1_GnG|
 | ------------- | ------------- |------------- |
 |<img width="400" alt="Screenshot 2024-11-25 at 9 30 58 AM" src="https://github.com/user-attachments/assets/6eb8780e-9017-427b-826c-7c47a57bb48c"> | <img width="400" alt="Screenshot 2024-11-25 at 9 01 24 AM" src="https://github.com/user-attachments/assets/4a48e5a3-d25e-430c-879a-387151aec1f2"> | <img width="400" alt="Screenshot 2024-11-25 at 9 07 13 AM" src="https://github.com/user-attachments/assets/55b06b96-f626-490f-b6f7-b5f42e543263">|
 
 - Notice that in some cases the markers are near Photo Sensor activation and in other cases they are not!
+
+- If we were to graph the distribution of normalized photo sensor values, we would have a **bimodal** distribution. The large frequency on the left side of the graph (70% > x) indicates when the photo sensor was not active and the smaller but still present peak at the right side of the plot indicates photo sensor activation (10% > x). If the photo sensor did not receiving any activation, then its distribution of normalized values would look normally distributed, with no bin being greater than 20%. We can use these metric to 
+    - Identify when photo sensor activation occurred
+    - Identify which files have poor/no photo sensor activation
+
+
+| Good Photo Sensor Activation | Still  Good Photo Sensor Activation| No Photo Sensor Activation|
+| ------------- | ------------- |------- |
+| ![Screenshot 2024-11-25 at 3 38 13 PM](https://github.com/user-attachments/assets/8ac0b5be-6acb-4554-978e-7848976fe5db) |  ![Screenshot 2024-11-25 at 3 39 11 PM](https://github.com/user-attachments/assets/599409a1-7e0c-4563-bc17-46f8924a64d6)   | ![Screenshot 2024-11-25 at 3 40 05 PM](https://github.com/user-attachments/assets/00972045-c273-405f-87e9-d6594784d3d2) |
+
+
+
+
 
 - Let's say we want to understand the photosensor data better. Since it is so larger, we can save a portion of it as an object and then manually view the values in that object. Let's say we are interested in the first 1,000 datapoints. We can use the following code `Photo_Sensor_Snip = EEG.data(35,1:1000);`
 - We notice that for the most part, the first few hundred columns have values around 5,000. It is only at column number 324 where we see a shift and the number 5,000 skyrockets tremendously. This large spike in the value represents Photo Sensor activity.
