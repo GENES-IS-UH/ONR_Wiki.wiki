@@ -9,6 +9,7 @@ The **second** part will be investigating the median latency difference between 
 The **third** part will create an excel sheet that will be used to shift the markers over in the next script. 
 
 
+
 # Understanding what is going on manually
 
 ## Part 1: The variables behind Marker (Events) information 
@@ -17,9 +18,9 @@ The **third** part will create an excel sheet that will be used to shift the mar
 - You can obtain the name and the frequency of all markers/events in EEGLAB by using the `pop_squeezevents(EEG)` function (Only works if you have ERPLAB downloaded). 
 - You can access information about these events by clicking on EEG in the workspace, then the blue number in the event row. The output table will look similar to what is below. 
 
-
-![EEG event](https://github.com/Private-Projects237/ONR/assets/81386436/0883acc1-fea4-4583-bd0b-8a6b13f66c7b)
-
+| EEG.event|
+|--------|
+|<img width="845" alt="Screenshot 2024-11-25 at 9 17 05 AM" src="https://github.com/user-attachments/assets/038407f4-bb3c-429e-9d5d-f7bff25faa6c">|
 
 - The 'number' variable indicates the sequence/order of events in the data.
 - The 'type' variable indicates the stimulus type.
@@ -32,7 +33,15 @@ The **third** part will create an excel sheet that will be used to shift the mar
 ## Part 2: The Photo Sensor 
 
 - A Photo Sensor is used for all EEG recordings and its data is saved in 'AUX_3'
-- This information in MATLAB is specifically saved as row 35 of the data Matrix (which includes everything, all channels, respiration belt, and heart data). However, there is always the possibility someone saved photosensor data in a different AUX than 3. In those cases, manual inspection will be needed. 
+- This information in MATLAB is specifically saved as row 35 of the data Matrix (unless a tester placed it in the wrong Aux location).
+- Visually PhotoSensory activity looks like larger plateau spike that occur periodically in the data (Plots below had breathing and heart data removed, and noisy channels interpolated). 
+
+| 001_Day1_GnG  | 020_Day2_Nback| 030_Day1_GnG|
+| ------------- | ------------- |------------- |
+|<img width="400" alt="Screenshot 2024-11-25 at 9 30 58 AM" src="https://github.com/user-attachments/assets/6eb8780e-9017-427b-826c-7c47a57bb48c"> | <img width="400" alt="Screenshot 2024-11-25 at 9 01 24 AM" src="https://github.com/user-attachments/assets/4a48e5a3-d25e-430c-879a-387151aec1f2"> | <img width="400" alt="Screenshot 2024-11-25 at 9 07 13 AM" src="https://github.com/user-attachments/assets/55b06b96-f626-490f-b6f7-b5f42e543263">|
+
+- Notice that in some cases the markers are near Photo Sensor activation and in other cases they are not!
+
 - Let's say we want to understand the photosensor data better. Since it is so larger, we can save a portion of it as an object and then manually view the values in that object. Let's say we are interested in the first 1,000 datapoints. We can use the following code `Photo_Sensor_Snip = EEG.data(35,1:1000);`
 - We notice that for the most part, the first few hundred columns have values around 5,000. It is only at column number 324 where we see a shift and the number 5,000 skyrockets tremendously. This large spike in the value represents Photo Sensor activity.
 
