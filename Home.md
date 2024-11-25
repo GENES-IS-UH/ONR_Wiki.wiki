@@ -89,16 +89,29 @@ The CSV files containing performance for the GnG and Nback for all subjects for 
 - Scoring performance for the GnG and Nback: [GnG and N-back scoring](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/VR-GnG-and-N%E2%80%90back-Scoring)
 
 
-### Main Script (Section 4): Copies and paste .XDF files in separate directory
+# XDF/EEG Preprocessing Pipeline (Part 1)
 
-- Copying the .XDF files over for Mobi lab usage: [ONR Copying GnG and Nback.XDF files over](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Copying-GnG-and-Nback-.XDF-files-over)
+This section will describe some of the processing that needs to occur to the EEG data and other streams before data can be cleaned. We will start by explaining the location of the data, their structure, and modifications that are needed before cleaning can begin. Additionally, we will showcase an exclusion criteria embedded into the code, to prevent processing files that do not need to be processed. 
 
-# EEG Preprocessing Pipeline (Part 1)
+### Step 1: Reading the XDF files
 
-The following section highlights the EEG cleaning and data processing pipeline. The analyses will be saved separately. 
+- XDF files for the GnG and Nback contain information for the following 6 streams:
+    - EEG recording (actiCHamp)
+    - Marker information (for the EEG and eye tracking)
+    - Left joystick movement
+    - Right joystick movement
+    - Eye tracking
+    - VR headset movement
 
-## Part 1: Adding Markers to EEG data
+Each of these files need to be read in and saved respectively. Additionally, we can use the opportunity to merge EEG and marker streams together.
 
+## Part 1: Saving Streams and Adding Markers to EEG data
+
+- ***Disclaimer:*** Do not run part 2 if part 1 is not yet completed. This may result in partial exported marker files!
+
+<img width="929" alt="Screenshot 2024-11-24 at 7 31 51 PM" src="https://github.com/user-attachments/assets/90de9348-5dc2-455c-940c-6e0515aea19e">
+
+## Part 2: Synchronizing and Renaming Markers
 
 ---
 
