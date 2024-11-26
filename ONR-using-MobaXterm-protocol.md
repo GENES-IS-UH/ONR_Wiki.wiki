@@ -38,3 +38,12 @@ git config --global user.email "you@example.com"
 
 ```
 
+### MATLAB 2021b
+
+```
+% Location for this version of matlab
+cd /opt/matlab/R2021b/bin
+
+% to open it once inside the directory
+./matlab
+```
