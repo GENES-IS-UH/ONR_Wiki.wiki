@@ -106,10 +106,19 @@ This section will describe some of the processing that needs to occur to the EEG
 Each of these files need to be read in and saved respectively. Additionally, we can use the opportunity to merge EEG and marker streams together.
 
 ## Part 1: Saving Streams and Adding Markers to EEG data
-
-- ***Disclaimer:*** Do not run part 2 if part 1 is not yet completed. This may result in partial exported marker files!
+---
 
 <img width="929" alt="Screenshot 2024-11-24 at 7 31 51 PM" src="https://github.com/user-attachments/assets/90de9348-5dc2-455c-940c-6e0515aea19e">
+
+---
+
+The full scripts for this section are available here: [ONR-MBAP AddingMarkersToEEG](https://github.com/GENES-IS-UH/ONR_MBAP/tree/main/Preprocessing/AddingMarkersToEEG)
+- ***Disclaimer:*** Do not run part 2 if part 1 is not yet completed. This may result in partial exported marker files!
+- MATLAB Script: Extracting the markers from EEG data: [Outdated; ONR Extracting Markers from .XDF Files Using MoBi (Manually)](https://github.com/LeoLedesma237/LeoWebsite/wiki/Outdated;-ONR-Extracting-Markers-from-.XDF-Files-Using-MoBi-(Manually))
+- MATLAB Script: Loading and saving streams through MoBILab: [ONR Loading and Saving Streams (MoBILab)](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Loading-and-Saving-Streams-(MoBILab)) 
+- MATLAB Script: Introducing Markers into EEG data: [ONR Introducing Markers into EEG data](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Introducing-Markers-into-EEG-data)
+- MATLAB Script: Identifying and merging files that are split into two or more recordings: [ONR Merging Split Files](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Merging-Split-Files)
+
 
 ## Part 2: Synchronizing and Renaming Markers
 
@@ -123,9 +132,7 @@ Each of these files need to be read in and saved respectively. Additionally, we 
 ---
 
 
-- MATLAB Script: Extracting the markers from the GnG EEG data: [Outdated; ONR Extracting Markers from .XDF Files Using MoBi (Manually)](https://github.com/LeoLedesma237/LeoWebsite/wiki/Outdated;-ONR-Extracting-Markers-from-.XDF-Files-Using-MoBi-(Manually))
-- MATLAB Script: Introducing Markers into EEG data: [ONR Introducing Markers into EEG data](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Introducing-Markers-into-EEG-data)
-- MATLAB Script: Identifying and merging files that are split into two or more recordings: [ONR Merging Split Files](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Merging-Split-Files)
+
 - MATLAB Script: Understanding marker and photo sensory activation latency discrepancies and interpolation: [ONR Marker and Photo Sensory Activation Latency Discrepancies and Interpolation](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Marker-and-Photo-Sensory-Activation-Latency-Discrepancies-and-Interpolation)
 - MATLAB Script: Shifting the markers to the initial photo sensor activations: [ONR Shifting Markers to Photo Sensor Activation](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Shifting-Markers-to-Photo-Sensor-Activation)
 - MATLAB Script: Renaming markers and tracking their frequency GnG: [ONR Renaming GnG Markers](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Renaming-Markers)
