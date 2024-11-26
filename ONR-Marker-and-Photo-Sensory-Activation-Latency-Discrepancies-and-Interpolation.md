@@ -41,7 +41,7 @@ The **third** part will create an excel sheet that will be used to shift the mar
 - Notice that in some cases the markers are near Photo Sensor activation and in other cases they are not!
 
 - If we were to graph the distribution of normalized photo sensor values, we would have a **bimodal** distribution. The large frequency on the left side of the graph (70% > x) indicates when the photo sensor was not active and the smaller but still present peak at the right side of the plot indicates photo sensor activation (10% > x). If the photo sensor did not receiving any activation, then its distribution of normalized values would look normally distributed, with no bin being greater than 20%. We can use these metric to 
-    - Identify when photo sensor activation occurred
+    - Identify when photo sensor activation occurred 
     - Identify which files have poor/no photo sensor activation
 
 
@@ -49,38 +49,30 @@ The **third** part will create an excel sheet that will be used to shift the mar
 | ------------- | ------------- |------- |
 | ![Screenshot 2024-11-25 at 3 38 13 PM](https://github.com/user-attachments/assets/8ac0b5be-6acb-4554-978e-7848976fe5db) |  ![Screenshot 2024-11-25 at 3 39 11 PM](https://github.com/user-attachments/assets/599409a1-7e0c-4563-bc17-46f8924a64d6)   | ![Screenshot 2024-11-25 at 3 40 05 PM](https://github.com/user-attachments/assets/00972045-c273-405f-87e9-d6594784d3d2) |
 
+### How do we do this?
+
+- Normalize the photo sensor data and use a custom made frequency table function to obtain the frequency and percentage of photo sensor activation within specified bins. 
+
+| Good Photo Sensor Activation (001_Day1_GnG.set)| No Photo Sensor Data (028_Day3_GnG.set) |
+| ------------- | ------------- |
+| ![Screenshot 2024-11-26 at 12 41 56 AM](https://github.com/user-attachments/assets/d3a8de50-6504-40d5-a601-5ba6645cb170) |![Screenshot 2024-11-26 at 12 45 07 AM](https://github.com/user-attachments/assets/6afa8930-3a00-46f2-9565-67cca9f8fc74) |
+
+- From above, notice the table on the left represents the same information as that of the plot. Similarly, the table on the right shows part of a normal distribution curve and has small percentages for each bin.
+
+- For the first table, the highlighted region will represent the raw value of the photo sensor activation (PSA) threshold (this value will changed for each recording). 
+
+## Part 3: Identifying all Photo Sensor Activation (PSA) Latencies.
+
+The code above gives us the full duration of each PSA. We are more interested in the onset of **each** PSA. Therefore, a custom function was created to do provide just the latency of when each PSA occurs.
+
+- `PSA Latencies Onset` indicates exactly when the PSA occurred. For each example, the columns indicate the latency (column 1) and the normalized power from the PS (column 2). 
+
+| PSA Latency Onset | Ex: Before 464 | Ex: During 464 | ex: Before 547| Ex: During 547|
+|---------------|--------|--------|--------|----|
+| ![Screenshot 2024-11-26 at 1 05 36 AM](https://github.com/user-attachments/assets/b8a314e3-5136-4cb2-939c-14da77c4c917) | ![Screenshot 2024-11-26 at 1 02 36 AM](https://github.com/user-attachments/assets/760c3394-96b9-4274-b39b-8d8608490cc0) | ![Screenshot 2024-11-26 at 1 03 09 AM](https://github.com/user-attachments/assets/2f1832f5-ae64-460b-a6dd-fbc8be96c1cc) | ![Screenshot 2024-11-26 at 1 04 04 AM](https://github.com/user-attachments/assets/45e275ae-e64a-445c-a1fd-06bf727fa2f1) |![Screenshot 2024-11-26 at 1 04 33 AM](https://github.com/user-attachments/assets/9ba44a46-2b13-43de-872d-3f12dd5e49f3) |
 
 
 
-
-- Let's say we want to understand the photosensor data better. Since it is so larger, we can save a portion of it as an object and then manually view the values in that object. Let's say we are interested in the first 1,000 datapoints. We can use the following code `Photo_Sensor_Snip = EEG.data(35,1:1000);`
-- We notice that for the most part, the first few hundred columns have values around 5,000. It is only at column number 324 where we see a shift and the number 5,000 skyrockets tremendously. This large spike in the value represents Photo Sensor activity.
-
-![Photo Sensory Snip 1](https://github.com/Private-Projects237/ONR/assets/81386436/0639814a-4282-463f-a2cf-996aaaaeaad0)
-
-While this makes sense and we might be tempted to write code where if the value is much greater than 5,000 we indicate that a Photo Sensor activation, we do not know if that will be the case for all recordings. Thus, we will need to standardize this somehow. Another solution will be to divide every single value by 5,000, but in reality we will do it by the **median** value of the recording. The advantage of using the median is that this will represent the most common value present in the data, which should represent baseline. This will transform every value where there is no photo sensor activation into 1, and a value much greater than 1 will be present when there is activation. 
-
-- In code we have done just that `Photo_Sensor_Snip2 = EEG.data(35,1:1000)/median(EEG.data(35,1:1000));` and when reviewing the data we see that now when the photo sensor activates it quickly jumps from 1 to 3 and then shortly stays stable around 28. 
-
-![Photo Sensory Snip 2](https://github.com/Private-Projects237/ONR/assets/81386436/305bfc4c-7a36-4fbe-b413-67e787e1c7ef)
-
-- The last thing to identify is what the column numbers represent for the Photo Sensor data. These column numbers are not specific for the photo sensor, but for the whole data Matrix which includes everything. Therefore, this gives us a clue that these values are related to time in some way. The largest value for the column in this dataset is 1,671,022 and is obtained by using this function `size(EEG.data)`. 
-
-- When we take the value 1,671,022 and divide it by 500 (sampling rate) and by 60, we get the value 55.7. Again, this is the expected length in minutes of the EEG recording. Therefore, the column numbers from the Photo Sensor data can be used to tell us when in time they took place. 
-- This means the column number 324 is equal to 324 seconds * sampling rate. Therefore, if we divide it by the sampling rate of 500 we are left with 648 milliseconds. This was when the photo sensor was first activated in this GnG EEG file. 
-
-
-## Part 3: Identifying all Photo Sensor Activation Latencies.
-
-We need to identify not when the photo sensor is active throughout the recording but specifically the exact time (latency) of when it is first activated. Photo sensor data contains redundancy since they are not quick spikes- instead they are plateaus that continue after stimulus presentation. In the example above we would say that the spike occurs at column 324 or 325 yet it remains elevated for many more columns to come. To obtain the initial latency of photo sensor activation then we need to do the following:
-
-1) Obtain the column numbers when the photo sensor is activated and save them as a vector.
-2) Identify when the column numbers in this vector have a decent skip- this will indicate a break point
-3) Extract the column numbers only for those break points- they represent the exact start of the photo sensor activation.
-
-Below is an example in R of what this data frame will look like. (This was created using dummy data)
-
-<img width="317" alt="Screen Shot 2024-06-21 at 8 46 55 PM" src="https://github.com/Private-Projects237/ONR/assets/81386436/d02336c9-b0e6-458e-9a7e-e58766bf4879">
 
 
 ## Part 4: Shifting Markers
