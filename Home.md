@@ -115,8 +115,8 @@ Each of these files need to be read in and saved respectively. Additionally, we 
 The full scripts for this section are available here: [ONR-MBAP AddingMarkersToEEG](https://github.com/GENES-IS-UH/ONR_MBAP/tree/main/Preprocessing/AddingMarkersToEEG)
 - ***Disclaimer:*** Do not run part 2 if part 1 is not yet completed. This may result in partial exported marker files!
 - MATLAB Script: Loading and saving streams through MoBILab: [ONR Loading and Saving Streams (MoBILab)](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Loading-and-Saving-Streams-(MoBILab)) 
+- MATLAB Script: Exporting Text Files
 - MATLAB Script: Introducing Markers into EEG data: [ONR Introducing Markers into EEG data](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Introducing-Markers-into-EEG-data)
-- MATLAB Script: Identifying and merging files that are split into two or more recordings: [ONR Merging Split Files](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Merging-Split-Files)
 
 
 ## Part 2: Synchronizing and Renaming Markers
