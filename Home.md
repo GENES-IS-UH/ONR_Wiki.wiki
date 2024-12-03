@@ -173,11 +173,7 @@ Thus, we need a system that keeps track of EEG file and identify how far they ma
 
 
 
-# Temporarily archived
 
+## Tests
 
-## Pilot Analyses
-
-- MATLAB Script: Extracting the markers from EEG data: [Outdated; ONR Extracting Markers from .XDF Files Using MoBi (Manually)](https://github.com/LeoLedesma237/LeoWebsite/wiki/Outdated;-ONR-Extracting-Markers-from-.XDF-Files-Using-MoBi-(Manually))
-- View the script for Pilot Analysis between Current and Former (RMarkdown): [Pilot Analysis: Current vs Former](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/Pilot-Analysis:-Current-vs-Former)
-
+- Testing Preprocessing .xdf files using small files [xdf preprocessing tests](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/xdf-preprocessing-tests)
