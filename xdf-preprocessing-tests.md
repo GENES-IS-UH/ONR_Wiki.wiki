@@ -31,13 +31,18 @@ To test the .xdf preprocessing pipeline using small .xdf files. This will speed 
 | 284_Day2_Nback.xdf |  12  | 126 |  2  |
 
 
-### Test Design
+## Test Design
 
 - We will create a test directory that mocks the folder structure of the main directory
 - We will have outputs for the data processed serially and for the data processed in parallel
 - All test will be run on the SAS computer with these following requirements
     - MATLAB v9.8.0.1359463 (R2020a)
     - 
+
+## Test Layout
+
+A directory 'TESTS' has been created with the same filenames as in the regular ONR_MBAP directory. 
+
 
 # Adding Markers to EEG
 
