@@ -30,6 +30,7 @@ To test the .xdf preprocessing pipeline using small .xdf files. This will speed 
 | 274_Day1_Nback_2.xdf |  11  |  144 |  1   | 
 | 284_Day2_Nback.xdf |  12  | 126 |  2  |
 
+- Files that have '_2' had their names changed to not include them- or else the could would not run on them.
 
 ## Test Design
 
