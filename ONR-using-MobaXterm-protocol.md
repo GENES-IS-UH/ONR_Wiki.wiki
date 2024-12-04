@@ -29,6 +29,7 @@ This page is really more for Leo to keep track of information from MobaXterm to 
 - Add those changes by either `git add <filename>` or `git add .`
 - You will then need to commit your changes `git commit -m "Describe your changes here"`
 - Lastly, you will need to push your changes so others can see them `git push`
+- If you want to discard the changes then use `git checkout -- myfile.txt`
 
 - If you have issues with committing your changes, you may need to do the following first and then recommit the changes and then push.
 
