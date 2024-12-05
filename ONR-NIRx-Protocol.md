@@ -24,12 +24,18 @@
 - A long black cable with green tape
 - Gets connected to NIR scoutx and the EEG computer.
 
-
-### fNIRS Easy Caps
+### Building the fNIRS Easy Caps
 - Each cap has holes in it
 - We will use the configuration to insert stabilizers (the things that go inside of it- two types)
 - When creating the cap, insert the stabilizers to the 'ONRpilotMontage/standard.pdf' image
 - On the montage, sources are 'red' and detectors are 'blue'.
+
+### Building the Optode Holder (Optode Sandwich) 
+- Pick an optode location to function as a reference (Optode Holder location)
+- Pick a gromit, corresponding stabilizer, a label (red or blue), and chain links
+- Take the gromit and insert the label and chain links needed. Afterwards, add the stabilizer to create the Optode holder
+- Place the optode holder on the correct location on the fNIRS Easy Cap
+
 
 # Getting Started
 - Open NIRx NIRStar
