@@ -25,10 +25,25 @@
 - Gets connected to NIR scoutx and the EEG computer.
 
 
+### fNIRS Easy Caps
+- Each cap has holes in it
+- We will use the configuration to insert stabilizers (the things that go inside of it- two types)
+- When creating the cap, insert the stabilizers to the 'ONRpilotMontage/standard.pdf' image
+- On the montage, sources are 'red' and detectors are 'blue'.
+
 # Getting Started
-- Open NIR Start
-- Configure hardware (something top)
-- Click on a montage
+- Open NIRx NIRStar
+- Configure Hardware > Topo Layout 
+- Here we see our layout of source-detector pairs
+- Click Ok and then Continue
+
+
+
+
+
+## To-Do
+- How to clean the optodes
+
 
 
 
