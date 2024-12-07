@@ -36,3 +36,32 @@ AllStreams_list.export2eeglab(actiStreamNum, markerStreamNum);
 | Export Table  | 
 | ------------- | 
 | <img width="399" alt="Screenshot 2024-11-27 at 4 12 45 AM" src="https://github.com/user-attachments/assets/8d261765-5772-42e8-8d2d-4e6bf30c5af2">| 
+
+
+### Quality Control Measures
+
+We only want full files to be processed. This means that files that are fragmented (_2, _3), are recovered, old, or test files must not be processed until their status gets resolved. 
+
+### Deleting MoBI Files
+
+An argument is available to delete all MoBI files that do not contain an EEG file within them. We will expect some of MoBI folders to not contain EEG, this occurs when testers fail to include it in the recording. However, it seems reasonable that if there was a crash during parallel processing, that partial data would be saved in a folder. This could potentially be caught by a missing EEG file. Thus, deleting them will allow the code to re-process it correctly. 
+
+### Main Error Handling
+
+- The try-catch code allows the parfor loop to continue to operate when presented with an error for an iteration. 
+
+```
+try 
+   
+catch 
+  
+end
+```
+
+
+### Specific Error Handling
+
+- `if` and `continue` statements are used to note specific types of errors while not disrupting the parfor loop. These errors are:
+- Empty streams (None of the 6 streams are within the .xdf file)
+- Missing EEG stream
+- Missing marker stream
