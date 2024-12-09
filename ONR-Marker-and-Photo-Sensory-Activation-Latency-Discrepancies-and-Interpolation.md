@@ -30,32 +30,49 @@ The **third** part will create an excel sheet that will be used to shift the mar
 
 ## Part 2: The Photo Sensor 
 
-- A Photo Sensor is used for all EEG recordings and its data is saved in 'AUX_3'
+- **Photo Sensor** activity should be included with all of the EEG recordings in 'AUX_3'
 - This information in MATLAB is specifically saved as row 35 of the data Matrix (unless a tester placed it in the wrong Aux location).
-- Visually, photoSensory activity looks like larger plateau spike that occur periodically in the data (Plots below had breathing and heart data removed, and noisy channels interpolated). 
+- Visually, photoSensory activity looks like large plateau spikes that occur periodically in the data, typically near the markers but not directly on top of them.  
 
-| 001_Day1_GnG  | 020_Day2_Nback| 030_Day1_GnG|
-| ------------- | ------------- |------------- |
-|<img width="400" alt="Screenshot 2024-11-25 at 9 30 58 AM" src="https://github.com/user-attachments/assets/6eb8780e-9017-427b-826c-7c47a57bb48c"> | <img width="400" alt="Screenshot 2024-11-25 at 9 01 24 AM" src="https://github.com/user-attachments/assets/4a48e5a3-d25e-430c-879a-387151aec1f2"> | <img width="400" alt="Screenshot 2024-11-25 at 9 07 13 AM" src="https://github.com/user-attachments/assets/55b06b96-f626-490f-b6f7-b5f42e543263">|
-
-- Notice that in some cases the markers are near Photo Sensor activation and in other cases they are not!
-
-- If we were to graph the distribution of normalized photo sensor values, we would have a **bimodal** distribution. The large frequency on the left side of the graph (70% > x) indicates when the photo sensor was not active and the smaller but still present peak at the right side of the plot indicates photo sensor activation (10% > x). If the photo sensor did not receiving any activation, then its distribution of normalized values would look normally distributed, with no bin being greater than 20%. We can use these metric to 
-    - Identify when photo sensor activation occurred 
-    - Identify which files have poor/no photo sensor activation
+| 001_Day1_GnG  | 002_Day1_Nback|
+| ------------- | ------------- |
+|<img width="550" alt="Screenshot 2024-11-25 at 9 30 58 AM" src="https://github.com/user-attachments/assets/df352caa-f0dc-4b80-908d-8bcd5d117fc2"> | <img width="550" alt="Screenshot 2024-11-25 at 9 01 24 AM" src="https://github.com/user-attachments/assets/cf76ab80-5eed-4968-9672-1b4ff1dfccb2"> 
 
 
-| Good Photo Sensor Activation | Still  Good Photo Sensor Activation| No Photo Sensor Activation|
-| ------------- | ------------- |------- |
-| ![Screenshot 2024-11-25 at 3 38 13 PM](https://github.com/user-attachments/assets/8ac0b5be-6acb-4554-978e-7848976fe5db) |  ![Screenshot 2024-11-25 at 3 39 11 PM](https://github.com/user-attachments/assets/599409a1-7e0c-4563-bc17-46f8924a64d6)   | ![Screenshot 2024-11-25 at 3 40 05 PM](https://github.com/user-attachments/assets/00972045-c273-405f-87e9-d6594784d3d2) |
+# Error Handling the Photo Sensor
+
+## Part 1: No Photo Sensor Data
+
+- This means that the photo sensor was failed to be plugged into 'AUX3' or that the light from the computer was not being capture by the photo sensor (ex: the window to view eye calibration obstructed it). 
+
+- Visually we can see that 'AUX3' is flatlined in '012_Day2_GnG'. Plotting the distribution of the photo sensor shows a normal curve, which is different from a recording with photo sensor data, which is more bimodal. 
+
+- Code is able to identify files with photo sensor data from those without. 
+
+| No Photo Sensor Activation (012_Day2_GnG) | No Photo Sensor Activation (012_Day2_GnG)| Good Photo Sensor Activation (001_Day1_GnG)|
+| ------------- | ------------- |--------- |
+|<img width="400" alt="Screenshot 2024-11-25 at 9 30 58 AM" src="https://github.com/user-attachments/assets/a8946078-7269-447b-873e-317fd02f322b"> | <img width="400" alt="Screenshot 2024-11-25 at 9 30 58 AM" src="https://github.com/user-attachments/assets/47f9f748-2e3c-4a3d-bb87-e2e91cb06136"> | <img width="400" alt="Screenshot 2024-11-25 at 9 30 58 AM" src="https://github.com/user-attachments/assets/142c7d29-f6bb-4e09-b613-36e61d54315c">  |
+
+## Part 2: Bad Photo Sensor Data
+
+- Bad photo sensor data visually looks like a flatline AUX3 with few instances of photo sensor activation.
+- Plotting a histogram of z-scored transformed photo sensor activity we see a large range between 0 and 18.
+- Good photo sensor data when z-scored transformed produced a histogram with values between -.05 and 2.
+
+| Bad Photo Sensor Data (033_Day1_GnG) | No Photo Sensor Activation (033_Day1_GnG)| Good Photo Sensor Activation (001_Day1_GnG)|
+| ------------- | ------------- |-----------|
+|<img width="400" alt="Screenshot 2024-11-25 at 9 30 58 AM" src="https://github.com/user-attachments/assets/67e0c024-26bb-4294-8946-c723291a7fb0"> | <img width="400" alt="Screenshot 2024-11-25 at 9 30 58 AM" src="https://github.com/user-attachments/assets/e0997661-12e4-48a8-9d38-e433351fca93"> | <img width="400" alt="Screenshot 2024-11-25 at 9 30 58 AM" src="https://github.com/user-attachments/assets/7614df33-0537-4424-a179-46485e3699a2">  |
+
+## Photo Sensor Activation and Marker Discrepency
+
+
 
 ### How do we do this?
 
 - Normalize the photo sensor data and use a custom made frequency table function to obtain the frequency and percentage of photo sensor activation within specified bins. 
 
-| Good Photo Sensor Activation (001_Day1_GnG.set)| No Photo Sensor Data (028_Day3_GnG.set) |
-| ------------- | ------------- |
-| ![Screenshot 2024-11-26 at 12 41 56 AM](https://github.com/user-attachments/assets/d3a8de50-6504-40d5-a601-5ba6645cb170) |![Screenshot 2024-11-26 at 12 45 07 AM](https://github.com/user-attachments/assets/6afa8930-3a00-46f2-9565-67cca9f8fc74) |
+
+![Screenshot 2024-12-09 at 12 46 41 AM](https://github.com/user-attachments/assets/1b75fb37-8a6b-45fb-8251-e4d1ec7049ac)
 
 - From above, notice the table on the left represents the same information as that of the plot. Similarly, the table on the right shows part of a normal distribution curve and has small percentages for each bin.
 
@@ -70,7 +87,6 @@ The code above gives us the full duration of each PSA. We are more interested in
 | PSA Latency Onset | Ex: Before 464 | Ex: During 464 | ex: Before 547| Ex: During 547|
 |---------------|--------|--------|--------|----|
 | ![Screenshot 2024-11-26 at 1 05 36 AM](https://github.com/user-attachments/assets/b8a314e3-5136-4cb2-939c-14da77c4c917) | ![Screenshot 2024-11-26 at 1 02 36 AM](https://github.com/user-attachments/assets/760c3394-96b9-4274-b39b-8d8608490cc0) | ![Screenshot 2024-11-26 at 1 03 09 AM](https://github.com/user-attachments/assets/2f1832f5-ae64-460b-a6dd-fbc8be96c1cc) | ![Screenshot 2024-11-26 at 1 04 04 AM](https://github.com/user-attachments/assets/45e275ae-e64a-445c-a1fd-06bf727fa2f1) |![Screenshot 2024-11-26 at 1 04 33 AM](https://github.com/user-attachments/assets/9ba44a46-2b13-43de-872d-3f12dd5e49f3) |
-
 
 
 
