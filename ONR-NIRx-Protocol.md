@@ -24,17 +24,22 @@
 - A long black cable with green tape
 - Gets connected to NIR scoutx and the EEG computer.
 
-### Building the fNIRS Easy Caps
-- Each cap has holes in it
-- We will use the configuration to insert stabilizers (the things that go inside of it- two types)
-- When creating the cap, insert the stabilizers to the 'ONRpilotMontage/standard.pdf' image
-- On the montage, sources are 'red' and detectors are 'blue'.
+# Setting Up the Cap
 
-### Building the Optode Holder (Optode Sandwich) 
-- Pick an optode location to function as a reference (Optode Holder location)
-- Pick a gromit, corresponding stabilizer, a label (red or blue), and chain links
-- Take the gromit and insert the label and chain links needed. Afterwards, add the stabilizer to create the Optode holder
-- Place the optode holder on the correct location on the fNIRS Easy Cap
+
+<img width="425" alt="Screen Shot 2024-07-12 at 4 37 08 PM" src="https://github.com/user-attachments/assets/8c3971a1-1e1d-48e3-b30c-28bc8a9cd2db">
+
+### Placing the Cap
+- Place the cap on the subject's head with the tag showing on the back of the head. Optode holder Red-4 should be centered on the forehead.
+
+### Parting the Hair
+- Take hair partitioning tool and move the hair until you can clearly see the scalp. 
+- This must be done for all the optode holders. 
+
+### Placing the Optodes
+- First start with the source optodes- place each source optode in their corresponding 'red' optode holder- make sure the numbers match. 
+- There are two types of optode holders (grommix). Those that are not concaved require a spring topper to keep the optodes in place. 
+- Next add the detector optodes to their corresponding 'blue' optode holder. Again, use spring toppers for those optode holders that are not concaved. 
 
 
 # Getting Started
@@ -52,4 +57,18 @@
 
 
 
+
+# Building a Cap
+
+### Building the fNIRS Easy Caps
+- Each cap has holes in it
+- We will use the configuration to insert stabilizers (the things that go inside of it- two types)
+- When creating the cap, insert the stabilizers to the 'ONRpilotMontage/standard.pdf' image
+- On the montage, sources are 'red' and detectors are 'blue'.
+
+### Building the Optode Holder (Optode Sandwich) 
+- Pick an optode location to function as a reference (Optode Holder location)
+- Pick a gromit, corresponding stabilizer, a label (red or blue), and chain links
+- Take the gromit and insert the label and chain links needed. Afterwards, add the stabilizer to create the Optode holder
+- Place the optode holder on the correct location on the fNIRS Easy Cap
 
