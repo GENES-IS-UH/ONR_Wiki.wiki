@@ -52,16 +52,16 @@
 
 ### Recording Eyes Open
 - Click on the record button
-- Within the 'C:\NIRx\Data\Eyes_Open'
-- Create a folder with the subjects ID
+- Within the 'C:\NIRx\Data\Eyes_Open' directory
+- Create a folder with the subject's ID number
 - Go inside that folder
 - Add the ID number with '_eyes_open'to the File Name bar. Ex: `001_eyes_open`
 - Click 'Ok'
 
 ### Recording Eyes Closed
 - Click on the record button
-- Within the 'C:\NIRx\Data\Eyes_Closed'
-- Create a folder with the subjects ID
+- Within the 'C:\NIRx\Data\Eyes_Closed' directory
+- Create a folder with the subject's ID number
 - Go inside that folder
 - Add the ID number with '_eyes_open'to the File Name bar. Ex: `001_eyes_closed`
 - Click 'Ok'
