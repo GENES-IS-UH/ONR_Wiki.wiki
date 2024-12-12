@@ -50,12 +50,20 @@
 - On the 'System Setup' screen, click on the 'Refresh button' in the center part top. It will take a second but then colors on the screen will indicate the channel quality. 
 
 
-# Recording the data
+### Recording Eyes Open
 - Click on the record button
-- Within the 'C:\NIRx\Data\'
+- Within the 'C:\NIRx\Data\Eyes_Open'
 - Create a folder with the subjects ID
 - Go inside that folder
-- Add the ID number to the File Name bar
+- Add the ID number with '_eyes_open'to the File Name bar. Ex: `001_eyes_open`
+- Click 'Ok'
+
+### Recording Eyes Closed
+- Click on the record button
+- Within the 'C:\NIRx\Data\Eyes_Closed'
+- Create a folder with the subjects ID
+- Go inside that folder
+- Add the ID number with '_eyes_open'to the File Name bar. Ex: `001_eyes_closed`
 - Click 'Ok'
 
 ## To-Do
