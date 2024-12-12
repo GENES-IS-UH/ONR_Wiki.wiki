@@ -2,12 +2,11 @@
 
 
 
-## Equipment:
+# Equipment
 - NIR scoutx
 - Detector Fiber Cable (2)
 - Source Cable (1)
 - USB connector (1)
-
 
 ### Detector Fiber Cable (Black Protective Lining- thick)
 - We will use 2 Detector Fiber Cables (1 and 2)
@@ -25,7 +24,6 @@
 - Gets connected to NIR scoutx and the EEG computer.
 
 # Setting Up the Cap
-
 
 <img width="425" alt="Screen Shot 2024-07-12 at 4 37 08 PM" src="https://github.com/user-attachments/assets/8c3971a1-1e1d-48e3-b30c-28bc8a9cd2db">
 
@@ -48,13 +46,20 @@
 - Here we see our layout of source-detector pairs
 - Click Ok and then Continue
 
+### How to Check Signal Quality
+- On the 'System Setup' screen, click on the 'Refresh button' in the center part top. It will take a second but then colors on the screen will indicate the channel quality. 
 
 
-
+# Recording the data
+- Click on the record button
+- Within the 'C:\NIRx\Data\'
+- Create a folder with the subjects ID
+- Go inside that folder
+- Add the ID number to the File Name bar
+- Click 'Ok'
 
 ## To-Do
 - How to clean the optodes
-
 
 
 
