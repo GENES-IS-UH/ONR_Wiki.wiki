@@ -66,6 +66,13 @@
 - Add the ID number with '_eyes_open'to the File Name bar. Ex: `001_eyes_closed`
 - Click 'Ok'
 
+
+# Removing the Cap
+
+- First remove the spring toppers- be gentle but they tend to pop off. It helps if you put your finger at the base of the grommit and slowly push of the spring topper. 
+- Then remove the optodes- start with the sources first then the detector to prevent tangling. 
+
+
 ## To-Do
 - How to clean the optodes
 
