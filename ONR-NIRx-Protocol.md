@@ -47,12 +47,12 @@
 - Click Ok and then Continue
 
 ### How to Check Signal Quality
-- On the 'System Setup' screen, click on the 'Refresh button' in the center part top. It will take a second but then colors on the screen will indicate the channel quality. 
+- On the 'System Setup' screen, click on the 'Calibration button' in the center part top. It will take a second but then colors on the screen will indicate the channel quality. 
 
 
 ### Recording Eyes Open
 - Click on the record button
-- Within the 'C:\NIRx\Data\Eyes_Open' directory
+- In the 'C:\NIRx\Data\Eyes_Open' pathway aka folder
 - Create a folder with the subject's ID number
 - Go inside that folder
 - Add the ID number with '_eyes_open'to the File Name bar. Ex: `001_eyes_open`
@@ -60,7 +60,7 @@
 
 ### Recording Eyes Closed
 - Click on the record button
-- Within the 'C:\NIRx\Data\Eyes_Closed' directory
+- In the 'C:\NIRx\Data\Eyes_Closed' pathway aka folder
 - Create a folder with the subject's ID number
 - Go inside that folder
 - Add the ID number with '_eyes_open'to the File Name bar. Ex: `001_eyes_closed`
