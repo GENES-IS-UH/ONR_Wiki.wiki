@@ -50,6 +50,10 @@
 - Click 'Calibrate'
 - Channel connections will 
 
+![NIRxQC](https://github.com/user-attachments/assets/f19bf9c6-3811-40e4-9f3a-48c9601311b5)
+
+
+
 ### Recording Eyes Open
 - Click on the record button
 - In the 'C:\NIRx\Data\Eyes_Open' pathway aka folder
