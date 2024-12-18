@@ -50,7 +50,17 @@
 - Click 'Calibrate'
 - Channel connections will 
 
-![NIRxQC](https://github.com/user-attachments/assets/f19bf9c6-3811-40e4-9f3a-48c9601311b5)
+|Signal Quality Screen|
+|---------------------|
+|<img width="900" alt="Screen Shot 2024-07-12 at 4 37 08 PM" src="https://github.com/user-attachments/assets/f19bf9c6-3811-40e4-9f3a-48c9601311b5">|
+
+- We need to have the channels (rectangles) to be green or yellow- not red. To help with the impedance, you can rotate the optodes on top of the head to move the hair around.
+- The numbers on the channel indicate the source (number on the left) and the detector (number on the right) Ex: '4-7'.
+- In the picture above, we can see that most bad channels share the same left number (source), which is source 5. Thus, we can use the hair partitioner to move the hair underneath that optode.
+
+| Hair Partitioner|
+|-----------------|
+| <img width="300" alt="Screen Shot 2024-07-12 at 4 37 08 PM" src="https://github.com/user-attachments/assets/a23faf66-0353-4922-909c-724809e7634f"> |
 
 
 
