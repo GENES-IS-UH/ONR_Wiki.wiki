@@ -1,12 +1,12 @@
-# Overview
-
-
-
 # Part 1: Equipment
 - NIR scoutx
 - Detector Fiber Cable (2)
 - Source Cable (1)
 - USB connector (1)
+
+### NIRx scoutx (Grey Box)
+- Make sure the NIRx is turned on (green light on the bottom left corner)
+- When no longer in use, turn off the device
 
 ### Detector Fiber Cable (Black Protective Lining- thick; BLUE)
 - We will use 2 Detector Fiber Cables (1 and 2)
@@ -23,15 +23,13 @@
 - A long black cable with green tape
 - Gets connected to NIR scoutx and the EEG computer.
 
-| NIRx Set Up|
-|------------|
-|<img width="400" alt="Screen Shot 2024-07-12 at 4 37 08 PM" src="https://github.com/user-attachments/assets/dda1e3fa-ec43-4cea-b5fd-95867960d00f">|
 
-- Make sure the NIRx is turned on (green light on the bottom left corner)
+|  NIRx Cap  | NIRx Cable Set Up|
+|-----|------------|
+| <img width="375" alt="Screen Shot 2024-07-12 at 4 37 08 PM" src="https://github.com/user-attachments/assets/87196344-c279-4ddb-ab37-bad030a18530">   |<img width="375" alt="Screen Shot 2024-07-12 at 4 37 08 PM" src="https://github.com/user-attachments/assets/dda1e3fa-ec43-4cea-b5fd-95867960d00f">|
+
 
 # Part 2: Setting Up the Cap
-
-<img width="425" alt="Screen Shot 2024-07-12 at 4 37 08 PM" src="https://github.com/user-attachments/assets/8c3971a1-1e1d-48e3-b30c-28bc8a9cd2db">
 
 ### Placing the Optodes on the Cap 
 - First start with the detecter optodes. Pick one detecter optode cable and populate the optodes on their corresponding blue optode holders- make sure the numbers on the cables and the numbers on the optode holders match. When inserting an optode into the cap, use a spring topper to keep the optode in place. They should click in with a little bit of pressure. Then repeat for the detector optodes in the second cable. Also be mindful to not tangle to cables while placing in the optodes (picture below)- we want the cables to look almost like a jellyfish. 
@@ -69,7 +67,7 @@
 | <img width="300" alt="Screen Shot 2024-07-12 at 4 37 08 PM" src="https://github.com/user-attachments/assets/a23faf66-0353-4922-909c-724809e7634f"> |
 
 
-
+# Part 4: Recording fNIRS Data
 ### Recording Eyes Open
 - Click on the record button
 - In the 'C:\NIRx\Data\Eyes_Open' pathway aka folder
@@ -87,7 +85,7 @@
 - Click 'Ok'
 
 
-# Removing the Cap
+# Part 5: Removing the Cap
 
 - First remove the spring toppers- be gentle but they tend to pop off. It helps if you put your finger at the base of the grommit and slowly push of the spring topper. 
 - Then remove the optodes- start with the sources first then the detector to prevent tangling. 
@@ -98,8 +96,7 @@
 
 
 
-# Building a Cap
-
+# MISC
 ### Building the fNIRS Easy Caps
 - Each cap has holes in it
 - We will use the configuration to insert stabilizers (the things that go inside of it- two types)
