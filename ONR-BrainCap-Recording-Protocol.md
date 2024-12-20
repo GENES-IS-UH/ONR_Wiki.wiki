@@ -6,41 +6,39 @@ This page will give some detailed information about the BrainCap and how to coll
 - BrainCap
 - Black USB to micro-USB cable
 
-## BrainCap
+## BrainCap and Black USB Cable
 
 The cap contains 22 boxes which have nodes inside of them. In each node there are four receptors and one transmitter. When placing the cap, start with the front nodes. Place them above the eyebrows and ask the participant to onto the seams of the cap. Take the back part of the cap and pull it down until it fits nicely. Then tell the participant to place on the chin strap. 
 
-| BrainCap  |   
-|-------------------|
-|<img width="430" alt="Screen Shot 2024-06-23 at 12 08 31 PM" src="https://github.com/user-attachments/assets/a37289fe-e1cc-42ed-ac78-cbe495fd9d14">|
-
-## Black USB wire
+| BrainCap  |  Black USB wire| 
+|-------------------|-----------------|
+|<img width="430" alt="Screen Shot 2024-06-23 at 12 08 31 PM" src="https://github.com/user-attachments/assets/a37289fe-e1cc-42ed-ac78-cbe495fd9d14">| <img width="430" alt="Screen Shot 2024-06-23 at 12 08 31 PM" src="https://github.com/user-attachments/assets/7524ea83-6877-4622-9b5f-d3f323e3e4e8">|
 
 Take wire and connect the micro USB part to the black box on the BrainCap on its underside. The USB part gets connected to the back of the EEG computer.
 
-| Black USB wite  |   
-|-------------------|
-|<img width="430" alt="Screen Shot 2024-06-23 at 12 08 31 PM" src="https://github.com/user-attachments/assets/7524ea83-6877-4622-9b5f-d3f323e3e4e8">|
-
-
-
-# MATLAB
+# Part 2: Running PONIR APP
 
 Open MATLAB (B version) and follow this directory:
 - C:/Users/uhonr/BrainCap/App
-
 In the Command Window type in 'ponir_app'
 
-This will open up the UI Figure Window. Click on the correspond COM number (Room1 = COM6; Room2 = COM3) and the press 'Connect'. If successful the message 'BrainCap found at COM6'. Afterwards click on the tap on top called 'Quality Control'. There you will see the Responding Nodes- make sure all 22 are present if not disconnect and reconnect the BrainCap USB to the computer (wait 30 seconds before reconnecting). Press 'start' if all nodes are present. The nodes on the screen will light up into different colors (similar to impedance in BrainVision Recorder):
+This will open up the UI Figure Window. The COM number should be set to 7. Press 'Connect'. 
 
-- Red: Bad Quality (Full Readjustment, go one in deeper)
-- Yellow: Sub-par Quality (Wiggle the node or go one in deeper)
-- Green: Good Quality
+Next click on 'Quality Control' and press 'start'. The colors will indicate the quality of the channels. Adjust the nodes to see if that increases the channel quality (green = good; yellow = okay; red = bad). To adjust the node, grab the plastic base of the node and pull it gently towards you and use your other finger to turn the tab on the top to the right to unlock it. Next push down on the gear and pin it to the next lower setting by turning it back to the left. Afterwards close and reopen the 'ponir_app' and run the Quality Control again. 
 
-## Readjusting the nodes
+# Part 3: Starting a Recording Session
 
-Grab the plastic base of the node. Pull it gently towards you and use your other finger to turn the tab on the top to the right to unlock it. Next push down on the gear and pin it to the next lower setting by turning it back to the left. Afterwards close and reopen the 'ponir_app'.
+![Ponir_app](https://github.com/user-attachments/assets/85b964f2-075e-4d04-a48f-2bd8edf25585)
 
-## All nodes are green
+Go back to the 'Main Panel' tab and set the 'Scan Duration' to 300 seconds (~5 minutes). The recording cannot be stopped once initiated. If it crashes, note the information and start the recording again with the difference of 300 seconds and the initial recording.
 
-Go back to the 'Main Panel' tab
+All recordings will be automatically saved in
+- C:\Users\uhonr\BrainCap (There is a shortcut to it in the Neuroimaging Pilot directory)
+
+After a recording session is done, go to the pathway above and rename the file. Use the following notation:
+- `Ex: 001_eyes_open_BC`
+- `Ex: 001_eyes_closed_BC`
+
+If multiple recordings were needed for one condition (ex: two recordings for eyes open), then rename them to the following
+- `Ex: 001_eyes_open_BC_1`
+- `Ex: 001_eyes_open_BC_2`
