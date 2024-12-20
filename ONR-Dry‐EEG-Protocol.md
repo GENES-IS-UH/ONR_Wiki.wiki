@@ -76,6 +76,8 @@ The battery will be located below the amplifier and it is typically being charge
 
 Open BrainVision Recorder by clicking on the green icon on the computer's desktop. This application will not open if the amplifier is not being powered (by the battery) and if the electrode bundle is not plugged into the amplifier. If there are issues opening this application then disconnect and reconnect the amplifier to the battery.
 
+![BVR](https://github.com/user-attachments/assets/0c0773bf-d9af-420a-bc6b-1b4bc0e79210)
+
 Open workspace: **'dry_EEG_2.rwksp'**
 
 Picking the correct workspace is important because it provides the following:
@@ -104,28 +106,19 @@ Hover over the frontal electrodes (including the ground) and make sure they are 
 
 ## Step 10: Fixing remaining noisy electrodes
 
-Following the steps from above will lead to better data quality. Eventually there will be a few channels left that need to
+Following the steps from above will lead to better data quality. Eventually there will be a few channels left that need to be further focused on. You will have to find them! 
 
-![BrainRecording2](https://github.com/user-attachments/assets/a37f791d-6501-4173-9bb3-f26b98d553ac)
-
-To find which electrodes need more work on the cap, you can use the image below as a guide. From the noisy electrodes above, FC1, C3, CP6, CP2, Cz, FC2, F4 and a couple of others need more attention. The image below informs you of where the electrodes on the cap are- keep in mind these will have numbers so use your best judgment to guess where the channel is. Once found, wiggle it around a bit and look visually at the screen, if found the electrode should skyrocket out of view. 
-
-Additionally, the electrode names also give you clues about where to look. These names start with a letter (F = frontal, C = central, T = temporal, P = Parietal, O = Occipital) which give you information about the scalp region they are located in. If you see FC then that would mean FrontalCentral. The numbers themselves in the name give in you information about lateralization, with even numbers being on the right side of the scalp and odd on the left. If the name ends with a 'z' then that means it is in the midline of the cap. 
+Electrode names indicate the position of the electrodes on the head. The letter (F = frontal, C = central, T = temporal, P = Parietal, O = Occipital) indicates the scalp region while the numbers tell you how far the electrode is from the midline (the bigger the number, the father away it is). Additionally, odd numbers are on the left side and even numbers on the right. Electrodes ending in a 'z' represent the midline. 
 
 **TP9** and **TP10** are the electrodes behind the ears. 
 
-![10-20SystemImage](https://github.com/user-attachments/assets/443a5977-d2d7-4204-b69a-f4be0acae2c6)
+![Screenshot 2024-08-09 093445](https://github.com/user-attachments/assets/b541af26-f9b0-4377-8415-0eb7bead82f3)
 
+In a few cases, noisy channels might be due to a participants thick hair. In these cases replace the yellow QuickBit with a red one. 
 
-In cases where some electrodes continue to look noisy, this indicates that there is a poor connection between the QuickBit and the participant's scalp. If there is a braid in the way preventing this connection, then move QuickBit around the brain for it to make contact with the scalp. If the QuickBit is not long enough to do so, you can always remove the QuickBit (yellow) and replace it with a red one. Please only do this for electrodes TP9 TP10 or other electrodes that are close to the edge of the cap- do not do this for electrodes that required the full cap to be removed. 
-
-
-<img width="573" alt="Screen Shot 2024-07-12 at 5 28 44 PM" src="https://github.com/user-attachments/assets/2e4aa00e-f207-45e6-97d2-4671776a1961">
-
-
-Once everything is corrected for, the final data should look like below. If so you can begin the recording. Notice the scale is still the same at 100 microVolts. 
-
-![BrainRecording3](https://github.com/user-attachments/assets/92604950-1412-45a4-93ce-13621871fb1d)
+| Acceptable Data Quality|
+|------------------------|
+|![BrainRecording3](https://github.com/user-attachments/assets/92604950-1412-45a4-93ce-13621871fb1d)|
 
 ## Step 11: Explaining EEG movement artifacts to the participant
 
