@@ -88,7 +88,7 @@ Click here to learn how to create a new workspace: [Creating a Workspace for Dry
 
 ## Step 8: Checking Ground in impedance viewer
 
-Hover over the frontal electrodes (including the ground) and make sure they are not more than 500 kOhms, if less that this is good. 
+Hover over the frontal electrodes (including the ground) and make sure they are not more than 500 kOhms! The other electrodes should be more than 500 kOhms- that is not an issue. 
 
 ## Step 9: Monitor (Eye) Mode and Setting Good Connections
 
@@ -98,15 +98,13 @@ Hover over the frontal electrodes (including the ground) and make sure they are 
 - After this is done, the quality of the electrodes should look better than when initially started
 
 
-| Bad Data Quality|  Better Data Quality    |
+| Bad Data Quality|  Better Data Quality (But Still Needs Work)  |
 |-----------------|-------------------------|
-|                 |                         |
-
+| <img width="550" alt="Screen Shot 2024-07-12 at 4 44 38 PM" src="https://github.com/user-attachments/assets/eadc8e6d-97ff-46a3-ad6d-84b11848e87d">| <img width="550" alt="Screen Shot 2024-07-12 at 4 44 38 PM" src="https://github.com/user-attachments/assets/a3300fb6-441d-4117-a85b-5bee61114234">                        |
 
 ## Step 10: Fixing remaining noisy electrodes
 
-
-After you twist in several electrodes and move the electrodes around in a left/right up/down or squiggly motion, you will see visually that the data quality will start to improve. Eventually there will be a few electrodes that will look considerably noisier than the rest, this is an indication that you are almost done. The next step is to go to these noisy electrodes one by one and either twist them in more or wiggle them around until better connections are made. 
+Following the steps from above will lead to better data quality. Eventually there will be a few channels left that need to
 
 ![BrainRecording2](https://github.com/user-attachments/assets/a37f791d-6501-4173-9bb3-f26b98d553ac)
 
