@@ -24,7 +24,7 @@ If the protocol is memorized then used the following steps below in order. For m
 
 Take a measuring tape and wrap it around the top of the head, then use the value in centimeters to pick the appropriate cap size. 
 
-<img width="400" alt="Screen Shot 2024-07-12 at 4 24 20 PM" src="https://github.com/user-attachments/assets/9a2bcc69-04c7-4cbc-b077-67b40cf54978">
+<img width="400" alt="Screen Shot 2024-07-12 at 4 24 20 PM" src="https://github.com/user-attachments/assets/e1b410f4-4446-4685-8995-ba1726d11797">
 
 
 There are four caps available:
@@ -36,22 +36,20 @@ Pick the cap size that contains the circumference measurement within its range. 
 
 ## Step 2: Inserting the electrodes/ground into the cap 
 
-Sit on a chair and place the electrode bundle *splitter box* on the back of your neck with the clip making contact with your neck. This will ensure that the electrodes 1-16 are on the left side of you and the electrodes 17-32 are on the right side. Take the cap (you do not need Bob) and position it in front of you with the black gear facing away from you and gears 16, 17, 18 being closest. Take every individual electrode and screw/twist them into the correct gear number **about halfway**. Make sure the numbers on the tags of the electrodes are the same as the numbers on the gears across the cap. Do not place the wrong electrode in the wrong gear- this error cannot be fixed nor identified in post. When finished, do the same with the ground electrode (black) and twist it into the black gear. Also be gentle with the process- the material is cheap and breaks easily. 
-
-To screw in an electrode, place the electrode in its respective gear then turn that gear clockwise with your thumb and index finger while adding a little pressure on the top of the electrode with your other hand. 
-
-<img width="375" alt="Screen Shot 2024-07-12 at 12 26 26 PM" src="https://github.com/user-attachments/assets/9632c1ac-159a-45e5-8b05-a21fb29f78a1"> 
-
-<img width="425" alt="Screen Shot 2024-07-12 at 4 37 08 PM" src="https://github.com/user-attachments/assets/df4b791b-6817-4731-8d86-5199b3da4e9d">
+Sit on a chair and place the electrode bundle *splitter box* on the back of your neck with the clip making contact with your neck. This will ensure that the electrodes 1-16 are on the left side of you and the electrodes 17-32 are on the right side. Take the cap and position it in front of you with the black gear facing away from you and gears 16, 17, 18 being closest. Take every individual electrode and screw/twist them into the correct gear number **about halfway**. Make sure the numbers on the tags of the electrodes are the same as the numbers on the gears across the cap. When finished, take the ground electrode (black) and twist it into the black gear. Also be gentle with the process- the material is cheap and breaks easily. 
 
 
-## Step 3: Inserting the flat QuickBits into frontal electrodes
+## Step 3: Inserting the Flat QuickBits into frontal electrodes
 
 There are three types of QuickBits that can be placed onto the electrode tips. By default, electrodes 2-31 should have the medium yellow QuickBits already placed in (they can be taken out). For electrodes 1 (Fp1), 32 (Fp2), and the ground, we should use the flat heads. Underneath the cap, insert the flat heads into each electrode- add a little bit of pressure to do this. Again this is done after the electrodes have already been screwed in. 
 
-<img width="400" alt="Screen Shot 2024-07-12 at 4 26 38 PM" src="https://github.com/user-attachments/assets/91ba573c-33fc-43be-a7cd-fd5351bf484a">
+| 3 Types of QuickBits |Underside of the dry-EEG Cap|
+|--------------|----------------------------|
+|<img width="400" alt="Screen Shot 2024-07-12 at 4 26 38 PM" src="https://github.com/user-attachments/assets/ef19ee2a-0c8e-4ef8-a824-f6e9d2a7ad6d">|<img width="350" alt="Screen Shot 2024-07-12 at 4 26 38 PM" src="https://github.com/user-attachments/assets/420fd394-3aa7-42fd-9065-a17267fa2609"> |
 
-
+- Flat: Good for the forehead region
+- Yellow: Should work most of the time
+- Red: Good for people with thick hair
 
 ## Step 4: Placing the cap on the participant's head
 
@@ -62,20 +60,16 @@ Clip the electrode bundle to the back of the participant's clothing. Next, hold 
 3) ears are in place 
 4) chin strap is added  
 
-<img width="400" alt="Screen Shot 2024-07-12 at 4 44 38 PM" src="https://github.com/user-attachments/assets/72a3a7c5-cdb4-4ea6-a652-31774b8e9c21">
+<img width="400" alt="Screen Shot 2024-07-12 at 4 44 38 PM" src="https://github.com/user-attachments/assets/25abbc5c-f5b1-404b-b6e5-550f04f46677">
 
 
-<img width="375" alt="Screen Shot 2024-07-12 at 4 28 55 PM" src="https://github.com/user-attachments/assets/54a8c09b-e8fc-4b6a-be5a-94c54e0f3039">
-
-
-## Step 5: Plugging the electrode bundle and ground into amplifier
+## Step 5: Plug the electrode bundle and ground into amplifier
 
 Connect the electrode bundle to the slot on top of the amplifier. Place it in the slot closest to the face of the amplifier (where all of the aux ports are). Also insert the ground electrode into the 'GND' slot located on the bottom right.  
 
-
 ## Step 6: Power the amplifier with the battery
 
-The battery will be located below the amplifier and it is typically being charged. Disconnect the charger from the battery and using the cable that extends from the backside of the amplifier, connect that to the battery. This cable always gets disconnected and reconnected in that back slot, never disconnect the cable from the amplifier. You can also remove the charger cable from the wall to reduce line noise.
+The battery will be located below the amplifier and it is typically being charged. Disconnect the charger cable from the battery and using the cable that extends from the backside of the amplifier, connect that into the battery. Remove the charger cable from the wall to reduce line noise.
 
 
 ## Step 7: Open BrainVision Recorder (load workspace)
@@ -94,32 +88,19 @@ Click here to learn how to create a new workspace: [Creating a Workspace for Dry
 
 ## Step 8: Checking Ground in impedance viewer
 
-You can check the impedance using the second icon (rectangle) in BrainVision Recorder. Here you can verify that you used (kinda) the correct workspace because it will show you the names of the electrodes and their locations on the scalp. We need to see Fp1 and Fp2 on the front part of the scalp and not AF3 or AF4. If the latter, change to the correct workspace. 
+Hover over the frontal electrodes (including the ground) and make sure they are not more than 500 kOhms, if less that this is good. 
 
-The electrodes should be all red, this is to be expected and will likely not change. The ground may be green or yellow, if so it will make the next part easier. If red then try to wipe the **forehead region** (NOT ELECTRODES) with a wet wipe where the ground and frontal electrodes are making contact. If the wipe contains alcohol then wait for it to dry or else it will damage the electrodes! It is ideal and possible to make the ground green so see if wiping the forehead helps.
+## Step 9: Monitor (Eye) Mode and Setting Good Connections
 
-![Impedance](https://github.com/user-attachments/assets/d60430e9-3fa5-4a3e-9c31-f1bf6c829643)
-
-
-## Step 9: Switching to Monitor mode and twisting in electrodes 
-
-'Monitor' is the screen showing you all of the channels and their recorded electrical activity over time. To view this, click on the eye icon. If the filter setting is **off** then you will be visualizing something like below, which is non-readable. 
-
-![BrainRecording0](https://github.com/user-attachments/assets/c881d806-c507-4de2-959a-b76770a9aa05)
-
-You have to make sure the filter setting is on by clicking on the waves icon (three blue squiggly lines next to the 'i' icon). For the **'dry_EEG_2.rwksp'** workspace, the filter should be keeping in frequencies between 0.5 and 45 Hz. 
-
-![BrainRecording1_red2](https://github.com/user-attachments/assets/3c9faef0-98d1-4f4e-89c6-b1eff1fdbb6c)
-
-Make sure that you are viewing this in the correct scale! There should a 100 microVolts (uV) in the bottom left part of the screen, if this number is not equal to 100 (it is 200 or maybe 50), then click on the icons in red to manipulate the scale.
+- Click on the eye icon to go into 'Monitor' mode. Make sure the filter setting is on (three blue squiggly lines next to the 'i' icon- for LEO, the filter setting is between frequencies 0.5 Hz and 45 Hz). 
+- Make sure that you are viewing the channels at a scale of 100 microVolts on the bottom left corner. 
+- Start twisting in the electrodes into their respective gears. Additionally, move the electrode up down/left right and in squiggly motions. Do this for all of the electrodes and keep squiggling them around (should take 5-7 minutes).
+- After this is done, the quality of the electrodes should look better than when initially started
 
 
-![BrainRecording1_red](https://github.com/user-attachments/assets/baa6ee97-d45c-4440-9ca3-42ff4a85d69f)
-
-Communicate with the participant about what you will now start doing. That you will be twisting the electrodes in and moving hair around in the process. Mention that they will feel pressure and that if it becomes uncomfortable that they should let you know!
-
-
-Now start twisting in all of the electrodes. Most of them should be twisted all the way in. If the participant complains of great discomfort then untwist that electrode. After twisting wiggle the electrode around. You can go up/down left/right or in circles. The goal is to move the hair around to make better contact with the scalp. 
+| Bad Data Quality|  Better Data Quality    |
+|-----------------|-------------------------|
+|                 |                         |
 
 
 ## Step 10: Fixing remaining noisy electrodes
