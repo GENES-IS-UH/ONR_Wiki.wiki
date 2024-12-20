@@ -16,7 +16,7 @@ The cap contains 22 boxes which have nodes inside of them. In each node there ar
 
 Take wire and connect the micro USB part to the black box on the BrainCap on its underside. The USB part gets connected to the back of the EEG computer.
 
-# Part 2: Running PONIR APP
+# Part 2: Running the Ponir App in MATLAB B
 
 Open MATLAB (B version) and follow this directory:
 - C:/Users/uhonr/BrainCap/App
@@ -35,7 +35,7 @@ Go back to the 'Main Panel' tab and set the 'Scan Duration' to 300 seconds (~5 m
 All recordings will be automatically saved in
 - C:\Users\uhonr\BrainCap (There is a shortcut to it in the Neuroimaging Pilot directory)
 
-After a recording session is done, go to the pathway above and rename the file. Use the following notation:
+After a recording session is done, go to the pathway above and rename the file. Use the following notation ID_eyes_condition_device (BC = BrainCap):
 - `Ex: 001_eyes_open_BC`
 - `Ex: 001_eyes_closed_BC`
 
