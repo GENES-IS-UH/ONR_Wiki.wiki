@@ -90,11 +90,12 @@
 - Click 'Ok'
 
 
-# Part 5: Removing the Cap
+# Part 5: Removing the Cap and Cleaning Up
 
-- First remove the spring toppers- be gentle but they tend to pop off. It helps if you put your finger at the base of the grommit and slowly push of the spring topper. 
-- Then remove the optodes- start with the sources first then the detector to prevent tangling. 
-
+- Slowly take the cap off the participant. Once in hand, remove a spring topper- be gentle but they tend to pop off- to free the detector/optode. It helps if you hold the base of the grommit and remove the topped with your nail. The optode should fall right out since it has nothing supporting it to the optode holder.
+- Place all toppers in their container. 
+- Remove the fiber cables and source cable from the NIRx Scout and hang them on the wall. 
+- Turn off the NIRx Scout
 
 # MISC
 ### Building the fNIRS Easy Caps
