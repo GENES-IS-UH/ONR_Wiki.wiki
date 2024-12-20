@@ -118,7 +118,8 @@ In a few cases, noisy channels might be due to a participants thick hair. In the
 
 | Acceptable Data Quality|
 |------------------------|
-|![BrainRecording3](https://github.com/user-attachments/assets/92604950-1412-45a4-93ce-13621871fb1d)|
+|<img width="800" alt="Screen Shot 2024-07-12 at 4 26 38 PM" src="https://github.com/user-attachments/assets/22cc665d-74c4-4bcf-a64d-db7b47d5556b">|
+
 
 ## Step 11: Explaining EEG movement artifacts to the participant
 
