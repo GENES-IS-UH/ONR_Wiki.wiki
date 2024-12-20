@@ -23,6 +23,12 @@
 - A long black cable with green tape
 - Gets connected to NIR scoutx and the EEG computer.
 
+| NIRx Set Up|
+|------------|
+|<img width="400" alt="Screen Shot 2024-07-12 at 4 37 08 PM" src="https://github.com/user-attachments/assets/dda1e3fa-ec43-4cea-b5fd-95867960d00f">|
+
+- Make sure the NIRx is turned on (green light on the bottom left corner)
+
 # Part 2: Setting Up the Cap
 
 <img width="425" alt="Screen Shot 2024-07-12 at 4 37 08 PM" src="https://github.com/user-attachments/assets/8c3971a1-1e1d-48e3-b30c-28bc8a9cd2db">
