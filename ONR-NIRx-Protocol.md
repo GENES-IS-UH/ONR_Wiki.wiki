@@ -1,21 +1,16 @@
 # Part 1: Equipment
-- NIR scoutx
-- Detector Fiber Cable (2)
-- Source Cable (1)
-- USB connector (1)
-
-### NIRx scoutx (Grey Box)
+### NIRx Scoutx (Grey Box)
 - Make sure the NIRx is turned on (green light on the bottom left corner)
 - When no longer in use, turn off the device
 
-### Detector Fiber Cable (Black Protective Lining- thick; BLUE)
+### 2 Black Detector Fiber Cables (Protective Lining- thick; BLUE)
 - We will use 2 Detector Fiber Cables (1 and 2)
 - These cables detect the light from the optodes (tips that are detectors)
 - They end with connectors labeled Fiber Points (large). 
 - These connectors are plugged into the **NIR scoutx** in their corresponding port (Port name to the left)
 - These cables need to be screwed in on the top and bottom
 
-### Sources (Look like EEG bundles; RED)
+### 1 Grey Source Cable (Looks like an EEG bundle; RED)
 - We will use one optode (sources) cable that are labeled (1-8)
 - Connect them to NIR scoutx with ridges on the right, numbers on the left.
 
@@ -30,7 +25,6 @@
 
 
 # Part 2: Setting Up the Cap
-
 ### Placing the Optodes on the Cap 
 - First start with the detecter optodes. Pick one detecter optode cable and populate the optodes on their corresponding blue optode holders- make sure the numbers on the cables and the numbers on the optode holders match. When inserting an optode into the cap, use a spring topper to keep the optode in place. They should click in with a little bit of pressure. Then repeat for the detector optodes in the second cable. Also be mindful to not tangle to cables while placing in the optodes (picture below)- we want the cables to look almost like a jellyfish. 
 - Next add the source optodes to their corresponding 'red' optode holder. Again, use the spring toppers to keep the optodes in place. 
