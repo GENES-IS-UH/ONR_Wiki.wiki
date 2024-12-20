@@ -3,9 +3,6 @@
 This page will give some detailed information about the BrainCap and how to collect fNIRS recordings for the ONR neuroimaging pilot. 
 
 # Part 1: Equipment
-- BrainCap
-- Black USB to micro-USB cable
-
 ## BrainCap and Black USB Cable
 
 The cap contains 22 boxes which have nodes inside of them. In each node there are four receptors and one transmitter. When placing the cap, start with the front nodes. Place them above the eyebrows and ask the participant to onto the seams of the cap. Take the back part of the cap and pull it down until it fits nicely. Then tell the participant to place on the chin strap. 
