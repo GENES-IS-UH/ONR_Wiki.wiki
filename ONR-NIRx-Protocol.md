@@ -92,11 +92,6 @@
 - Then remove the optodes- start with the sources first then the detector to prevent tangling. 
 
 
-## To-Do
-- How to clean the optodes
-
-
-
 # MISC
 ### Building the fNIRS Easy Caps
 - Each cap has holes in it
@@ -109,4 +104,7 @@
 - Pick a gromit, corresponding stabilizer, a label (red or blue), and chain links
 - Take the gromit and insert the label and chain links needed. Afterwards, add the stabilizer to create the Optode holder
 - Place the optode holder on the correct location on the fNIRS Easy Cap
+
+### Cleaning the Cap and Optodes
+- A work in progress
 
