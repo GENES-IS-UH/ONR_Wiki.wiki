@@ -72,7 +72,7 @@
 - In the 'C:\NIRx\Data\Eyes_Open' pathway aka folder
 - Create a folder with the subject's ID number
 - Go inside that folder
-- In the File Name bar, add the ID number with '_eyes_open_device'. Ex: `001_eyes_open_NX`
+- In the File Name bar, add the ID number with '_condition_device'. Ex: `001_EO_NX`
 - Click 'Ok'
 
 ### Recording Eyes Closed
@@ -80,7 +80,7 @@
 - In the 'C:\NIRx\Data\Eyes_Closed' pathway aka folder
 - Create a folder with the subject's ID number
 - Go inside that folder
-- In the File Name bar, add the ID number with '_eyes_closed_device'. Ex: `001_eyes_closed_NX`
+- In the File Name bar, add the ID number with '_condition_device'. Ex: `001_EC_NX`
 - Click 'Ok'
 
 
