@@ -137,34 +137,29 @@ We will be making two recordings! Both will be resting-state EEGs except the fir
 
 Click on the 'Start/ Resume Recording' button, it has a green triangle on it that looks like a play button. 
 
-![StartRecording](https://github.com/user-attachments/assets/2a023f83-b285-4496-97e6-7daa123a0d5d)
+![StartRecording](https://github.com/user-attachments/assets/1debac67-0986-4213-9aa0-41327de1b7f0)
 
-- Choose the following directory to save the file in: Grigorenko Lab (Z:) > ONR > Neuroimaging Pilot. Click on the drop down arrow to arrive to this directory. 
+dry-EEG recordings need to be saved in this pathway
+- C:\Dry_EEG\Data
+- In other words: Local Disk (C:) > Dry_EEG > Data
 
-- For naming the files, write in the participant's ID number followed by '_dry_rsEEG_EO.eeg' or '_dry_rsEEG_EC.eeg'. The 'EO' at the end of the name means eyes-open and 'EC' mean eyes-closed. 
-- Ex: '001_dry_rsEEG_EO.eeg'
-- EX: '001_dry_rsEEG_EO.eeg'
-- Below we have an example for saving eyes-open rsEEG. 
-- For this condition, have the fixation cross open on the VR computer and explain the rules. They will be looking at the cross for five minutes and they need to do their best to remain still. You will let them know verbally when the five minutes are up. 
-- Once ready to record click 'Save'
+Save the recordings using the following notation ID_condition_device (DE = dry-EEG)
+- `Ex: 001_EO_DE`
+- `EX: 001_EC_DE`
 
-![RecordingSavePathway](https://github.com/user-attachments/assets/e9e4f4d4-38e0-4fd9-a810-7a4d1c1bf2a5)
+After five minutes stop the recording
 
-When the data starts recording you will see a change in the bottom of the window. A timer will start. Once that timer reaches 5 minutes you can stop the recording by clicking on the red square button.
+![StopRecording](https://github.com/user-attachments/assets/ad36b147-c007-47ed-a478-1698230cdccf)
 
-![StopRecording](https://github.com/user-attachments/assets/b6dd1367-8a27-4dfe-bbe7-374c2362e048)
+When you do a second recording (eyes-closed) a new window will pop like the one below. Press 'No', we do **not** want to append the data! 
 
-When you do a second recording a new window will pop like the one below. Press 'No', we do **not** want to append the data. 
+![AppendData](https://github.com/user-attachments/assets/6579b972-e2a2-49d0-8b41-228a50beaed1)
 
-![AppendData](https://github.com/user-attachments/assets/7a6ed0b9-ca6b-49c0-ad29-ae0a77c7cde2)
-
-After pressing 'No', repeat the previous steps to save the file for the eyes-closed condition. Tell the participant that now their eyes will be closed for five minutes and that you will verbally tell them when the time is up. Again, stress that they should remain still. 
-
-Also, if visually a channel looks like it became noisier after the first recording, quickly try to fix it before starting the next one. 
+Visually inspect if a channel needs to be fixed it before starting the next recording session.
 
 ## Step 14: Removing the EEG cap
 
-Now that the recordings have been obtained, gently remove the cap from the participant. Start by taking off the chin strap then slowly pull the cap off. Be careful while doing this. There may be cases where the participant's hair may have gotten tangled around an electrode QuickBit, thus pulling on their hair. In these cases, turn the gears slightly to loosen the electrode and remove the hair from the QuickBit with your fingers. 
+Take off the chin strap then slowly pull the cap off. Be careful while doing this. There may be cases where the participant's hair may have gotten tangled around an electrode QuickBit, thus pulling on their hair. In these cases, turn the gears slightly to loosen the electrode and remove the hair from the QuickBit with your fingers. 
 
 Once the cap is off, unplug the electrode bundle from the amplifier. Do the same for the ground. 
 
@@ -173,9 +168,6 @@ Once the cap is off, unplug the electrode bundle from the amplifier. Do the same
 Hold the dry-EEG cap inside out, which will expose all of the electrode QuickBits (It might be easier if you have the electrode bundle over your neck just like in **Step 4**). Take the dry-EEG cleaning spray bottle and spray ~4 times onto a towel. DO NOT SPRAY THE QUICKBITS DIRECTLY. Take this towel and gently wipe over the exposed electrode Quickbits. Aka the electrodes that were making contact with the scalp. Once wiped (should take a minute or so), take the dry side of the towel and wipe them dry.  
 
 Also, do the same procedure for the chin strap.
-
-<img width="500" alt="Screen Shot 2024-07-19 at 6 39 00 PM" src="https://github.com/user-attachments/assets/12c46fac-1fdf-4ecc-aac5-3b5aa00675e4">
-
 
 ## Step 16: Removing the flat QuickBits and electrodes
 
