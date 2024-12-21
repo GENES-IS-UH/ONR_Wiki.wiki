@@ -185,6 +185,5 @@ Put the cap bag in the bag that it came from (its respective size). The dry-EEG 
 
 From the data collected in the images of step 10, when filtered in EEGLAB and re-referenced to TP9 and TP10, we can see that the data looks very clean. This is ideally what we want all of the recordings to look like. 
 
-
-![BrainRecording4](https://github.com/user-attachments/assets/d5966130-ce44-4cb0-8114-04bfcf14f5ae)
+![BrainRecording4](https://github.com/user-attachments/assets/d696cba7-6dca-414b-b23d-1d019e2ed472)
 
