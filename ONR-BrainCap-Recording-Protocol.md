@@ -33,9 +33,9 @@ All recordings will be automatically saved in
 - C:\Users\uhonr\BrainCap (There is a shortcut to it in the Neuroimaging Pilot directory)
 
 After a recording session is done, go to the pathway above and rename the file. Use the following notation ID_eyes_condition_device (BC = BrainCap):
-- `Ex: 001_eyes_open_BC`
-- `Ex: 001_eyes_closed_BC`
+- `Ex: 001_EO_BC`
+- `Ex: 001_EC_BC`
 
 If multiple recordings were needed for one condition (ex: two recordings for eyes open), then rename them to the following
-- `Ex: 001_eyes_open_BC_1`
-- `Ex: 001_eyes_open_BC_2`
+- `Ex: 001_EO_BC_1`
+- `Ex: 001_EO_BC_2`
