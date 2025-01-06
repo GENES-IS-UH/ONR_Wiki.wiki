@@ -12,16 +12,17 @@
 - Alcohol Wipes (optional)
 
 # Part 2: Procedure
+### Cutting the Hair
 If the participant has **hair that is 6 inches or longer** and single strands of hair that are accessible (i.e., 
 not in braids or dreads) then we will cut 3 single strands. 
 1. one from the vertex (middle back portion of the top of the head; the crown)
 2. one from the temple (side of the head) and;
 3. one from the nape (back of the head at the top of the neck) 
 
-Procedure for cutting and measuring hair is as 
-follows:
-- Fully extend each selected strand of hair and cut it 6 cm from the end. This length 
+Fully extend each selected strand of hair and cut it 6 cm from the end. This length 
 will be referred to as **L2**.
+
+### Preparing Hair for Measurement
 - Prepare two plastic cups. One will be filled with the shampoo solution and the other 
 will contain distilled water. Both should be filled halfway.
 - Brittany has already made the shampoo solution. If running low, ask her. 
@@ -34,22 +35,24 @@ Carefully blot the hair dry with the paper towel and then let them rest for a mi
 of 5 minutes. Complete the following measurements for each hair.
 - Lay the hair carefully on a glass slide without altering its natural shape. 
 - Place a second slide gently on top of the hair, avoiding shifting or sliding it around.
-- Measure the distance between the 2 ends of the hair under the class slide. This will 
-be referred to as L1. 
-- Curl index will be calculated as L2/ L1 (we can probably do this with a calculated field 
+
+### Hair Measurements
+
+There will be **four hair measurements** that we will need to record. 
+
+- **Measurement 1**: Measure the distance between the 2 ends of the hair under the class slide. This will 
+be referred to as **L1**. Curl index will be calculated as L2/ L1 (we can probably do this with a calculated field 
 in RedCap).
-- With the hair still between glass slides, use the CD meter to determine the curl 
-diameter. Place the hair between the widest 2 lines it will fit between without 
+- **Measurment 2**: With the hair still between glass slides, use the CD meter to determine the **curl 
+diameter**. Place the hair between the widest 2 lines it will fit between without 
 crossing either. Record the curl diameter (CD) as the smaller of the two line 
 measurements
-
-- Remove the top slide and tape the 2 ends of the hair to the bottom slide. The tape 
+- **Measurment 3**: Remove the top slide and tape the 2 ends of the hair to the bottom slide. The tape 
 should only cover 0.5 cm of the hair on each end and the distance between the 2 
-pieces of tape should be 4 cm.
-- Count the number of peaks and valleys in the curls of the hair and record the higher 
+pieces of tape should be 4 cm. Count the number of peaks and valleys in the curls of the hair and record the higher 
 number as the number of waves (w). Do not count the ends as valleys
-
-
-- Move the tape wider until the hair lies almost flat (5 cm between the tape). Twists 
+- **Measurement 4**: Move the tape wider until the hair lies almost flat (5 cm between the tape). Twists 
 occur due to thicker and thinner parts of the hair. If you observe any twists in the hair 
 (probably only for frizzy or curly hair), record the number of twists (t).
+
+# Part 3: Hair Storage
