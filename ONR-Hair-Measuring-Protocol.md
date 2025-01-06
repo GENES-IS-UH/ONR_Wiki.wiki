@@ -5,6 +5,7 @@
 - Two disposable cups
     - One with distilled water
     - One with shampoo solution
+- Paper towel
 - Burgendy Folder
 - Magnifying glass
 - Tape
@@ -20,7 +21,7 @@ not in braids or dreads) then we will cut 3 single strands.
 Procedure for cutting and measuring hair is as 
 follows:
 - Fully extend each selected strand of hair and cut it 6 cm from the end. This length 
-will be referred to as L2.
+will be referred to as **L2**.
 - Prepare two plastic cups. One will be filled with the shampoo solution and the other 
 will contain distilled water. Both should be filled halfway.
 - Brittany has already made the shampoo solution. If running low, ask her. 
