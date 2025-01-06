@@ -9,9 +9,9 @@ Welcome to the ONR wiki!
 - ONR Using Parallel processing advantages [ONR Using Parallel Processing Advantages](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Using-Parallel-Processing-Advantages)
 
 ## Protocols:
-
-- ONR Dry-EEG recording protocol: [ONR Dry‐EEG Protocol](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Dry%E2%80%90EEG-Protocol)
+- ONR Hair Measuring protocol: [ONR Hair Measuring Protocol](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Hair-Measuring-Protocol)
 - ONR NIRx protocol: [ONR NIRx Protocol](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-NIRx-Protocol)
+- ONR Dry-EEG recording protocol: [ONR Dry‐EEG Protocol](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Dry%E2%80%90EEG-Protocol)
 - ONR BrainCap protocol: [ONR BrainCap Recording Protocol](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-BrainCap-Recording-Protocol)
 
 ### MISC Protocols:
