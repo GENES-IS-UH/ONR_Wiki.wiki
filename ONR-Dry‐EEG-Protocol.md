@@ -27,8 +27,9 @@ Take a measuring tape and wrap it around the top of the head, then use the value
 <img width="400" alt="Screen Shot 2024-07-12 at 4 24 20 PM" src="https://github.com/user-attachments/assets/e1b410f4-4446-4685-8995-ba1726d11797">
 
 
-There are four caps available:
+There are five caps available:
 - M: 48-54 (2 of them)
+- L/M: 51-57
 - L: 54-60
 - XL/L: 57-63
 
