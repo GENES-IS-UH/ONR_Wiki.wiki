@@ -10,6 +10,7 @@ Welcome to the ONR wiki!
 
 ## Protocols:
 - ONR Hair Measuring protocol: [ONR Hair Measuring Protocol](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Hair-Measuring-Protocol)
+- ONR Wearables protocol: [ONR Wearables Protocol](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Wearables-Protocol)
 - ONR BrainCap protocol: [ONR BrainCap Recording Protocol](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-BrainCap-Recording-Protocol)
 - ONR NIRx protocol: [ONR NIRx Protocol](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-NIRx-Protocol)
 - ONR Dry-EEG recording protocol: [ONR Dry‐EEG Protocol](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Dry%E2%80%90EEG-Protocol)
