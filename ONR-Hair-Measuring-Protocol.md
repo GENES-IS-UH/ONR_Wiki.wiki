@@ -43,9 +43,8 @@ minutes and stir it (Start a timer).
 the distilled water cup for 2 minutes. 
 - Remove the hairs from the distilled water cup and place them on a paper towel. 
 Carefully blot the hair dry with the paper towel and then let them rest for a minimum 
-of 5 minutes. Complete the following measurements for each hair.
-- Lay the hair carefully on a glass slide without altering its natural shape. 
-- Place a second slide gently on top of the hair, avoiding shifting or sliding it around.
+of 5 minutes.
+- Afterwards, lay the hair carefully on a glass slide without altering its natural shape and place a second slide gently on top of the hair- avoiding shifting or sliding it around.
 
 
 | Obtaining Distilled Water | Obtaining 1% Shampoo Water|
