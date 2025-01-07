@@ -154,7 +154,6 @@ After five minutes stop the recording
 
 When you do a second recording (eyes-closed) a new window will pop like the one below. Press 'No', we do **not** want to append the data! 
 
-![AppendData](https://github.com/user-attachments/assets/6579b972-e2a2-49d0-8b41-228a50beaed1)
 
 Visually inspect if a channel needs to be fixed it before starting the next recording session.
 
