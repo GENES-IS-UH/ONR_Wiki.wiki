@@ -7,7 +7,7 @@
     - One with distilled water
     - One with shampoo solution
 - Paper towel
-- Burgendy Folder
+- Burgendy Folder (Measuring Guide)
 - Magnifying glass
 - Tape
 - Alcohol Wipes
@@ -75,3 +75,4 @@ occur due to thicker and thinner parts of the hair. If you observe any twists in
 (probably only for frizzy or curly hair), record the number of twists (t).
 
 # Part 3: Hair Storage
+- Wrap the hairs in aluminum foil and place them into a baggie with the ID labeled on it with marker. Place the bag in the wetlab for storage. 
