@@ -8,7 +8,7 @@ Welcome to the ONR wiki!
 - ONR Using MobaXterm protocol [ONR using MobaXterm protocol](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-using-MobaXterm-protocol)
 - ONR Using Parallel processing advantages [ONR Using Parallel Processing Advantages](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Using-Parallel-Processing-Advantages)
 
-## Protocols:
+## Neuroimaging Pilot Protocols:
 - ONR Hair Measuring protocol: [ONR Hair Measuring Protocol](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Hair-Measuring-Protocol)
 - ONR Wearables protocol: [ONR Wearables Protocol](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Wearables-Protocol)
 - ONR BrainCap protocol: [ONR BrainCap Recording Protocol](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-BrainCap-Recording-Protocol)
