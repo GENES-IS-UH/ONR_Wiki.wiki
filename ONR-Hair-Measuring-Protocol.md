@@ -49,7 +49,7 @@ Fully extend each selected strand of hair and cut it 6 cm from the end. This len
 
 There will be **four hair measurements** that we will need to record. 
 
-- **Measurement 1**: Largest possible hair measuring distance under the glass slide. This value will be known as **L1** and will be divided by 6 to calculated **L2**
+- **Measurement 1**: Measures the distance between the furthest two points of hair under the glass. This value will be known as **L1** and will be divided by 6 (**L2**) to calculate the **curl index**.
 
 | Ex: 5.1 measurement  |  Ex: 2.5 measurement  |  
 |-----------|-------------|
