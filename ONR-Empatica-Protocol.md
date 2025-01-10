@@ -1,9 +1,22 @@
-# Empatica Watch
+## Creating a new ID on the Empatica website
+1. Log into the Empatica Website [Click Here](https://auth.carelab.empatica.com )
 
-- How to set up your Empatica ID:
-- Go to the care lab website and log in with your credentials (https://auth.carelab.empatica.com )
-- Click on Add participant in the upper right hand corner (Unless that ID already exists; ex: 1-40)
-- Choose customized ID’s
+|Empatica Website|
+|----------------|
+|<img width="800" alt="Screenshot 2025-01-10 at 2 25 52 PM" src="https://github.com/user-attachments/assets/e877aa7e-1671-47f9-a371-83ac3470b62b" /> |
+
+2. Click **Add participant** in the upper right hand corner (Unless that ID already exists; ex: 1-40) to create a new ID.
+3. Click **Customized IDs**
+4. Write in the number ex: `001`- this will be converted into `1277-1-1-001`
+5. Click **Add Participants**
+6. Click **Download Credentials**
+
+## Saving Participant's Credentials
+
+1. Go to the 'Downloads' folder and right-click on the zip file that was just downloaded and press 'Extract All...'
+2. 
+
+
 - 1277-1-1-### will pop up which is the OrgID-StudyID-SiteID-ParticipantID, you will then input the participants ID that matches their UH ONR Pilot ID
 - Once you have added the ID press Add Participants 
 - The Participant credentials will pop up. You will need to download them and place them in the empatica folder under the participants ID (please see section on how to store credentials for more information)
