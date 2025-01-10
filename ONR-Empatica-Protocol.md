@@ -3,7 +3,7 @@
 
 |Empatica Website|
 |----------------|
-|<img width="800" alt="Screenshot 2025-01-10 at 2 25 52 PM" src="https://github.com/user-attachments/assets/e877aa7e-1671-47f9-a371-83ac3470b62b" /> |
+|<img width="900" alt="Screenshot 2025-01-10 at 2 50 10 PM" src="https://github.com/user-attachments/assets/3ab03a53-2278-4a86-b383-3ec51acb4887" />|
 
 2. Click **Add participant** in the upper right hand corner (Unless that ID already exists; ex: 1-40) to create a new ID.
 3. Click **Customized IDs**
@@ -20,22 +20,18 @@
 
 | Extracting File| Renamed File on the Server|
 |----------------|---------------------------|
-|<img width="600" alt="Screenshot 2025-01-10 at 2 25 52 PM" src="https://github.com/user-attachments/assets/bb3b7570-7557-4404-929d-2fc0a4cd4b0b" />| <img width="600" alt="Screenshot 2025-01-10 at 2 25 52 PM" src="https://github.com/user-attachments/assets/725c9763-03ee-4b99-b4ad-06258f7d4958" /> |
+|<img width="600" alt="Screenshot 2025-01-10 at 2 53 08 PM" src="https://github.com/user-attachments/assets/7d707fc4-dd22-4080-a0e7-42c20ea1c5ec" />| <img width="600" alt="Screenshot 2025-01-10 at 2 54 32 PM" src="https://github.com/user-attachments/assets/7d19108f-1791-4b4e-b936-5f7bffbe7676" />|
+
 
 ## Pairing the Watch to the IPad
 
 1. Grab an iPad and open the EmpaticaCare app.
 2. Click **Login with QR Code** and scan the subject's QR code from the previous steps
-3. 
+3. **Start pairing**. Choose a watch to pair with the iPad and make sure it is charging! Uncharge watches that we do not want paired - the name of the watch is on its bottom side. (Tip- if watch is not found unplug and replug the charger cable/watch)
+4. **Pair with this device**
+5. Follow the instructions on the iPad (Next > Next > Next > Done)
 
-1) Log in with credentials
-2) Log in with QR code
-- You can choose either option as you have both when you download the files. But, scanning the QR code is a lot easier
-- The watch needs to be charged and close to the iPad to be paired
-- We use two watches so when you are pairing the watches, confirm you have the correct watch by looking at the serial number on the back of the watch face.
-- Follow the instructions on the app to pair the watch 
-- Once the watch is paired you can place the watch on the participant (on their non-dominant hand) 
-- The user must wear the EmbracePlus properly and have it stay within close proximity (in the same room preferably)
+
 - The watch needs to be a finger length above the wrist bone to get an accurate reading. 
 - Once the session is completed then you can remove the watch from the participant and sync the watch (to sync the watch just open the app and click on “Care is working” it will let you know when the last time the watch sent data to the system)
 - Once the watch is synced with the app, log on to the website and find the ID used and verify the sync by looking at the “data sync” column.
