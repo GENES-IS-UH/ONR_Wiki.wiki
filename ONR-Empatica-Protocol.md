@@ -11,19 +11,22 @@
 5. Click **Add Participants**
 6. Click **Download Credentials**
 
-## Saving Participant's Credentials
+## Saving Participant's Credentials on the Server
 
-1. Go to the 'Downloads' folder and right-click on the zip file that was just downloaded and press 'Extract All...'
-2. 
+1. Go to the 'Downloads' folder and right-click on the zip file that was just downloaded and press 'Extract All...' followed by 'Extract'.
+2. Copy/Cut this folder into the following pathway (server) and rename it to its ID number (ex: `001`)
+    - `Z:\ONR\Neuroimaging Pilot\Empatica Watch\ParticipantIDs`
+3. Go into the renamed folder and open the QR code there- this is needed to pair the watch to the iPad. 
 
+| Extracting File| Renamed File on the Server|
+|----------------|---------------------------|
+|<img width="600" alt="Screenshot 2025-01-10 at 2 25 52 PM" src="https://github.com/user-attachments/assets/bb3b7570-7557-4404-929d-2fc0a4cd4b0b" />| <img width="600" alt="Screenshot 2025-01-10 at 2 25 52 PM" src="https://github.com/user-attachments/assets/725c9763-03ee-4b99-b4ad-06258f7d4958" /> |
 
-- 1277-1-1-### will pop up which is the OrgID-StudyID-SiteID-ParticipantID, you will then input the participants ID that matches their UH ONR Pilot ID
-- Once you have added the ID press Add Participants 
-- The Participant credentials will pop up. You will need to download them and place them in the empatica folder under the participants ID (please see section on how to store credentials for more information)
-- Double check to make sure you have downloaded the credentials as they will not appear again once you close out of that window
-- Then your ID is ready to be paired with your watch
-- How to Pair your watch and ID
-- When you open the Care Lab app you will be prompted with two options. 
+## Pairing the Watch to the IPad
+
+1. Grab an iPad and open the EmpaticaCare app.
+2. Click **Login with QR Code** and scan the subject's QR code from the previous steps
+3. 
 
 1) Log in with credentials
 2) Log in with QR code
