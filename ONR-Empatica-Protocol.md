@@ -8,7 +8,6 @@
 | <img width="400" alt="Screenshot 2024-11-24 at 7 31 51 PM" src="https://github.com/user-attachments/assets/1cefe1a4-0688-445b-806a-2795323cc78e"> |
 
 
-
 ## Part 1: Creating a new ID in the Empatica website
 1. Log into the Empatica Website [Click Here](https://auth.carelab.empatica.com )
 
@@ -67,7 +66,7 @@ Their data is now saved on the website- no more edits can be done to these data.
 |<img width="143" alt="Screenshot 2025-01-12 at 7 03 46 PM" src="https://github.com/user-attachments/assets/fa07c0d4-e1f6-4ec6-8f44-48d5bf5713e1" />|
 
 
-# MISC
+# MISC (Extra Information)
 
 HOW TO DOWNLOAD THE DATA:
 - Log in and stop monitoring
