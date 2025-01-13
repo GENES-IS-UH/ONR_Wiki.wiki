@@ -8,7 +8,7 @@
 | <img width="400" alt="Screenshot 2024-11-24 at 7 31 51 PM" src="https://github.com/user-attachments/assets/1cefe1a4-0688-445b-806a-2795323cc78e"> |
 
 
-## Part 1: Creating a new ID in the Empatica website
+# Part 1: Creating a new ID in the Empatica website
 1. Log into the Empatica Website [Click Here](https://auth.carelab.empatica.com )
 
 |Empatica Website|
@@ -21,7 +21,7 @@
 5. Click **Add Participants**
 6. Click **Download Credentials**
 
-## Part 2: Saving Participant's Credentials (QR Code) on the Server
+# Part 2: Saving Participant's Credentials (QR Code) on the Server
 
 1. Go to the 'Downloads' folder and right-click on the zip file that was just downloaded and press 'Extract All...' followed by 'Extract'.
 2. Copy/Cut this folder into the following pathway (server) and rename it to its ID number (ex: `001`)
@@ -33,7 +33,7 @@
 |<img width="600" alt="Screenshot 2025-01-10 at 2 53 08 PM" src="https://github.com/user-attachments/assets/7d707fc4-dd22-4080-a0e7-42c20ea1c5ec" />| <img width="600" alt="Screenshot 2025-01-10 at 2 54 32 PM" src="https://github.com/user-attachments/assets/7d19108f-1791-4b4e-b936-5f7bffbe7676" />|
 
 
-## Part 3: Pairing the Watch to the iPad/Recording Data
+# Part 3: Pairing the Watch to the iPad/Recording Data
 
 1. Grab an iPad and open the EmpaticaCare app.
 2. Click **Login with QR Code** and scan the subject's QR code from the previous steps
@@ -49,7 +49,7 @@ The watch will now begin to record data automatically. There is no start or stop
 <img width="800" alt="Screenshot 2025-01-12 at 6 46 36 PM" src="https://github.com/user-attachments/assets/aa0ce738-a9ab-4a76-82a0-b208cc86e147" /> |
 
 
-## Part 4: Ending the Recording Session
+# Part 4: Ending the Recording Session
 
 1. Click the three dots on the APP and 'Logout'
 2. **Sync data and logout**
