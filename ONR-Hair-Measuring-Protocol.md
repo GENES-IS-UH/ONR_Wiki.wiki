@@ -47,7 +47,7 @@ Fully extend each selected strand of hair and cut it 6 cm from the end. This len
 
 ### Hair Measurements
 
-There will be **four hair measurements** that we will need to record. 
+There will be **four hair measurements** that we will need to record. Each measurement will be done in their own slide!
 
 - **Measurement 1**: Measures the distance between the furthest two points of hair under the glass. This value will be known as **L1** and will be divided by 6 (**L2**) to calculate the **curl index**.
 
@@ -61,14 +61,13 @@ There will be **four hair measurements** that we will need to record.
 |--------------------|-----------------------|
 |<img width="400" alt="Screenshot 2024-11-24 at 7 31 51 PM" src="https://github.com/user-attachments/assets/c2ec88e9-133a-48a7-91ba-00590cf93c43"> | <img width="400" alt="Screenshot 2024-11-24 at 7 31 51 PM" src="https://github.com/user-attachments/assets/5a740efa-f780-4bb1-bb4b-94b20f9740cc">  |
 
-
 - **Measurement 3**: Remove the top slide and tape the 2 ends of the hair to the bottom slide. The tape should only cover 0.5 cm of the hair on each end and the distance **between the insides** of the 2 pieces of tape should be 4 cm- allowing 5 cm of hair to roam free/poke upwards. Count the number of peaks and valleys in the curls of the hair and record the higher number as the number of waves (w). Do not count the ends as valleys
 
 | Ex: 1 measurement  |  Ex: 3 measurement  |  Ex: 3 measurement  | 
 |--------------------|---------------------|---------------------|
 |<img width="400" alt="Screenshot 2024-11-24 at 7 31 51 PM" src="https://github.com/user-attachments/assets/ebd81567-3296-4162-a236-9482791bf42d"> |   <img width="375" alt="Screenshot 2024-11-24 at 7 31 51 PM" src="https://github.com/user-attachments/assets/0f87bf5c-dea1-45cc-b47f-d5d492a93502">  | <img width="350" alt="Screenshot 2024-11-24 at 7 31 51 PM" src="https://github.com/user-attachments/assets/c1e5ddb3-8ed1-4f21-8df4-715e1591fcfb">      |
 
-- **Measurement 4**: Move the tape wider until the hair lies almost flat (5 cm between the tape). Twists occur due to thicker and thinner parts of the hair. If you observe any twists in the hair (probably only for frizzy or curly hair), record the number of twists (t). Best of luck!
+- **Measurement 4**: Remove the tape from one of the ends and then pull the hair all the out to one side- making it completely straight. Tape .5 cm of that end. Take the magnifying glass and count the number of twists on the hair. Additionally, mark these twists with a marker on the glass so that another tester can confirm them. Do not remove the hair/tape from the slide! Go back to step 1 to take the measurements from the next hair strand but in its own slide!
 
 # Part 3: Hair Storage
 - Wrap the hairs in aluminum foil and place them into a baggie with the ID labeled on it with marker. Place the bag in the wetlab for storage. 
