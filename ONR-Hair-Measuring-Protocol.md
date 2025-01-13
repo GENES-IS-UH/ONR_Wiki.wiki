@@ -67,7 +67,7 @@ There will be **four hair measurements** that we will need to record. Each measu
 |--------------------|---------------------|---------------------|
 |<img width="400" alt="Screenshot 2024-11-24 at 7 31 51 PM" src="https://github.com/user-attachments/assets/ebd81567-3296-4162-a236-9482791bf42d"> |   <img width="375" alt="Screenshot 2024-11-24 at 7 31 51 PM" src="https://github.com/user-attachments/assets/0f87bf5c-dea1-45cc-b47f-d5d492a93502">  | <img width="350" alt="Screenshot 2024-11-24 at 7 31 51 PM" src="https://github.com/user-attachments/assets/c1e5ddb3-8ed1-4f21-8df4-715e1591fcfb">      |
 
-- **Measurement 4**: Remove the tape from one of the ends and then pull the hair all the out to one side- making it completely straight. Tape .5 cm of that end. Take the magnifying glass and count the number of twists on the hair. Additionally, mark these twists with a marker on the glass so that another tester can confirm them. Do not remove the hair/tape from the slide! Go back to step 1 to take the measurements from the next hair strand but in its own slide!
+- **Measurement 4**: Remove the tape from one of the ends and then pull the hair until it's completely straight. Tape the end of the hair strand (only 0.5 cm). Take the magnifying glass and count the number of twists on the hair. Additionally, mark these twists with a marker on the glass so that another tester can confirm them. Do not remove the hair/tape from the slide! Go back to step 1 to take the measurements from the next hair strand but in its own slide!
 
 # Part 3: Hair Storage
 - Wrap the hairs in aluminum foil and place them into a baggie with the ID labeled on it with marker. Place the bag in the wetlab for storage. 
