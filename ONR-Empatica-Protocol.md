@@ -1,4 +1,9 @@
-## Creating a new ID on the Empatica website
+| Empatica Watch  |
+|-----------------|
+| <img width="400" alt="Screenshot 2024-11-24 at 7 31 51 PM" src="https://github.com/user-attachments/assets/7e91bbdf-d460-4001-861e-e0e7809f1a51"> |
+
+
+## Part 1: Creating a new ID in the Empatica website
 1. Log into the Empatica Website [Click Here](https://auth.carelab.empatica.com )
 
 |Empatica Website|
@@ -11,7 +16,7 @@
 5. Click **Add Participants**
 6. Click **Download Credentials**
 
-## Saving Participant's Credentials on the Server
+## Part 2: Saving Participant's Credentials (QR Code) on the Server
 
 1. Go to the 'Downloads' folder and right-click on the zip file that was just downloaded and press 'Extract All...' followed by 'Extract'.
 2. Copy/Cut this folder into the following pathway (server) and rename it to its ID number (ex: `001`)
@@ -23,7 +28,7 @@
 |<img width="600" alt="Screenshot 2025-01-10 at 2 53 08 PM" src="https://github.com/user-attachments/assets/7d707fc4-dd22-4080-a0e7-42c20ea1c5ec" />| <img width="600" alt="Screenshot 2025-01-10 at 2 54 32 PM" src="https://github.com/user-attachments/assets/7d19108f-1791-4b4e-b936-5f7bffbe7676" />|
 
 
-## Pairing the Watch to the IPad
+## Part 3: Pairing the Watch to the iPad
 
 1. Grab an iPad and open the EmpaticaCare app.
 2. Click **Login with QR Code** and scan the subject's QR code from the previous steps
@@ -31,12 +36,22 @@
 4. **Pair with this device**
 5. Follow the instructions on the iPad (Next > Next > Next > Done)
 
+| Watch Status Now in Monitoring|
+|-------------------------------|
+|If the watch is collecting data correctly- it's status will change to 'Monitoring' on the website. 
+<img width="800" alt="Screenshot 2025-01-12 at 6 46 36 PM" src="https://github.com/user-attachments/assets/aa0ce738-a9ab-4a76-82a0-b208cc86e147" /> |
 
-- The watch needs to be a finger length above the wrist bone to get an accurate reading. 
-- Once the session is completed then you can remove the watch from the participant and sync the watch (to sync the watch just open the app and click on “Care is working” it will let you know when the last time the watch sent data to the system)
-- Once the watch is synced with the app, log on to the website and find the ID used and verify the sync by looking at the “data sync” column.
-- Once the data is synced you can click on the three dots “…” in the last row and click “Full term” this means that the participant has completed the study.
-- See picture of status descriptions for more information
+
+## Part 4: Ending the Recording Session
+
+1. Click the three dots on the APP and 'Logout'
+2. **Sync data and logout**
+
+The data will now be available on the website and can be viewed in the 'DIGITAL BIOMAKERS' tab. 
+
+
+
+# MISC
 
 HOW TO DOWNLOAD THE DATA:
 - Log in and stop monitoring
@@ -108,7 +123,4 @@ Pathway to the files: files.times.uh.edu > labs > Grigorenko > ONR > Neuroimagin
 
 
 
-| Empatica Watch  |
-|-----------------|
-| <img width="500" alt="Screenshot 2024-11-24 at 7 31 51 PM" src="https://github.com/user-attachments/assets/7e91bbdf-d460-4001-861e-e0e7809f1a51"> |
 
