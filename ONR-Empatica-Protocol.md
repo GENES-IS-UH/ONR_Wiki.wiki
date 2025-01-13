@@ -1,6 +1,12 @@
-| Empatica Watch  |
+## Equipment
+- Empatica Watch (2 of them)
+- Empatica Watch Chargers (2 of them)
+- iPads with **empatica**care installed
+
+| Empatica Watch and Charger |
 |-----------------|
-| <img width="400" alt="Screenshot 2024-11-24 at 7 31 51 PM" src="https://github.com/user-attachments/assets/7e91bbdf-d460-4001-861e-e0e7809f1a51"> |
+| <img width="400" alt="Screenshot 2024-11-24 at 7 31 51 PM" src="https://github.com/user-attachments/assets/1cefe1a4-0688-445b-806a-2795323cc78e"> |
+
 
 
 ## Part 1: Creating a new ID in the Empatica website
@@ -28,13 +34,15 @@
 |<img width="600" alt="Screenshot 2025-01-10 at 2 53 08 PM" src="https://github.com/user-attachments/assets/7d707fc4-dd22-4080-a0e7-42c20ea1c5ec" />| <img width="600" alt="Screenshot 2025-01-10 at 2 54 32 PM" src="https://github.com/user-attachments/assets/7d19108f-1791-4b4e-b936-5f7bffbe7676" />|
 
 
-## Part 3: Pairing the Watch to the iPad
+## Part 3: Pairing the Watch to the iPad/Recording Data
 
 1. Grab an iPad and open the EmpaticaCare app.
 2. Click **Login with QR Code** and scan the subject's QR code from the previous steps
 3. **Start pairing**. Choose a watch to pair with the iPad and make sure it is charging! Uncharge watches that we do not want paired - the name of the watch is on its bottom side. (Tip- if watch is not found unplug and replug the charger cable/watch)
 4. **Pair with this device**
 5. Follow the instructions on the iPad (Next > Next > Next > Done)
+
+The watch will now begin to record data automatically. There is no start or stop button to worry about!
 
 | Watch Status Now in Monitoring|
 |-------------------------------|
@@ -49,6 +57,14 @@
 
 The data will now be available on the website and can be viewed in the 'DIGITAL BIOMAKERS' tab. 
 
+3. Click back on the 'PARTICIPANTS' tab and on the row of the Empatica Watch just used, click on the 3 dots followed by `END: FULL TERM`
+4. Type in 'FULL TERM' and then click 'END: FULL TERM'
+
+Their data is now saved on the website- no more edits can be done to these data. Their status will change to 'FULL TERM'.
+
+|END: FULL TERM|
+|--------------|
+|<img width="143" alt="Screenshot 2025-01-12 at 7 03 46 PM" src="https://github.com/user-attachments/assets/fa07c0d4-e1f6-4ec6-8f44-48d5bf5713e1" />|
 
 
 # MISC
