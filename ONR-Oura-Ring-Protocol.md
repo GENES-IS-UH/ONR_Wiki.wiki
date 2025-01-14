@@ -13,4 +13,7 @@
 # Part 1: Setting Up the Oura Ring
 
 - We have two Oura rings of different sizes (8 and 10) that should be on their respective charger. The light from the charger should be blue **not** white. If blue pick this ring and open the Oura APP on the iPad.
-1. 
+-  Login to the app if needed [login instructions]()
+
+1. **Set up the ring** (must be charged to be paired)
+2. **Select the ring** 
