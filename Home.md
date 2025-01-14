@@ -15,6 +15,7 @@ Welcome to the ONR wiki!
 - ONR BrainCap protocol: [ONR BrainCap Recording Protocol](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-BrainCap-Recording-Protocol)
 - ONR NIRx protocol: [ONR NIRx Protocol](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-NIRx-Protocol)
 - ONR Dry-EEG recording protocol: [ONR Dry‐EEG Protocol](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Dry%E2%80%90EEG-Protocol)
+- ONR Wet-EEG recording protocol: [ONR Wet‐EEG Protocol](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Wet%E2%80%90EEG-Protocol)
 
 ### MISC Protocols:
 
