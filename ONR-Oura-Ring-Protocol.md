@@ -13,7 +13,28 @@
 # Part 1: Setting Up the Oura Ring
 
 - We have two Oura rings of different sizes (8 and 10) that should be on their respective charger. The light from the charger should be blue **not** white. If blue pick this ring and open the Oura APP on the iPad.
--  Login to the app if needed [login instructions]()
+-  Login to the app if needed [login instructions](https://docs.google.com/document/d/1k8onIhmQTkZPqFbFyLs9_cGY5UoACxon4IxSXgCVH5I/edit?tab=t.0)
 
-1. **Set up the ring** (must be charged to be paired)
-2. **Select the ring** 
+1. Go to Settings > Bluetooth > Forget This Device (Oura ring)
+2. Open Oura APP
+3. **Set up the ring** (must be charged to be paired)
+4. **Select the ring** 
+5. **Pair (Bluetooth)**
+
+# Part 2: Starting the Recording
+1. Give the ring to the participant
+2. Click on the '+' (Bottom Right) > Record workout HR
+    - Other > Other
+3. **Record** (This starts the recording process)
+
+
+# Part 3: Ending the Recording
+
+On the APP:
+1. **Pause**
+2. **End activity** 
+3. On the home screen, take off the ring and charge it
+4. Click on the 3 horizontal lines (Top left on the APP)
+5. Settings > **Back up all data**
+6. Go back to the home screen and click on the harry potter scar (top right)
+7. **Factory reset**
