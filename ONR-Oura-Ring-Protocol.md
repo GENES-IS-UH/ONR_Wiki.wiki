@@ -12,7 +12,7 @@
 
 # Part 1: Setting Up the Oura Ring
 
-- We have two Oura rings of different sizes (8 and 10) that should be on their respective charger. The light from the charger should be blue **not** white. If blue pick this ring and open the Oura APP on the iPad.
+- We have two Oura rings of different sizes (8 and 10) that should be on their respective charger. The light from the charger should be blue/green **not** white. If blue pick this ring and open the Oura APP on the iPad.
 -  Login to the app if needed [Oura Ring Protocol In Depth](https://docs.google.com/document/d/1k8onIhmQTkZPqFbFyLs9_cGY5UoACxon4IxSXgCVH5I/edit?tab=t.0)
 
 1. Go to Settings > Bluetooth > Forget This Device (Oura ring)
