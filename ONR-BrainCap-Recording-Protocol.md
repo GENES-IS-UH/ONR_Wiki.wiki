@@ -19,7 +19,7 @@ Open MATLAB (B version) and follow this directory:
 - C:/Users/uhonr/BrainCap/App
 In the Command Window type in 'ponir_app'
 
-This will open up the UI Figure Window. The COM number should be set to 7. Press 'Connect'. 
+This will open up the UI Figure Window. **The COM number should be set to 8**. Press 'Connect'. 
 
 Next click on 'Quality Control' and press 'start'. The colors will indicate the quality of the channels. Adjust the nodes to see if that increases the channel quality (green = good; yellow = okay; red = bad). To adjust the node, grab the plastic base of the node and pull it gently towards you and use your other finger to turn the tab on the top to the right to unlock it. Next push down on the gear and pin it to the next lower setting by turning it back to the left. Afterwards close and reopen the 'ponir_app' and run the Quality Control again. 
 
@@ -32,6 +32,8 @@ Next click on 'Quality Control' and press 'start'. The colors will indicate the 
 
 # Part 4: Starting a Recording Session
 
+"**Should be COM8**"
+
 ![Ponir_app](https://github.com/user-attachments/assets/85b964f2-075e-4d04-a48f-2bd8edf25585)
 
 Go back to the 'Main Panel' tab and set the 'Scan Duration' to 300 seconds (~5 minutes). The recording cannot be stopped once initiated. If it crashes, note the information and start the recording again with the difference of 300 seconds and the initial recording.
@@ -43,6 +45,6 @@ After a recording session is done, go to the pathway above and rename the file. 
 - `Ex: 001_EO_BC`
 - `Ex: 001_EC_BC`
 
-If multiple recordings were needed for one condition (ex: two recordings for eyes open), then rename them to the following
+If multiple recordings were needed for one condition (ex: two recordings for eyes open), then rename them to the following (OUTDATED)
 - `Ex: 001_EO_BC_1`
 - `Ex: 001_EO_BC_2`
