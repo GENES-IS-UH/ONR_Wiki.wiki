@@ -23,7 +23,14 @@ This will open up the UI Figure Window. The COM number should be set to 7. Press
 
 Next click on 'Quality Control' and press 'start'. The colors will indicate the quality of the channels. Adjust the nodes to see if that increases the channel quality (green = good; yellow = okay; red = bad). To adjust the node, grab the plastic base of the node and pull it gently towards you and use your other finger to turn the tab on the top to the right to unlock it. Next push down on the gear and pin it to the next lower setting by turning it back to the left. Afterwards close and reopen the 'ponir_app' and run the Quality Control again. 
 
-# Part 3: Starting a Recording Session
+
+# Part 3: Checking Node Presence and Quality
+
+| BrainCap Layout and All Nodes|
+|------------------------------|
+|![Screenshot 2025-01-25 at 8 08 03 PM](https://github.com/user-attachments/assets/7ee98d20-5142-4835-b0cd-97bc6a511e7f)|
+
+# Part 4: Starting a Recording Session
 
 ![Ponir_app](https://github.com/user-attachments/assets/85b964f2-075e-4d04-a48f-2bd8edf25585)
 
