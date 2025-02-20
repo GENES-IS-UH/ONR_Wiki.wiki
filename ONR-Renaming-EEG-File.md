@@ -20,15 +20,25 @@ Do not just rename the .eeg file, everything else must be renamed. Below we have
 
 1. Start by renaming all of the files- make sure their names are all identical.
 
+| Rename all of the files |
+|-------------------------|
+|<img width="641" alt="Screenshot 2025-02-20 at 11 19 05 AM" src="https://github.com/user-attachments/assets/9733fdf8-1a13-4ed7-b43f-09a147a9aa21" />|
+
 2. Open the .vhdr file with NotePad. Rename the 'DataFile' and 'MarkerFile' within it (highlighted blue). 
+
+| Rename Files Inside `.vhdr` |
+|-----------------------------|
+| <img width="641" alt="Screenshot 2025-02-20 at 11 20 41 AM" src="https://github.com/user-attachments/assets/378b8086-45e3-4c69-aa50-b77b0c520ff1" /> |
 
 3. Open the .vmrk file with NotePad. Rename the 'DataFile' within it (highlighted blue)
 
+| Rename Files Inside `.vmrk` |
+|-----------------------------|
+| <img width="641" alt="Screenshot 2025-02-20 at 11 21 43 AM" src="https://github.com/user-attachments/assets/ea7d40be-68d4-43f6-b380-98941a94791d" />  |
+
 4. Tell a trusted adult (Leo Only)
 
-| Rename all of the files | Rename Files Inside `.vhdr` | Rename Files Inside `.vmrk` |
-|-------------------------|-----------------------------|-----------------------------|
-| <img width="641" alt="Screenshot 2025-02-20 at 11 19 05 AM" src="https://github.com/user-attachments/assets/9733fdf8-1a13-4ed7-b43f-09a147a9aa21" /> | <img width="641" alt="Screenshot 2025-02-20 at 11 20 41 AM" src="https://github.com/user-attachments/assets/378b8086-45e3-4c69-aa50-b77b0c520ff1" /> | <img width="641" alt="Screenshot 2025-02-20 at 11 21 43 AM" src="https://github.com/user-attachments/assets/ea7d40be-68d4-43f6-b380-98941a94791d" /> | 
+
 
 
 
