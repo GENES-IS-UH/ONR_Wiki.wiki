@@ -20,7 +20,7 @@ Most of these are pretty self-explanatory.
 
 
 
-**Solution**: Connect the electrode bundle into the amplifier (only occurs in room 1)
+**Solution**: Connect the electrode bundle into the amplifier (only occurs in room 1). If they are connected let Leo know asap because it can indicate that the bundle is non functional.
 
 ### Problem 3
 
