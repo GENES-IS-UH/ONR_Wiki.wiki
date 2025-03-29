@@ -17,6 +17,7 @@ Welcome to the ONR wiki!
 - ONR Dry-EEG recording protocol: [ONR Dry‐EEG Protocol](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Dry%E2%80%90EEG-Protocol)
 - ONR Wet-EEG recording protocol: [ONR Wet‐EEG Protocol](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Wet%E2%80%90EEG-Protocol)
 - ONR Renaming EEG File: [ONR Renaming EEG File](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Renaming-EEG-File)
+- ONR Potential EEG Software Problems and their Solutions: [ONR EEG Software Problems + Solutions](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-EEG-Software-Problems---Solutions)
 
 ### MISC Protocols:
 
