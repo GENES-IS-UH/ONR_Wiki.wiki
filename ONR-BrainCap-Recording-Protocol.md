@@ -5,7 +5,13 @@ This page will give some detailed information about the BrainCap and how to coll
 # Part 1: Equipment
 ## BrainCap and Black USB Cable
 
-The cap contains 22 boxes which have nodes inside of them. In each node there are four receptors and one transmitter. When placing the cap, start with the front nodes. Place them above the eyebrows and ask the participant to onto the seams of the cap. Take the back part of the cap and pull it down until it fits nicely. Then tell the participant to place on the chin strap. 
+The cap contains 22 boxes which have nodes inside of them. In each node there are four receptors and one transmitter. When placing the cap, start with the front nodes. Place them above the eyebrows and ask the participant to onto the seams of the cap. Take the back part of the cap and pull it down until it fits nicely. Then tell the participant to place on the chin strap.
+
+![Ponir_Pic_Updated](https://github.com/user-attachments/assets/25de9560-b22d-4f2f-9004-8e06739bf8a9)
+
+ 
+![File_Explorer_BC](https://github.com/user-attachments/assets/32129632-1f0c-41a0-b56f-40adfcde73d9)
+
 
 | BrainCap  |  Black USB wire| 
 |-------------------|-----------------|
