@@ -11,9 +11,11 @@ There are three components to the BrainCap. The cap itself, the blackbox that it
 **BlackBox**: Charges the BrainCap and connects it to the computer (using the black USB cable) for data recording. To charge the BrainCap, have the black cable connected to one of the adapters on the white power box at the corner of the room (where all of the other devices are being charged). To start a recording, connect the blackbox to a USB port in the back of the EEG computer.
 
 
-| BrainCap_v2  |  Black Box | Black Box USB wire| 
-|--------------|------------|-------------------|
-| <img width="430" alt="Screen Shot 2024-06-23 at 12 08 31 PM" src="https://github.com/user-attachments/assets/31a54061-c73f-49b7-97e2-ab10a63fc583"> |  <img width="430" alt="Screen Shot 2024-06-23 at 12 08 31 PM" src="https://github.com/user-attachments/assets/7bb04a08-aeac-412b-a5b3-7012ce48242d"> | <img width="430" alt="Screen Shot 2024-06-23 at 12 08 31 PM" src="https://github.com/user-attachments/assets/d2caa959-1a91-4507-aaaf-ef0e78d5f248">|
+| BrainCap_v2  |  Black Box | Black Box USB wire| Charging Stations |
+|--------------|------------|-------------------|-------------------|
+| <img width="430" alt="Screen Shot 2024-06-23 at 12 08 31 PM" src="https://github.com/user-attachments/assets/31a54061-c73f-49b7-97e2-ab10a63fc583"> |  <img width="430" alt="Screen Shot 2024-06-23 at 12 08 31 PM" src="https://github.com/user-attachments/assets/7bb04a08-aeac-412b-a5b3-7012ce48242d"> | <img width="430" alt="Screen Shot 2024-06-23 at 12 08 31 PM" src="https://github.com/user-attachments/assets/d2caa959-1a91-4507-aaaf-ef0e78d5f248">| <img width="430" alt="Screen Shot 2024-06-23 at 12 08 31 PM" src="https://github.com/user-attachments/assets/bad997f4-e722-4ca2-b6a7-5b9f34a8c223"> |
+
+
 
 ### Getting Started
 **1.** Disconnect the BlackBox USB cable from the adapter in the power box (charging station).
