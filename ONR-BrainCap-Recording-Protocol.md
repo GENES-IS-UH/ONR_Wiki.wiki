@@ -76,5 +76,6 @@ All recordings will be automatically saved in
 2. Turn off the BlackBox by holding the power button for 4 seconds
 3. Disconnect the black USB cable from the back of the EEG computer
 4. Move the whole BrainCap set up back to the Charging station and connect the black USB cable to an adapter.
+5. **Clean** the BrainCap using a microfiber towel with the cap cleaner solution in it. 
 
 
