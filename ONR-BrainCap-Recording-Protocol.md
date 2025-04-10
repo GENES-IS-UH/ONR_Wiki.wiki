@@ -3,16 +3,30 @@
 This page will give some detailed information about the BrainCap and how to collect fNIRS recordings for the ONR neuroimaging pilot. 
 
 # Part 1: Equipment
-## BrainCap and Black USB Cable
 
-The cap contains 22 boxes which have nodes inside of them. In each node there are four receptors and one transmitter. When placing the cap, start with the front nodes. Place them above the eyebrows and ask the participant to onto the seams of the cap. Take the back part of the cap and pull it down until it fits nicely. Then tell the participant to place on the chin strap.
+There are three components to the BrainCap. The cap itself, the blackbox that it connects to, and the black USB cable.
+
+**BrainCap**: The cap contains 22 boxes which have nodes inside of them. In each node there are four receptors and one transmitter. When placing the cap, start with the front nodes. Place them above the eyebrows and ask the participant to hold onto the seams of the cap. Take the back part of the cap and pull it down until it fits nicely. Then tell the participant to place on the chin strap or do it yourself.
+
+**BlackBox**: Charges the BrainCap and connects it to the computer (using the black USB cable) for data recording. To charge the BrainCap, have the black cable connected to one of the adapters on the white power box at the corner of the room (where all of the other devices are being charged). To start a recording, connect the blackbox to a USB port in the back of the EEG computer.
+
 
 | BrainCap_v2  |  Black Box | Black Box USB wire| 
 |--------------|------------|-------------------|
 | <img width="430" alt="Screen Shot 2024-06-23 at 12 08 31 PM" src="https://github.com/user-attachments/assets/31a54061-c73f-49b7-97e2-ab10a63fc583"> |  <img width="430" alt="Screen Shot 2024-06-23 at 12 08 31 PM" src="https://github.com/user-attachments/assets/7bb04a08-aeac-412b-a5b3-7012ce48242d"> | <img width="430" alt="Screen Shot 2024-06-23 at 12 08 31 PM" src="https://github.com/user-attachments/assets/d2caa959-1a91-4507-aaaf-ef0e78d5f248">|
 
+### Getting Started
+**1.** Disconnect the BlackBox USB cable from the adapter in the power box (charging station).
 
-Take wire and connect the micro USB part to the black box on the BrainCap on its underside. The USB part gets connected to the back of the EEG computer.
+**2.** Bring the whole BrainCap system (cap, black box, black USB cable) over to computer desk.
+
+**3.** Connect the black USB cable to the back of the EEG computer.
+
+**4.** Turn on the BlackBox by holding down (1 second) to the single button located on the side of the box where the lights are. 
+
+**5.** The light will turn purple for 20-30 seconds, when green the cap is ready to be placed.
+
+**6.** Place the BrainCap onto the subject's head
 
 # Part 2: Running the Ponir App in MATLAB B
 
