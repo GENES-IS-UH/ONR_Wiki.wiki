@@ -33,7 +33,8 @@ There are three components to the BrainCap. The cap itself, the blackbox that it
 # Part 2: Running the Ponir App in MATLAB B
 
 Open MATLAB (B version) and follow this directory:
-- C:/Users/uhonr/BrainCap/App
+- `C:\Users\uhonr\BrainCapV2\App`
+
 In the Command Window type in 'ponir_app'
 
 This will open up the UI Figure Window. **The COM number should be set to 10**. Press 'Connect'. 
@@ -52,23 +53,19 @@ Next click on 'Quality Control' and press 'start'. The colors will indicate the 
 
 # Part 4: Starting a Recording Session
 
-"**Should be COM10**"
 
-![Ponir_app](https://github.com/user-attachments/assets/85b964f2-075e-4d04-a48f-2bd8edf25585)
+1. **Filename**: name the EEG file before starting the recording
+    - `Ex: 001_EO_BC`
+    - `Ex: 001_EC_BC`
 
-Go back to the 'Main Panel' tab and set the 'Scan Duration' to 300 seconds (~5 minutes). The recording cannot be stopped once initiated. If it crashes, note the information and start the recording again with the difference of 300 seconds and the initial recording.
+2.  **Scan Duration (s)**: Set the recording length to 300 seconds. 
+
+3. **Start the Recording**: Press 'Start'
+
+| GUI of Ponir App Running |
+|--------------------------|
+| ![Ponir_App_Running](https://github.com/user-attachments/assets/dfcbfa73-1f0e-4b6d-a4e0-269a3e84c439) |
+
 
 All recordings will be automatically saved in
-- C:\Users\uhonr\BrainCap (There is a shortcut to it in the Neuroimaging Pilot directory)
-
-After a recording session is done, go to the pathway above and rename the file. Use the following notation ID_eyes_condition_device (BC = BrainCap):
-- `Ex: 001_EO_BC`
-- `Ex: 001_EC_BC`
-
-If multiple recordings were needed for one condition (ex: two recordings for eyes open), then rename them to the following (OUTDATED)
-- `Ex: 001_EO_BC_1`
-- `Ex: 001_EO_BC_2`
-
-
-![File_Explorer_BC](https://github.com/user-attachments/assets/32129632-1f0c-41a0-b56f-40adfcde73d9)
-
+- `C:\Users\uhonr\BrainCapV2` (There is a shortcut labeled `BrainCapV2` on the sidebar in File Explorer)
