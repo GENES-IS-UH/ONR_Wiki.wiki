@@ -1,6 +1,6 @@
 # Overview
 
-This page will give some detailed information about the BrainCap and how to collect fNIRS recordings for the ONR neuroimaging pilot. 
+This page will give some detailed information about the BrainCap and how to collect data from it for the ONR neuroimaging pilot. 
 
 # Part 1: Equipment
 
