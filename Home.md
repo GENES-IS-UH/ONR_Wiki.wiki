@@ -177,6 +177,10 @@ Thus, we need a system that keeps track of EEG file and identify how far they ma
 - R script: Tracking the progress of files that need to be cleaned all the way to ERPs creation: [ONR Tracking EEG File Progress Part 2](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Tracking-EEG-File-Progress-Part-2)
 
 
+## ONR Neuroimaging Analysis Plan
+- [Preprocessing pipeline to clean the wet-EEG data](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/Preprocessing-pipeline-to-clean-the-wet%E2%80%90EEG-data)
+
+
 ## Analysis Plans
 - [Neuroimaging Pilot EEG Analysis Plan](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/Neuroimaging-Pilot-EEG-Analysis-Plan)
 
