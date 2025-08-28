@@ -178,11 +178,9 @@ Thus, we need a system that keeps track of EEG file and identify how far they ma
 
 
 ## ONR Neuroimaging Analysis Plan
+- [Neuroimaging Pilot EEG Analysis Plan](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/Neuroimaging-Pilot-EEG-Analysis-Plan)
 - [Preprocessing pipeline to clean the wet-EEG data](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/Preprocessing-pipeline-to-clean-the-wet%E2%80%90EEG-data)
 
-
-## Analysis Plans
-- [Neuroimaging Pilot EEG Analysis Plan](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/Neuroimaging-Pilot-EEG-Analysis-Plan)
 
 
 
