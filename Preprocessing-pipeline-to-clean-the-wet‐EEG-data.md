@@ -3,7 +3,7 @@ The goal of this wiki is to describe the wet resting state EEG (rsEEG) cleaning 
 
 ## Preprocessing Pipeline Summary
 1. Import the raw EEG 
-2. Butterworth Band pass filter 
+2. Linear finite impulse response (FIR) band pass filter 
 3. Remove line noise
 4. Reject bad channels
 5. Apply robust detrending
@@ -35,10 +35,8 @@ The goal of this wiki is to describe the wet resting state EEG (rsEEG) cleaning 
     - Number of EEG segments
     - And much more
 
-### Butterworth Pass Filter (1 - 80 Hz)
-Here we see a threshold cut off EEG data with a frequency that is too high for us to care about. Information about frequencies higher than this threshold will be discarded. 
-
-
+### FIR Pass Filter (0.5 - 80 Hz)
+- This is the default band pass filter in EEGLAB. 
 
 
 
