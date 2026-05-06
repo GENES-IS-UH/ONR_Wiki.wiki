@@ -109,7 +109,7 @@ Below are plots showing the averaged ERP data for correct NoGo and Go trials in 
 
 | Full ERPs Across All Channels | ERPs Aggregated Within Central Channels |
 |-------------------------------|-----------------------------------------|
-| <img width="452" height="437" alt="Screenshot 2026-05-05 at 8 55 55 PM" src="https://github.com/user-attachments/assets/a41360b6-073d-4236-acd4-79bdb9660b9b" /> | <img width="781" height="521" alt="Screenshot 2026-05-05 at 8 56 19 PM" src="https://github.com/user-attachments/assets/085f1f79-7cf0-46f5-b2c8-9830cef60091" /> |
+| <img width="452" height="437" alt="Screenshot 2026-05-05 at 8 55 55 PM" src="https://github.com/user-attachments/assets/a41360b6-073d-4236-acd4-79bdb9660b9b" /> | <img width="500" height="400" alt="Screenshot 2026-05-05 at 8 56 19 PM" src="https://github.com/user-attachments/assets/085f1f79-7cf0-46f5-b2c8-9830cef60091" /> |
 
 
 
