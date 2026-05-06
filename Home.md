@@ -155,6 +155,13 @@ The full scripts for this section are available here: [ONR-MBAP AddingMarkersToE
 - MATLAB Script: Removing eye component artifacts: [ONR Eye Component Artifact Rejection](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/ONR-Eye-and-Muscle-Component-Artifact-Rejection)
 
 
+## Part 3: Understanding the Preprocessed EEG Data Structure
+
+- We can think of this wikipage as a data dictionary to the data structure of the preprocessed (denoised) EEG data: [Overview of the Preprocessed GnG Single Trial ERP Data](https://github.com/GENES-IS-UH/ONR_Wiki/wiki/Overview-of-the-Preprocessed-GnG-Single-Trial-ERP-Data)
+
+
+
+# OUTDATED
 ## Part 3: Calculating the ERPs (Pilot Only)
 
 ![Creating the ERPs](https://github.com/Private-Projects237/ONR/assets/81386436/8d27f803-7e68-4855-a337-a63f220d2813)
